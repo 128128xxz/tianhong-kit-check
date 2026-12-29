@@ -1,0 +1,47 @@
+# Tianhong cordless tool kit checker
+
+**How many complete kits did you receive?** Compare an ordered set of model IDs with incoming stock. This Python tool counts the kits you can assemble from exact matches, reports missing parts and keeps unexpected items separate. Run it offline with your own CSV files.
+
+[Try the 24-kit example](https://128128xxz.github.io/tianhong-kit-check/) · [中文到货核对表](https://128128xxz.github.io/tianhong-kit-check/zh/) · [Read the receiving guide](receiving-guide.md)
+
+## A battery and charger example
+
+A hypothetical delivery has 24 tools, 24 batteries and 24 chargers. Only 22 chargers match the purchase order. Count by model, and just **22 of 24 kits** have the specified parts.
+
+| Ordered part | Required per kit | Matching receipts | Short |
+|---|---:|---:|---:|
+| TH-902 cordless hedge trimmer | 1 | 24 | 0 |
+| TH-69966 battery, 18 V, 5.0 Ah | 1 | 24 | 0 |
+| EA048-21500-220024DU charger, 21.5 V DC, 2.2 A | 1 | 12 + 10 | 2 |
+
+The two extra chargers use an internal placeholder in the receipt file. They contribute zero to the count of ordered chargers. The example is a stock reconciliation exercise, with no conclusion about electrical compatibility.
+
+## Run locally
+
+Use Python 3.9 or newer. No dependencies, account or file upload are needed.
+
+```sh
+python3 kit_check.py examples/order.csv examples/received.csv --kits 24
+python3 kit_check.py examples/order.csv examples/received.csv --kits 24 --json
+python3 -m unittest -v
+```
+
+- [Order CSV](examples/order.csv) uses `model,per_kit`. List each ordered model once. Quantities per kit are positive integers.
+- [Receipt CSV](examples/received.csv) uses `model,quantity`. Repeated deliveries of the same model add up. Received quantities may be zero.
+- Preserve leading zeros and case. Only whitespace at the edges of each model ID is ignored. Save both files as UTF-8 and omit blank rows.
+
+The program divides each model’s received quantity by its per-kit requirement, rounds down, takes the smallest result and caps it at the ordered kit count. It does not read customer data or contact any server. Keep real order files local.
+
+## 样例说明
+
+订购 24 套工具，指定充电器分两次收到 12 台、10 台。另有 2 台型号与订单不同，不能算入已配齐数量。按型号核对后，能配齐 22 套，仍缺 2 台指定充电器。可在本地替换两个 CSV 文件，用自己的型号和单套用量重新计算。计算结果仅表示数量是否齐套，不能判断电池与工具是否适配。
+
+## Product evidence
+
+The example uses public specifications from Ningbo Tianhong Electronics. These are manufacturer references. The quantities are invented for this exercise.
+
+- [TH-69966 nominal battery voltage and capacity](https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/packs/th-69966/)
+- [DC output and charger references](https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/charging/#th-902-charger)
+- [TH-902 tool and battery documentation](https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/engineering/th-902/#test-records)
+
+Prepared with AI assistance. This repository contains an example and calculation code, with no customer orders, physical test results or certification claims.
