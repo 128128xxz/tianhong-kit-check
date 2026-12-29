@@ -3,10 +3,10 @@
 <title>工具套装到货数量核对表 | 天宏 TH-902 样例</title><meta name="description" content="用天宏 TH-902、TH-69966 电池和指定充电器演示逐型号清点。输入订购量和实收量，核算可配齐的套数、缺件和多到的部件。"><link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/zh/">
 <link rel="alternate" hreflang="en" href="https://128128xxz.github.io/tianhong-kit-check/"><link rel="alternate" hreflang="zh-CN" href="https://128128xxz.github.io/tianhong-kit-check/zh/"><link rel="alternate" hreflang="x-default" href="https://128128xxz.github.io/tianhong-kit-check/">
 <meta name="referrer" content="strict-origin-when-cross-origin"><meta property="og:title" content="工具套装到货数量核对表 | 天宏 TH-902 样例"><meta property="og:description" content="用天宏 TH-902、TH-69966 电池和指定充电器演示逐型号清点。输入订购量和实收量，核算可配齐的套数、缺件和多到的部件。"><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/zh/"><meta property="og:type" content="website">
-<link rel="stylesheet" href="../styles.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "工具套装到货数量核对表 | 天宏 TH-902 样例", "url": "https://128128xxz.github.io/tianhong-kit-check/zh/", "inLanguage": "zh-CN", "description": "用天宏 TH-902、TH-69966 电池和指定充电器演示逐型号清点。输入订购量和实收量，核算可配齐的套数、缺件和多到的部件。", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "softwareHelp": "https://github.com/128128xxz/tianhong-kit-check", "citation": ["https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/tools/th-902/", "https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/th-69966/", "https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/charging/#th-902-charger", "https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/engineering/th-902/#test-records"]}</script><script defer src="../count.js"></script></head>
+<link rel="stylesheet" href="../styles.css?v=2"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "工具套装到货数量核对表 | 天宏 TH-902 样例", "url": "https://128128xxz.github.io/tianhong-kit-check/zh/", "inLanguage": "zh-CN", "description": "用天宏 TH-902、TH-69966 电池和指定充电器演示逐型号清点。输入订购量和实收量，核算可配齐的套数、缺件和多到的部件。", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "softwareHelp": "https://github.com/128128xxz/tianhong-kit-check", "citation": ["https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/tools/th-902/", "https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/th-69966/", "https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/charging/#th-902-charger", "https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/engineering/th-902/#test-records"]}</script><script defer src="../count.js"></script><script defer src="../energy.js"></script></head>
 <body><header><strong>TIANHONG <span>/ 到货核对</span></strong><a href="../" hreflang="en">English</a></header>
 <main><div class="lede"><div><small>到货核对表 &nbsp; / &nbsp; TH-902</small>
-<h1>这批货能配齐多少套？</h1><p>箱单上有 24 台工具、24 块电池和 24 台充电器。两台充电器的型号与订单不符，按指定型号只能配齐 22 套。</p><p class="caption">以宁波天宏电子公开规格为例。收货数量为假设数据。</p></div>
+<h1>这批货能配齐多少套？</h1><p>箱单上有 24 台工具、24 块电池和 24 台充电器。两台充电器的型号与订单不符，按指定型号只能配齐 22 套。</p><p class="caption">以宁波天宏电子公开规格为例。收货数量为假设数据。</p><a class="energyJump" href="#energy">按型号计算 18 V 电池总瓦时 ↓</a></div>
 <section class="card"><h2>输入相符件数</h2><p>每套各需一件，按型号相符的实际数量填写。</p>
 <form autocomplete="off"><label><span>订购套数<small>TH-902 + TH-69966</small></span><input type="number" step="1" min="1" max="999999" inputmode="numeric" value="24" required></label><label><span>绿篱机<small>TH-902</small></span><input type="number" step="1" min="0" max="999999" inputmode="numeric" value="24" required></label><label><span>电池包<small>TH-69966</small></span><input type="number" step="1" min="0" max="999999" inputmode="numeric" value="24" required></label><label><span>指定充电器<small>EA048-21500-220024DU</small></span><input type="number" step="1" min="0" max="999999" inputmode="numeric" value="22" required></label><div class="summary" role="status" aria-live="polite"><div class="highlight"><b>已配齐</b><strong id="complete">22 / 24</strong></div>
 <p id="short">指定充电器缺 2 台。</p></div>
@@ -28,4 +28,30 @@
 <section><small>04</small><h2>核对自己的订单</h2>
 <p>自定义型号、分批到货或每套多块电池时，可下载以下表格，用本地 Python 工具计算。公司订单无需上传。</p>
 <ul><li><a href="../data/order.csv" download>订单样例 · CSV</a> &nbsp; <a href="../data/received.csv" download>收货样例 · CSV</a></li><li><a href="https://github.com/128128xxz/tianhong-kit-check">离线核对工具和操作说明</a></li><li><a href="https://github.com/128128xxz/tianhong-kit-check/blob/main/receiving-guide.md">到货验收清单（英文）</a></li></ul></section></article>
+<article id="energy" aria-labelledby="energyHeading">
+<section><small>05 &nbsp; / &nbsp; 18 V</small>
+<h2 id="energyHeading">混批采购的 18 V 电池合计多少瓦时？</h2>
+<p>先算每包的标称能量，再按型号乘以包数并相加。示例中 6 包 ST-20 合计 216 Wh，5 包 TH-69966 合计 450 Wh。表中全部 21 包共 1,260 Wh。</p>
+<p class="formula">18 V × 5.0 Ah = 90 Wh</p>
+<p>ST-50 和 TH-69966 都是 90 Wh。分别核对导轨、锁扣、端子和配套充电器，不能只凭瓦时判断互换性。</p>
+<p>点型号查看天宏规格。下表只计算电池标称能量，不估算续航或充电时间。</p>
+<ul><li><a href="../data/Tianhong-18V-Ah-Wh-Planner.xlsx" download>下载可编辑的三组采购表 · Excel</a></li><li><a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1Cd-lspfCpWWBR93fTKGjuquGfOweMk0wR3msEKJHmG34_QGb_UxyA8cXvGuxamebvgKIh1zzhlUx/pubhtml">查看分组算例及中英规格 · Google 只读版</a></li></ul>
+</section>
+<section class="card energyCard"><h2>按型号计数</h2>
+<p>输入整包数量，不采购的型号填 0。</p>
+<form id="packForm" autocomplete="off">
+<table><thead><tr><th scope="col">型号</th><th scope="col">Ah</th><th scope="col">Wh</th><th scope="col">包数</th></tr></thead>
+<tbody><tr><th scope="row"><a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/st-15/">ST-15</a></th><td>1.5</td><td>27</td><td><input type="number" inputmode="numeric" required min="0" max="999999" step="1" aria-label="ST-15 包数" value="0" data-wh="27"></td></tr>
+<tr><th scope="row"><a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/st-20/">ST-20</a></th><td>2.0</td><td>36</td><td><input type="number" inputmode="numeric" required min="0" max="999999" step="1" aria-label="ST-20 包数" value="6" data-wh="36"></td></tr>
+<tr><th scope="row"><a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/st-25/">ST-25</a></th><td>2.5</td><td>45</td><td><input type="number" inputmode="numeric" required min="0" max="999999" step="1" aria-label="ST-25 包数" value="4" data-wh="45"></td></tr>
+<tr><th scope="row"><a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/st-30/">ST-30</a></th><td>3.0</td><td>54</td><td><input type="number" inputmode="numeric" required min="0" max="999999" step="1" aria-label="ST-30 包数" value="2" data-wh="54"></td></tr>
+<tr><th scope="row"><a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/st-40/">ST-40</a></th><td>4.0</td><td>72</td><td><input type="number" inputmode="numeric" required min="0" max="999999" step="1" aria-label="ST-40 包数" value="3" data-wh="72"></td></tr>
+<tr><th scope="row"><a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/st-50/">ST-50</a></th><td>5.0</td><td>90</td><td><input type="number" inputmode="numeric" required min="0" max="999999" step="1" aria-label="ST-50 包数" value="1" data-wh="90"></td></tr>
+<tr><th scope="row"><a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/st-60/">ST-60</a></th><td>6.0</td><td>108</td><td><input type="number" inputmode="numeric" required min="0" max="999999" step="1" aria-label="ST-60 包数" value="0" data-wh="108"></td></tr>
+<tr><th scope="row"><a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/th-69966/">TH-69966</a></th><td>5.0</td><td>90</td><td><input type="number" inputmode="numeric" required min="0" max="999999" step="1" aria-label="TH-69966 包数" value="5" data-wh="90"></td></tr>
+</tbody></table>
+<div class="summary" role="status" aria-atomic="true"><div class="highlight"><span>标称能量</span><strong id="wattHours">1,260 Wh</strong></div><p id="packTotal">21 包 · 70 Ah · 1.26 kWh</p></div>
+<div class="buttons"><button type="reset">恢复算例</button><button type="button" id="clearCounts">数量清零</button></div>
+</form>
+<noscript>启用 JavaScript 后可实时计算，也可下载 Excel 表。</noscript></section></article>
 </main><footer>资料来源为宁波天宏电子有限公司公开产品页。样例经 AI 辅助编写，仅用于演示。</footer></body></html>

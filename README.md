@@ -36,6 +36,14 @@ The program divides each model’s received quantity by its per-kit requirement,
 
 订购 24 套工具，指定充电器分两次收到 12 台、10 台。另有 2 台型号与订单不同，不能算入已配齐数量。按型号核对后，能配齐 22 套，仍缺 2 台指定充电器。可在本地替换两个 CSV 文件，用自己的型号和单套用量重新计算。计算结果仅表示数量是否齐套，不能判断电池与工具是否适配。
 
+## Mixed 18 V battery orders
+
+[Calculate total Wh in the browser](https://128128xxz.github.io/tianhong-kit-check/#energy) · [按型号算瓦时](https://128128xxz.github.io/tianhong-kit-check/zh/#energy) · [Download the bilingual Excel model](docs/data/Tianhong-18V-Ah-Wh-Planner.xlsx)
+
+The worksheet contains eight models and three order groups. Replace the sample counts in F15:H22 with whole numbers. The example uses 21 packs totaling 1,260 Wh. Only include the same nominal voltage when adding Ah. Keep models separate even when their energy totals agree.
+
+For purchasing records, distinguish three different fields. Enter **Wh** for battery energy, **W** for charger output and **A** for current. For current, keep the rating and the protection trip point in separate columns. See the [3S and 10S board example](https://telegra.ph/Reading-3S-and-10S-battery-protection-specs--27-A-trip-threshold-vs-15-A-discharge-rating-12-29) and the [Chinese charger label calculations](https://rentry.co/charger-output-21v-4a-fa27abb0).
+
 ## Product evidence
 
 The example uses public specifications from Ningbo Tianhong Electronics. These are manufacturer references. The quantities are invented for this exercise.

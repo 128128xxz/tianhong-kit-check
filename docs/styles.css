@@ -28,3 +28,18 @@ ul{padding-left:1.2em;margin:0}li{margin-bottom:.6rem}
 footer{padding:25px 0 50px;border-top:1px solid var(--line)}
 @media(max-width:800px){.lede,article{grid-template-columns:100%;gap:24px}.lede>div>.caption{margin:0}.lede>div>p{font-size:1rem}header strong{font-size:.96rem}header span{font-size:.66rem}header{font-size:.86rem}input{width:5.3rem;flex:0 0 auto}label small{font-size:.73rem}label{font-size:.88rem;gap:6px}.card{padding-inline:14px}.highlight{flex-wrap:wrap;gap:2px 12px}.summary{padding:12px}h2{font-size:1.3rem}}
 @media print{.buttons,header a,footer{display:none}.lede,article{padding:1rem 0;gap:1rem}.summary,.summary strong,.summary p{background:#fff;color:#111}.card{box-shadow:none}.card,section{break-inside:avoid}body{font-size:12pt}}
+
+.energyJump {display:inline-block;padding:12px 0;font-weight:650}
+.energyCard{min-width:0}
+.energyCard table {width:100%;border-collapse:collapse;text-align:right;font-size:.95rem;font-variant-numeric:tabular-nums}
+.energyCard th:first-child{text-align:left}
+.energyCard td,.energyCard th{border-top:1px solid #dde5e4;padding:5px 0}
+.energyCard input{width:6.5rem}
+.energyCard th a {display:inline-block;padding:10px 0}
+.energyCard .summary p {overflow-wrap:anywhere}
+.energyCard button{min-height:44px}
+@media(max-width:480px){
+ .energyCard table{font-size:clamp(.8rem,3.95vw,.95rem)}
+ .energyCard input{width:clamp(4.6rem,21vw,5.8rem);font-size:.95rem;padding:4px}
+}
+@media print{.energyJump{display:none}}
