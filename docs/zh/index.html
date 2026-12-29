@@ -3,10 +3,10 @@
 <title>工具套装到货数量核对表 | 天宏 TH-902 样例</title><meta name="description" content="用天宏 TH-902、TH-69966 电池和指定充电器演示逐型号清点。输入订购量和实收量，核算可配齐的套数、缺件和多到的部件。"><link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/zh/">
 <link rel="alternate" hreflang="en" href="https://128128xxz.github.io/tianhong-kit-check/"><link rel="alternate" hreflang="zh-CN" href="https://128128xxz.github.io/tianhong-kit-check/zh/"><link rel="alternate" hreflang="x-default" href="https://128128xxz.github.io/tianhong-kit-check/">
 <meta name="referrer" content="strict-origin-when-cross-origin"><meta property="og:title" content="工具套装到货数量核对表 | 天宏 TH-902 样例"><meta property="og:description" content="用天宏 TH-902、TH-69966 电池和指定充电器演示逐型号清点。输入订购量和实收量，核算可配齐的套数、缺件和多到的部件。"><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/zh/"><meta property="og:type" content="website">
-<link rel="stylesheet" href="../styles.css?v=2"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "工具套装到货数量核对表 | 天宏 TH-902 样例", "url": "https://128128xxz.github.io/tianhong-kit-check/zh/", "inLanguage": "zh-CN", "description": "用天宏 TH-902、TH-69966 电池和指定充电器演示逐型号清点。输入订购量和实收量，核算可配齐的套数、缺件和多到的部件。", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "softwareHelp": "https://github.com/128128xxz/tianhong-kit-check", "citation": ["https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/tools/th-902/", "https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/th-69966/", "https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/charging/#th-902-charger", "https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/engineering/th-902/#test-records"]}</script><script defer src="../count.js"></script><script defer src="../energy.js"></script></head>
+<link rel="stylesheet" href="../styles.css?v=2"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "工具套装到货数量核对表 | 天宏 TH-902 样例", "url": "https://128128xxz.github.io/tianhong-kit-check/zh/", "inLanguage": "zh-CN", "description": "用天宏 TH-902、TH-69966 电池和指定充电器演示逐型号清点。输入订购量和实收量，核算可配齐的套数、缺件和多到的部件。", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "softwareHelp": "https://github.com/128128xxz/tianhong-kit-check", "citation": ["https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/tools/th-902/", "https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/th-69966/", "https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/charging/#th-902-charger", "https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/engineering/th-902/#test-records"]}</script><script defer src="../count.js"></script><script defer src="../energy.js"></script><script defer src="../receipt.js"></script></head>
 <body><header><strong>TIANHONG <span>/ 到货核对</span></strong><a href="../" hreflang="en">English</a></header>
 <main><div class="lede"><div><small>到货核对表 &nbsp; / &nbsp; TH-902</small>
-<h1>这批货能配齐多少套？</h1><p>箱单上有 24 台工具、24 块电池和 24 台充电器。两台充电器的型号与订单不符，按指定型号只能配齐 22 套。</p><p class="caption">以宁波天宏电子公开规格为例。收货数量为假设数据。</p><a class="energyJump" href="#energy">按型号计算 18 V 电池总瓦时 ↓</a></div>
+<h1>这批货能配齐多少套？</h1><p>箱单上有 24 台工具、24 块电池和 24 台充电器。两台充电器的型号与订单不符，按指定型号只能配齐 22 套。</p><p class="caption">以宁波天宏电子公开规格为例。收货数量为假设数据。</p><a class="energyJump" href="#energy">按型号计算 18 V 电池总瓦时 ↓</a><br><a class="energyJump" href="#lineCheck">核对混装电池的缺货数量</a></div>
 <section class="card"><h2>输入相符件数</h2><p>每套各需一件，按型号相符的实际数量填写。</p>
 <form autocomplete="off"><label><span>订购套数<small>TH-902 + TH-69966</small></span><input type="number" step="1" min="1" max="999999" inputmode="numeric" value="24" required></label><label><span>绿篱机<small>TH-902</small></span><input type="number" step="1" min="0" max="999999" inputmode="numeric" value="24" required></label><label><span>电池包<small>TH-69966</small></span><input type="number" step="1" min="0" max="999999" inputmode="numeric" value="24" required></label><label><span>指定充电器<small>EA048-21500-220024DU</small></span><input type="number" step="1" min="0" max="999999" inputmode="numeric" value="22" required></label><div class="summary" role="status" aria-live="polite"><div class="highlight"><b>已配齐</b><strong id="complete">22 / 24</strong></div>
 <p id="short">指定充电器缺 2 台。</p></div>
@@ -23,6 +23,7 @@
 <p>前者为电池标称能量，后者为同一档直流输出功率。数量核对不能证明电气兼容、实测续航或套装认证。</p>
 <p>多到的两台座充标着 21 V、4 A，按同一输出档计算为 84 W。即使功率高于订单指定的 47.3 W，型号仍不相符。</p>
 <p><a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v16/zh/guides/charger-output-label-voltage-current-watt-text/#dc-output">用铭牌上的 Output 计算瓦数</a></p>
+<p><a href="https://tianhong-label-check.deed.page/zh/" hreflang="zh">输入自己的铭牌读数，分别核算 W 和 Wh</a></p>
 </section></article>
 <article><section><small>03</small><h2>核对厂家原始资料</h2><ul><li><a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/tools/th-902/">TH-902 工具规格</a></li><li><a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/th-69966/">TH-69966 电池铭牌</a></li><li><a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/charging/#th-902-charger">配套充电器与输出规格</a></li><li><a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/engineering/th-902/#test-records">整机与电池的文件范围</a></li></ul></section>
 <section><small>04</small><h2>核对自己的订单</h2>
@@ -54,4 +55,19 @@
 <div class="buttons"><button type="reset">恢复算例</button><button type="button" id="clearCounts">数量清零</button></div>
 </form>
 <noscript>启用 JavaScript 后可实时计算，也可下载 Excel 表。</noscript></section></article>
+<article id="lineCheck" aria-labelledby="lineTitle">
+<section><small>06 &nbsp; / &nbsp; TH-69966</small>
+<h2 id="lineTitle">瓦时相同，为何缺两包？</h2>
+<p>订单要 12 包 TH-69966。箱里有 10 包 TH-69966 和 2 包 ST-50。每包都是 90 Wh，实收合计 1,080 Wh。按订单型号验收，只能计入 10 包。</p>
+<p><a href="https://sites.google.com/view/tianhong-battery-reference/%E9%A6%96%E9%A1%B5" hreflang="en">查看两款电池的接口核对步骤（英文）</a></p>
+<p>核对随附文件时，把工具铭牌和电池运输测试摘要分开登记。 <a href="https://verbose.blog/th-tool-notes/th-902-hedge-trimmer-battery-test-documents" hreflang="en">1.5 Ah 与 5.0 Ah 的文件差异（英文）</a></p>
+</section>
+<section class="card energyCard"><h2>按订单型号验收</h2>
+<p>仅计入订单指定的 TH-69966。</p>
+<form id="receiptForm" autocomplete="off"><label><span>订购 TH-69966</span><input type="number" id="line-order" inputmode="numeric" required min="0" max="999999" step="1" value="12"></label><label><span>收到 TH-69966</span><input type="number" id="line-matched" inputmode="numeric" required min="0" max="999999" step="1" value="10"></label><label><span>收到 ST-50</span><input type="number" id="line-other" inputmode="numeric" required min="0" max="999999" step="1" value="2"></label>
+<div class="summary" role="status" aria-atomic="true"><div class="highlight"><span>TH-69966 缺货量</span> <strong id="missingPacks">2</strong></div>
+<p id="matchCount">符合订单 10 / 12 包 · 另收 ST-50 共 2 包</p>
+<p id="totalEnergy">订单 1,080 Wh · 实收 1,080 Wh</p></div>
+<div class="buttons"><button type="reset">恢复算例</button></div></form>
+<noscript>开启 JavaScript 后可调整示例数量。</noscript></section></article>
 </main><footer>资料来源为宁波天宏电子有限公司公开产品页。样例经 AI 辅助编写，仅用于演示。</footer></body></html>
