@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="alternate" type="application/rss+xml" title="Tianhong battery and tool worksheets" href="https://128128xxz.github.io/tianhong-kit-check/feed.xml">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/stock/">
+<meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/stock/"><meta property="og:type" content="website"><meta property="og:title" content="18 V battery reorder calculator | Tianhong ST series">
+<title>18 V Battery Reorder Calculator for Tianhong ST-15 to ST-60</title>
+<meta name="description" content="Plan purchases across projects. Pool battery pack demand by model, round up your reserve once per model and subtract available stock. Includes a worked example in English and Chinese."><meta name="color-scheme" content="light">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "url": "https://128128xxz.github.io/tianhong-kit-check/stock/", "name": "18 V Battery Reorder Calculator for Tianhong ST-15 to ST-60", "description": "Plan purchases across projects. Pool battery pack demand by model, round up your reserve once per model and subtract available stock. Includes a worked example in English and Chinese.", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "inLanguage": ["en", "zh-Hans"], "isAccessibleForFree": true, "citation": ["https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/packs/", "https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/"]}</script>
+<style>:root{--bg:#f4f5f1;--paper:#fff;--text:#142b28;--sub:#4b615c;--line:#dce3de;--acc:#006950;--tint:#e3f6e7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(1040px,94%);margin:auto}
+header,.row,.stats,.options,.brand,button,.action{display:flex;align-items:center;gap:10px}
+header,.row,.options{justify-content:space-between;flex-wrap:wrap}
+header{padding:23px 0 17px;border-bottom:1px solid #cfd9d2}
+.brand{font-size:18px;letter-spacing:.03em;font-weight:750}
+.brand svg{width:28px;height:28px}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.07;letter-spacing:-.042em;margin:12px 0}
+h2{font-size:21px;line-height:1.25;letter-spacing:-.02em;margin:0}
+h3{font-size:17px;margin:0}
+p{margin:8px 0;color:var(--sub)}
+.intro{padding:26px 0 14px}.intro p{max-width:740px}
+.eyebrow{color:var(--acc);font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.12em}
+.stats{background:#123b36;color:white;border-radius:15px;padding:22px 25px;display:grid;grid-template-columns:1.1fr repeat(3,1fr);gap:18px}
+.stats div{padding-left:20px;border-left:1px solid #41615d;min-width:0}
+.stats div:first-child{color:#d9f491;padding-left:0;border:0}
+.stats span{font-size:14px;display:block;font-weight:500}
+.stats b{display:block;font-size:clamp(22px,3.2vw,36px);line-height:1.12;margin-top:6px;overflow-wrap:anywhere;letter-spacing:-.02em}
+section{border:1px solid var(--line);background:white;border-radius:15px;padding:clamp(14px,2.4vw,25px);margin:16px 0}
+section p,footer{font-size:14px}
+button,input,select,textarea{border:1px solid #b6c7bf;border-radius:8px;background:white;color:var(--text);font:inherit;padding:8px 10px;max-width:100%;min-width:0}
+button{font-size:14px;line-height:1.3;font-weight:600;cursor:pointer;min-height:40px;justify-content:center;padding:8px 14px}
+button.primary{background:var(--acc);color:white;border-color:var(--acc)}
+button:hover:not(:disabled){box-shadow:0 0 0 2px #93bdab}
+button:disabled{opacity:.46;cursor:default}
+:focus-visible{outline:3px solid #14745b;outline-offset:2px}
+input,select{min-height:41px;width:100%;font-size:16px;padding:7px 9px}
+input{text-align:right}
+[aria-invalid=true]{border-color:#ab3120;background:#fff4ea}
+#errors{color:#933326;font-weight:600}
+#errors:empty,#notice:empty{display:none}
+.project{display:grid;grid-template-columns:.6fr 1.25fr 1fr 1fr 1.12fr 42px;gap:16px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0}
+.head,.stockhead{font-size:13px;font-weight:650;color:var(--sub);line-height:1.3}
+.project b{font-size:15px;font-weight:650}
+.right,.project output{text-align:right}
+.project output{font-weight:700;overflow-wrap:anywhere}
+.remove{font-size:21px;font-weight:400;line-height:1;min-height:40px;border:0;background:var(--bg);padding:0}
+.options{margin-top:15px}
+.options label{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600}
+.options input{width:77px}
+.inventory,.stockhead{display:grid;grid-template-columns:1.36fr 1fr .86fr 1.15fr 1fr 1fr;gap:12px;align-items:center;text-align:right;border-bottom:1px solid var(--line);padding:9px 0}
+.inventory>div:first-child,.stockhead>div:first-child{text-align:left}
+.inventory small{font-size:13px;display:block;color:var(--sub)}
+.inventory strong{font-size:17px;font-weight:750;overflow-wrap:anywhere}
+.inventory[data-order=yes] strong{color:#005940;background:var(--tint);border-radius:6px;padding:4px 6px}
+.inventory input{max-width:112px}
+.action{margin-top:18px;flex-wrap:wrap}textarea{display:block;width:100%;font:14px/1.5 ui-monospace,monospace;white-space:pre;margin-top:14px}
+[hidden],.mobile{display:none!important}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.notes div+div{border-left:1px solid var(--line);padding-left:20px}
+.notes p{margin:8px 0 0}
+a{color:var(--acc);text-underline-offset:3px}
+footer{padding:0 3px 84px}
+@media(max-width:710px){
+ main,header,footer{width:94%}
+ header{padding:15px 0}.intro{padding-top:20px}
+ .stats{grid-template-columns:1fr 1fr;gap:14px;padding:18px}
+ .stats div{padding-left:0;border:none}
+ .stats b{font-size:24px}
+ .project{grid-template-columns:44px 1fr 1fr 40px;gap:8px;padding:13px 0}
+ .project select{grid-column:2/4}.project button{grid-row:1;grid-column:4}
+ .project label:nth-child(3){grid-column:1/3}
+ .project output{grid-column:4;font-size:14px;align-self:end;padding-bottom:10px}
+ .project label:last-of-type{grid-column:3}
+ .mobile{display:block!important;font-size:12px;font-weight:500;color:var(--sub);margin-bottom:4px;text-align:right}
+ .head,.stockhead{display:none}
+ .inventory{grid-template-columns:1fr 1fr 1fr;gap:7px;padding:12px 0}
+ .inventory>label{grid-row:1;grid-column:2}
+ .inventory strong{grid-row:1;grid-column:3}
+ .inventory>span{display:flex;flex-direction:column;align-items:flex-end;line-height:1.2}
+ .inventory>div{align-self:center}
+ .notes{grid-template-columns:1fr}
+ .notes div+div{border:none;border-top:1px solid var(--line);padding:15px 0 0}
+ .brand{font-size:16px}.options label{font-size:14px}
+ h2{font-size:19px}
+}
+@media(max-width:375px){button{padding:7px 9px}.stats{gap:9px;padding:14px}.stats span{font-size:12px}.project{gap:6px}.project output{font-size:13px}.options{align-items:flex-end}}
+.guide-links{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:14px;align-items:center}
+.guide-links a{display:inline-flex;align-items:center;min-height:44px}
+#formula{scroll-margin-top:16px}
+#formula h2{grid-column:1/-1}
+#formula .math{color:var(--acc);font-weight:650}
+.stats,.project,.inventory,.options{overflow-wrap:anywhere}
+.project>*,.inventory>*,.notes>*,.options label{min-width:0}
+.calc-energy{display:flex;gap:8px 20px;flex-wrap:wrap;font-size:14px;color:var(--sub);padding:12px 2px 0}
+.calc-energy b{color:var(--text);white-space:nowrap}
+button,input,select{min-height:44px}
+@media(max-width:710px){
+ .project{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 72px;gap:8px}
+ .project b{grid-row:1;grid-column:1;align-self:center}
+ .project select{grid-row:1;grid-column:1/3;margin-left:44px;width:calc(100% - 44px)}
+ .project button{grid-row:1;grid-column:3;min-width:44px;justify-self:end}
+ .project label:nth-child(3){grid-column:1;grid-row:2}
+ .project label:last-of-type{grid-column:2;grid-row:2}
+ .project output{grid-row:2;grid-column:3;padding:0;align-self:end;line-height:44px;font-size:14px}
+ .project output:before{content:"Packs";display:block;font-size:12px;font-weight:500;color:var(--sub);line-height:18px;margin-bottom:4px}
+ :lang(zh) .project output:before{content:"所需包数"}
+ .inventory{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .inventory strong{font-size:15px;padding-inline:0}
+ .inventory label{align-self:start}
+ .inventory input{padding-inline:4px}
+ .inventory output{overflow-wrap:anywhere}
+ .options label{flex-wrap:wrap}
+ .guide-links{gap:0 14px}
+ .calc-energy{display:grid;gap:6px}
+ .calc-energy>span{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+}
+@media print{body{background:white}.guide-links,.action,button,#manual{display:none!important}section{break-inside:avoid}.stats{background:white;color:var(--text)}.stats div:first-child{color:var(--text)}}
+</style>
+</head><body>
+<header><div class="brand"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#123b36"/><path d="M6 20h16M7 17v-5m7 5V6m7 11V9" stroke="#d9f491" stroke-width="3"/></svg><span data-zh="天宏 · ST 系列" >Tianhong · ST series</span></div>
+<button type="button" id="language" lang="zh-Hans">中文</button></header>
+<main>
+<nav class="guide-links" aria-label="Receiving guides / 收货手册"><a href="../" lang="en">Kit receiving guide</a><a href="../zh/" lang="zh-Hans">中文收货手册</a><a data-zh="公式与算例 ↓" href="#formula">Formula and example ↓</a></nav>
+<div class="intro"><div class="eyebrow">18 V &nbsp; / &nbsp; ST-15 – ST-60</div>
+<h1 data-zh="电池包备货量计算器" >Battery pack reorder calculator</h1>
+<p data-zh="按项目填写套数及每套所需电池包数，再按型号核对可用库存，即可查看各型号还需采购多少包。" >Enter the number of sets and packs per set for each project. Check available stock by model to see how many packs you still need to order.</p></div>
+<div class="stats" role="status" aria-live="polite" aria-atomic="true"><div><span data-zh="需采购总包数" >Packs to order</span><b id="buy">30</b></div><div><span data-zh="项目需求" >Project demand</span><b id="must">48</b></div><div><span data-zh="备用包数" >Reserve packs</span><b id="buffer">5</b></div><div><span data-zh="已分配库存" >Stock allocated</span><b id="used">23</b></div></div>
+<div class="calc-energy" role="status" aria-live="polite">
+<span><span data-zh="项目所需标称能量（不含备用）">Nominal demand before reserve</span> <b id="demandWh">3,888 Wh</b></span>
+<span><span data-zh="需采购的标称能量">Nominal energy to order</span> <b id="orderWh">2,700 Wh</b></span>
+</div>
+<p id="errors" role="alert"></p>
+<section><div class="row"><h2 data-zh="1. 项目需求" >1. Project demand</h2><button type="button" id="reset"><span data-zh="载入示例" >Load example</span></button></div>
+<p data-zh="每行对应一个项目的一款型号。一个项目用到两款型号时请分两行填写。预填数字仅作示例。" >Use one line per project and model. For two models in a project, enter a separate line for each. The sample numbers are illustrative.</p>
+<div class="head project"><span data-zh="行号" >Line</span><span data-zh="型号" >Model</span><span data-zh="套数" class="right">Sets</span><span data-zh="每套包数" class="right">Packs per set</span><span data-zh="所需包数" class="right">Packs</span><span></span></div>
+<div id="projects"><div class="project"><b>P01</b><select><option>ST-15</option><option>ST-20</option><option>ST-25</option><option>ST-30</option><option>ST-40</option><option selected>ST-50</option><option>ST-60</option></select>
+ <label><span data-zh="项目套数" class="mobile">Sets</span><input class="kits" type="text" inputmode="numeric" autocomplete="off" data-min="1" data-max="99999" value="12"></label>
+ <label><span data-zh="每套电池数" class="mobile">Packs per set</span><input class="each" type="text" inputmode="numeric" autocomplete="off" data-min="1" data-max="99" value="2"></label>
+ <output>24</output><button class="remove" type="button">×</button></div><div class="project"><b>P02</b><select><option>ST-15</option><option>ST-20</option><option>ST-25</option><option>ST-30</option><option>ST-40</option><option selected>ST-50</option><option>ST-60</option></select>
+ <label><span data-zh="项目套数" class="mobile">Sets</span><input class="kits" type="text" inputmode="numeric" autocomplete="off" data-min="1" data-max="99999" value="16"></label>
+ <label><span data-zh="每套电池数" class="mobile">Packs per set</span><input class="each" type="text" inputmode="numeric" autocomplete="off" data-min="1" data-max="99" value="1"></label>
+ <output>16</output><button class="remove" type="button">×</button></div><div class="project"><b>P03</b><select><option>ST-15</option><option selected>ST-20</option><option>ST-25</option><option>ST-30</option><option>ST-40</option><option>ST-50</option><option>ST-60</option></select>
+ <label><span data-zh="项目套数" class="mobile">Sets</span><input class="kits" type="text" inputmode="numeric" autocomplete="off" data-min="1" data-max="99999" value="8"></label>
+ <label><span data-zh="每套电池数" class="mobile">Packs per set</span><input class="each" type="text" inputmode="numeric" autocomplete="off" data-min="1" data-max="99" value="1"></label>
+ <output>8</output><button class="remove" type="button">×</button></div></div>
+<div class="options"><button type="button" id="add"><span data-zh="+ 增加一行" >+ Add line</span></button><label><span data-zh="各型号备用比例" >Reserve per model</span><input class="rate" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="100" value="10">%</label></div>
+</section>
+<section><div class="row"><h2 data-zh="2. 库存与采购量" >2. Stock and orders</h2><button type="button" id="zero"><span data-zh="库存清零" >Zero stock</span></button></div>
+<p data-zh="只填已确认配置一致且可支配的库存，扣除损坏和其他订单占用的数量。下表均按电池包计数。" >Enter only free stock of the exact approved configuration. Exclude damaged packs and stock committed elsewhere. All quantities below are individual battery packs.</p>
+<div class="stockhead"><div data-zh="型号 · 18 V" >Model · 18 V</div><span data-zh="项目需求" >Required</span><span data-zh="备用" >Reserve</span><span data-zh="可用库存" >Available</span><span data-zh="需采购" >Order</span><span data-zh="余量" >Left over</span></div>
+<div data-model="ST-15" class="inventory" data-order="no">
+ <div><b>ST-15</b><small>1.5 Ah</small></div><span><span data-zh="项目需求" class="mobile">Required</span><output class="need">0</output></span>
+ <span><span data-zh="备用" class="mobile">Reserve</span><output class="extra">0</output></span>
+ <label><span data-zh="可用库存" class="mobile">Available</span><input class="avail" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="9999999" value="0"></label>
+ <strong><span data-zh="需采购" class="mobile">Order</span><output class="order">0</output></strong><span><span data-zh="余量" class="mobile">Left over</span><output class="left">0</output></span></div><div data-model="ST-20" class="inventory" data-order="no">
+ <div><b>ST-20</b><small>2.0 Ah</small></div><span><span data-zh="项目需求" class="mobile">Required</span><output class="need">8</output></span>
+ <span><span data-zh="备用" class="mobile">Reserve</span><output class="extra">1</output></span>
+ <label><span data-zh="可用库存" class="mobile">Available</span><input class="avail" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="9999999" value="11"></label>
+ <strong><span data-zh="需采购" class="mobile">Order</span><output class="order">0</output></strong><span><span data-zh="余量" class="mobile">Left over</span><output class="left">2</output></span></div><div data-model="ST-25" class="inventory" data-order="no">
+ <div><b>ST-25</b><small>2.5 Ah</small></div><span><span data-zh="项目需求" class="mobile">Required</span><output class="need">0</output></span>
+ <span><span data-zh="备用" class="mobile">Reserve</span><output class="extra">0</output></span>
+ <label><span data-zh="可用库存" class="mobile">Available</span><input class="avail" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="9999999" value="0"></label>
+ <strong><span data-zh="需采购" class="mobile">Order</span><output class="order">0</output></strong><span><span data-zh="余量" class="mobile">Left over</span><output class="left">0</output></span></div><div data-model="ST-30" class="inventory" data-order="no">
+ <div><b>ST-30</b><small>3.0 Ah</small></div><span><span data-zh="项目需求" class="mobile">Required</span><output class="need">0</output></span>
+ <span><span data-zh="备用" class="mobile">Reserve</span><output class="extra">0</output></span>
+ <label><span data-zh="可用库存" class="mobile">Available</span><input class="avail" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="9999999" value="0"></label>
+ <strong><span data-zh="需采购" class="mobile">Order</span><output class="order">0</output></strong><span><span data-zh="余量" class="mobile">Left over</span><output class="left">0</output></span></div><div data-model="ST-40" class="inventory" data-order="no">
+ <div><b>ST-40</b><small>4.0 Ah</small></div><span><span data-zh="项目需求" class="mobile">Required</span><output class="need">0</output></span>
+ <span><span data-zh="备用" class="mobile">Reserve</span><output class="extra">0</output></span>
+ <label><span data-zh="可用库存" class="mobile">Available</span><input class="avail" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="9999999" value="0"></label>
+ <strong><span data-zh="需采购" class="mobile">Order</span><output class="order">0</output></strong><span><span data-zh="余量" class="mobile">Left over</span><output class="left">0</output></span></div><div data-model="ST-50" class="inventory" data-order="yes">
+ <div><b>ST-50</b><small>5.0 Ah</small></div><span><span data-zh="项目需求" class="mobile">Required</span><output class="need">40</output></span>
+ <span><span data-zh="备用" class="mobile">Reserve</span><output class="extra">4</output></span>
+ <label><span data-zh="可用库存" class="mobile">Available</span><input class="avail" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="9999999" value="14"></label>
+ <strong><span data-zh="需采购" class="mobile">Order</span><output class="order">30</output></strong><span><span data-zh="余量" class="mobile">Left over</span><output class="left">0</output></span></div><div data-model="ST-60" class="inventory" data-order="no">
+ <div><b>ST-60</b><small>6.0 Ah</small></div><span><span data-zh="项目需求" class="mobile">Required</span><output class="need">0</output></span>
+ <span><span data-zh="备用" class="mobile">Reserve</span><output class="extra">0</output></span>
+ <label><span data-zh="可用库存" class="mobile">Available</span><input class="avail" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="9999999" value="0"></label>
+ <strong><span data-zh="需采购" class="mobile">Order</span><output class="order">0</output></strong><span><span data-zh="余量" class="mobile">Left over</span><output class="left">0</output></span></div>
+<div class="action"><button type="button" class="primary" id="copy"><span data-zh="复制采购表" >Copy order table</span></button><span id="notice" role="status"></span></div>
+<textarea id="manual" aria-label="Order table / 采购表" rows="9" readonly hidden></textarea>
+</section>
+<section class="notes" id="formula"><h2 data-zh="按型号计算需求、备用和采购量">Demand, reserve and orders by model</h2><div><h3 data-zh="备用量怎么算" >How the reserve works</h3>
+<p class="math" data-zh="需求包数 ＝ 同一型号各项目的（套数 × 每套包数）之和。">Demand = sum of (sets × packs per set) for the same model.</p>
+<p data-zh="备用包数 ＝ 需求包数 × 备用比例，每个型号只向上取整一次。" >Reserve = demand × reserve rate, rounded up once per model to a whole pack.</p>
+<p data-zh="采购量等于需求量加备用量再减可用库存，每个型号最低为零。最后汇总各型号采购量。" >Order = demand + reserve − available stock, with a minimum of zero for each model. Only then add the order quantities.</p>
+<p data-zh="示例中的 10% 仅用于演示。实际比例请按补货周期和历史需求决定。" >The example uses 10% for arithmetic only. Choose a reserve based on your own replenishment schedule and demand history.</p></div>
+<div><h3 data-zh="示例为何要采购 30 包" >Why the example needs 30 packs</h3>
+<p data-zh="ST-50 需求为 12 × 2 + 16 × 1 = 40 包。加上 4 包备用，扣除可用的 14 包，需采购 ST-50 共 30 包。" >ST-50 needs 12 × 2 + 16 × 1 = 40 packs. Add 4 spares and deduct 14 on hand. Order 30 ST-50 packs.</p>
+<p data-zh="ST-20 需要 8 包，备用量取整为 1 包。可用库存 11 包，余下 2 包。不能用这 2 包抵扣 ST-50 的缺口，因此只采购 28 包会少 2 包。" >ST-20 needs 8 packs plus 1 spare after rounding. With 11 in stock, 2 remain. Those 2 cannot cover the ST-50 shortfall, so ordering 28 would leave the project short.</p></div></section>
+<section id="nominal"><h2 data-zh="项目需要多少标称能量？">How much nominal energy do the projects require?</h2>
+<p data-zh="项目标称能量（Wh）＝ 各型号的 18 V × 容量（Ah）× 项目需求包数，再相加。计算采购标称能量时，将需求包数替换为需采购包数。">Nominal demand (Wh) = sum of 18 V × capacity (Ah) × packs required for each model. Use the order quantity instead to calculate the energy in the purchase.</p>
+<p><strong>40 × 90 Wh (ST-50) + 8 × 36 Wh (ST-20) = 3,888 Wh</strong></p>
+<p data-zh="本例采购 30 包 ST-50，共 30 × 90 Wh = 2,700 Wh。项目需求不含备用，采购量已计入备用并扣减库存。标称能量不能预测实际续航。">The example order contains 30 ST-50 packs, or 30 × 90 Wh = 2,700 Wh. Demand excludes spares. The order includes spares and accounts for available stock. Nominal energy alone cannot predict runtime.</p>
+<p><a href="../#energy" lang="en">Mixed-order energy worksheet</a> · <a href="../zh/#energy" lang="zh-Hans">混批电池瓦时核算</a></p></section>
+<noscript>Enable JavaScript to edit the example. 启用 JavaScript 即可修改示例数据。</noscript>
+</main>
+<footer><p data-zh="本表在本机计算，不提交订单，也不查询供应商实时库存。采购前请确认工具型号、滑轨、端子与充电器，单凭额定电压无法认定兼容。" >This worksheet calculates on your device. It does not submit orders or check a supplier’s live inventory. Confirm the exact tool, rail, terminals and charger before ordering. Rated voltage alone cannot establish compatibility.</p>
+<span data-zh="型号与容量来源" >Model and capacity source</span> · <a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/packs/#st-range" rel="noopener" target="_blank" lang="en">Tianhong 18 V battery packs</a> / <a href="https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/#st-range" rel="noopener" target="_blank" lang="zh-Hans">天宏锂电池包规格表</a>
+<p data-zh="本工具依据宁波天宏电子公开规格，由 AI 协助整理。项目需求与库存均为虚构示例。" >Prepared with AI assistance using published Tianhong specifications. Quantities and stock levels are fictional examples.</p></footer>
+<script>(() => {
+'use strict';
+const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
+const projects=$('#projects'), ledger=all('.inventory'), sample=Array.from(projects.children,n=>n.cloneNode(true));
+const fields=()=>all('#projects .project');
+let zh=location.hash==="#zh",version=0,table='';
+const tr=(en,cn)=>zh?cn:en;
+function label(){
+ document.documentElement.lang=tr('en','zh-Hans');
+ $('#language').lang=tr('zh-Hans','en');
+ $('#language').textContent=tr('中文','English');
+ all('[data-zh]').forEach(e=>{if(!e.dataset.en)e.dataset.en=e.textContent;e.textContent=tr(e.dataset.en,e.dataset.zh)});
+ fields().forEach((p,i)=>{
+  const id='P'+String(i+1).padStart(2,'0'); p.querySelector('b').textContent=id;
+  const add=(s,en,cn)=>p.querySelector(s).setAttribute('aria-label',id+' '+tr(en,cn));
+  add('select','Model','型号');add('.kits','Sets','项目套数');add('.each','Packs per set','每套包数');add('output','Packs required','需求包数');add('button','Remove line','删除本行');
+  p.querySelector('button').disabled=fields().length===1;
+ });
+ ledger.forEach(r=>r.querySelector('input').setAttribute('aria-label',r.dataset.model+' '+tr('Available','可用库存')));
+ $('#add').disabled=fields().length>=24;
+ calculate();
+}
+function calculate(){
+ version++;table='';$('#notice').textContent='';$('#manual').hidden=true;$('#manual').value='';
+ let valid=true;
+ const number=e=>{
+  const v=e.value.trim();
+  const ok=/^\d{1,7}$/.test(v)&&+v>=+e.dataset.min&&+v<=+e.dataset.max;
+  e.setAttribute('aria-invalid',String(!ok)); if(!ok)valid=false;return ok?+v:null;
+ };
+ const rate=number($('.rate')),demand=Object.fromEntries(ledger.map(r=>[r.dataset.model,0]));
+ fields().forEach(p=>{
+  const kits=number(p.querySelector('.kits')),each=number(p.querySelector('.each'));
+  p.querySelector('output').textContent=kits===null||each===null?'—':kits*each;
+  demand[p.querySelector('select').value]+=kits*each;
+ });
+ const available=ledger.map(r=>number(r.querySelector('input')));
+ let demandWh=0,orderWh=0;
+ const totals={buy:0,must:0,buffer:0,used:0};
+ const lines=[tr('Model\tCapacity\tDemand\tReserve %\tReserve packs\tAvailable\tOrder\tLeft over','型号\t额定容量\t需求包数\t备用比例\t备用包数\t可用库存\t需采购\t余量')];
+ ledger.forEach((r,i)=>{
+  const model=r.dataset.model,need=demand[model],extra=Math.ceil(need*rate/100),stock=available[i],target=need+extra;
+  const order=Math.max(0,target-stock),left=Math.max(0,stock-target);
+  const nominalWh=18*parseFloat(r.querySelector('small').textContent);
+  demandWh+=need*nominalWh;orderWh+=order*nominalWh;
+  const data={need,extra,order,left};
+  Object.entries(data).forEach(([key,value])=>r.querySelector('.'+key).textContent=valid?value:'—');
+  r.dataset.order=valid&&order>0?'yes':'no';
+  totals.buy+=order;totals.must+=need;totals.buffer+=extra;totals.used+=stock-left;
+  lines.push([model,r.querySelector('small').textContent,need,rate+'%',extra,stock,order,left].join('\t'));
+ });
+ Object.entries(totals).forEach(([key,v])=>$('#'+key).textContent=valid?v:'—');
+ $('#errors').textContent=valid?'':tr('Use whole numbers. Sets 1–99,999 · packs per set 1–99 · reserve 0–100% · stock 0–9,999,999.','请填写整数。套数 1–99,999，每套 1–99 包，备用比例 0–100%，库存 0–9,999,999。');
+ const fmt=n=>valid?n.toLocaleString(tr('en-US','zh-CN'))+' Wh':'—';
+ $('#demandWh').textContent=fmt(demandWh);$('#orderWh').textContent=fmt(orderWh);
+ $('#copy').disabled=!valid;
+ if(valid)table=lines.join('\n');
+}
+$('#language').onclick=()=>{
+ zh=!zh;
+ if(location.protocol==='https:'||location.protocol==='http:')history.replaceState(null,'',zh?'#zh':'#en');
+ label();
+};
+window.addEventListener('hashchange',()=>{
+ if(location.hash==='#zh'||location.hash==='#en'){zh=location.hash==='#zh';label()}
+});
+$('#add').onclick=()=>{
+ if(fields().length>=24)return;
+ const p=sample[0].cloneNode(true);
+ p.querySelector('select').value=fields().at(-1).querySelector('select').value;
+ p.querySelector('.kits').value='1';p.querySelector('.each').value='1';
+ projects.append(p);label();p.querySelector('select').focus();
+};
+projects.addEventListener('click',e=>{
+ if(e.target.classList.contains('remove')&&fields().length>1){e.target.closest('.project').remove();label()}
+});
+$('#reset').onclick=()=>{
+ projects.replaceChildren(...sample.map(e=>e.cloneNode(true)));
+ all('input').forEach(e=>e.value=e.defaultValue);label();
+};
+$('#zero').onclick=()=>{ledger.forEach(e=>e.querySelector('input').value='0');calculate()};
+$('main').addEventListener('input',e=>{if(e.target.matches('input,select'))calculate()});
+$('main').addEventListener('change',e=>{if(e.target.matches('select'))calculate()});
+$('#copy').onclick=async()=>{
+ if(!table)return;
+ const tick=version,el=$('#manual');
+ try{await navigator.clipboard.writeText(table);if(tick===version)$('#notice').textContent=tr('Copied for your spreadsheet.','采购表已复制，可粘贴至电子表格。')}
+ catch{
+  if(tick!==version)return;
+  el.hidden=false;el.value=table;el.focus();el.select();
+  $('#notice').textContent=tr('Copy the selected text below.','请复制下方已选中的表格。');
+ }
+};
+label();
+})();
+</script>
+</body></html>

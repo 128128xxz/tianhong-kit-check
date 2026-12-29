@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tianhong battery and tool worksheets</title>
+    <link>https://128128xxz.github.io/tianhong-kit-check/</link>
+    <description>English and Chinese tools for planning battery orders and checking cordless tool kits. 天宏电池备货及工具套装收货核对。</description>
+    <atom:link href="https://128128xxz.github.io/tianhong-kit-check/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 29 Dec 2026 04:13:11 GMT</lastBuildDate>
+    <item>
+      <title>18 V battery reorder calculator · ST 系列电池备货量计算器</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/stock/</link>
+      <guid isPermaLink="true">https://128128xxz.github.io/tianhong-kit-check/stock/</guid>
+      <description>Pool demand by model, round the reserve and deduct stock. See why 48 packs of demand require a purchase of 30 in this example. 按型号核算备用包与采购瓦时。</description>
+    </item>
+    <item>
+      <title>Cordless tool kit receiving calculator</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/</link>
+      <guid isPermaLink="true">https://128128xxz.github.io/tianhong-kit-check/</guid>
+      <description>Count matching tools, batteries and chargers, then check a mixed order of 90 Wh packs.</description>
+    </item>
+    <item>
+      <title>电动工具套装收货核对与混批电池瓦时计算</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/zh/</link>
+      <guid isPermaLink="true">https://128128xxz.github.io/tianhong-kit-check/zh/</guid>
+      <description>按指定型号核对主机、电池和充电器，查找混装电池造成的缺口。</description>
+    </item>
+  </channel>
+</rss>
