@@ -16,6 +16,12 @@ A hypothetical delivery has 24 tools, 24 batteries and 24 chargers. Only 22 char
 
 The two extra chargers use an internal placeholder in the receipt file. They contribute zero to the count of ordered chargers. The example is a stock reconciliation exercise, with no conclusion about electrical compatibility.
 
+### Receiving by model
+
+Use the [illustrated inspection sheet](https://tianhong-kit-card.pages.dev/) or [中文到货核对单](https://tianhong-kit-card.pages.dev/zh/) to match the tool, pack and charging cradle before counting a delivery. The sheet prints the work order, marked checks and your notes. Print before leaving the page. Entries clear when you leave it.
+
+[work_order.py](work_order.py) checks a different part of the workflow. It compares three model fields in a single order and flags a swapped column, a duplicate, a missing code or a different model. Run `python3 work_order.py` for five examples. Only the first matches all three expected codes. This check trims spaces and ignores letter case, whereas the CSV quantity checker below preserves case.
+
 ## Run locally
 
 Use Python 3.9 or newer. No dependencies, account or file upload are needed.
