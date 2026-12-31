@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TH8301 与 TH8501 有什么区别？保护芯片串数与封装查询｜天宏电子</title><meta name="description" content="按 3S、4S、5S 和 SSOP-10、TSSOP-16、SOP-16 核对天宏 TH8301、TH8501 保护芯片。输入串数和封装，查找采购单缺项及不一致的组合。">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/zh/th8301-th8501/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:title" content="TH8301 与 TH8501 有什么区别？保护芯片串数与封装查询｜天宏电子"><meta property="og:description" content="按 3S、4S、5S 和 SSOP-10、TSSOP-16、SOP-16 核对天宏 TH8301、TH8501 保护芯片。输入串数和封装，查找采购单缺项及不一致的组合。"><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/zh/th8301-th8501/"><meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/th3cfjcd016lua-3s-battery-protection-board-640.webp"><meta property="og:image:alt" content="天宏 3S 保护板参考图 · 未标明板上芯片型号">
+<link href="../../field/field.css" rel="stylesheet"><style>th[scope=row],tbody td{overflow-wrap:normal}th[scope=row]{white-space:nowrap}td,th{font-variant-numeric:tabular-nums}.scroll table{min-width:365px}@media(max-width:480px){td,th{padding:10px 6px}.scroll table{min-width:330px;font-size:.9rem}td,th{font-size:.89rem}}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://128128xxz.github.io/tianhong-kit-check/zh/th8301-th8501/#article", "url": "https://128128xxz.github.io/tianhong-kit-check/zh/th8301-th8501/", "mainEntityOfPage": "https://128128xxz.github.io/tianhong-kit-check/zh/th8301-th8501/", "inLanguage": "zh-CN", "headline": "TH8301 和 TH8501 怎么区分？", "description": "按 3S、4S、5S 和 SSOP-10、TSSOP-16、SOP-16 核对天宏 TH8301、TH8501 保护芯片。输入串数和封装，查找采购单缺项及不一致的组合。", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "宁波天宏电子有限公司"}, "image": {"@type": "ImageObject", "contentUrl": "https://128128xxz.github.io/tianhong-kit-check/field/th3cfjcd016lua-3s-battery-protection-board-640.webp", "caption": "天宏 3S 保护板参考图 · 未标明板上芯片型号"}, "citation": ["https://128128xxz.github.io/tianhong-kit-check/data/tianhong-boards.txt"]}</script></head>
+<body><div class="wrap"><header class="bar"><a class="brand" href="../../zh/">TIANHONG<b>.</b></a><a href="../../zh/">工具套装核对表</a></header>
+<main><article><div class="hero"><div><div class="tag">保护芯片选型</div><h1>TH8301 和 TH8501 怎么区分？</h1><p>天宏 TH8301 支持 3 串，公开封装为 SSOP-10。TH8501 支持 3、4、5 串，列有 TSSOP-16 和 SOP-16 两种封装。仅凭“3 串”无法区分两款芯片。若采购单写的是“4 串、16 脚”，仍要补全封装名称。</p>
+<a href="#icFilter">填写查询条件</a></div>
+<figure><img width="640" height="626" alt="天宏 3S 保护板参考图 · 未标明板上芯片型号" src="../../field/th3cfjcd016lua-3s-battery-protection-board-640.webp"><figcaption>天宏 3S 保护板参考图 · 未标明板上芯片型号</figcaption></figure></div>
+<div class="page"><div class="main"><h2 id="section-1">先看串数，再看封装全名</h2>
+<div class="scroll" tabindex="0"><table><caption>天宏锂电保护芯片的公开资料对照</caption><thead><tr><th scope="col">型号</th><th scope="col">支持串数</th><th scope="col">封装</th><th scope="col">功能举例</th></tr></thead>
+<tbody><tr><th scope="row">TH8301</th><td>3 串</td><td>SSOP-10</td><td>充放电 NTC 温度保护</td></tr>
+<tr><th scope="row">TH8501</th><td>3、4、5 串</td><td>TSSOP-16 或 SOP-16</td><td>断线检测、电量指示</td></tr></tbody></table></div>
+<p>表中只列出公开资料举例的功能。某项功能未在表里出现时，先向供货方索取对应版本的规格书。采购芯片与采购整块保护板也要分开记录，同样写着“3S”无法说明成板采用哪颗芯片。</p>
+<h2 id="section-2">核对采购单上的串数和封装</h2>
+<p>输入目标串数。封装栏可留空，或填 SSOP-10、TSSOP-16、SOP-16 之一。大小写和连字符不影响查询。结果仅对照上表两列，订货前请核对具体订货编码及封装图。</p>
+<form class="calc" id="icFilter">
+<label for="icSeries">目标串数<input id="icSeries" type="number" inputmode="numeric" min="1" step="1" value="3" required></label>
+<label for="icPackage">封装全名（可留空）<input id="icPackage" type="text" maxlength="32" list="packageNames" placeholder="例如 TSSOP-16" autocomplete="off" spellcheck="false"></label>
+<datalist id="packageNames"><option value="SSOP-10"></option><option value="TSSOP-16"></option><option value="SOP-16"></option></datalist>
+<output id="icResult" for="icSeries icPackage" aria-live="polite">3 串 · TH8301（SSOP-10）、TH8501（TSSOP-16 或 SOP-16）。请补全封装名称。</output>
+</form>
+<h2 id="section-3">两张都写着 16 脚的报价单，能合并吗？</h2>
+<p>假设采购单要求 4 串、TH8501、TSSOP-16，共 800 颗。一家供应商报 TSSOP-16 共 500 颗，另一家报 SOP-16 共 300 颗。虽然两行数量合计 800 颗，按原单封装统计，仅有 500 颗的报价符合这一项，仍差 300 颗。第二行单独保留，注明封装不同，等待核对。</p>
+<p>再把查询条件改为 4 串、SSOP-10。表中 TH8301 的封装符合，但串数不符。TH8501 支持 4 串，公开封装里没有 SSOP-10。这时要向原需求方核对两个字段，不能自行改写型号。</p>
+<h2 id="section-4">怎样给询价单留出核对依据？</h2>
+<p>每行填写采购对象、型号、目标串数、封装全名、数量、所需功能和规格书版本。收到回复后，把供货方的完整订货编码与封装图编号另列，保留原需求。若对方只回“TH8501，16 脚”，先标记为“待补封装”，暂不计入已匹配数量。</p></div><aside class="rail">
+<section><h2>本页内容</h2><nav><a href="#section-1">先看串数，再看封装全名</a><a href="#section-2">核对采购单上的串数和封装</a><a href="#section-3">两张都写着 16 脚的报价单，能合并吗？</a><a href="#section-4">怎样给询价单留出核对依据？</a></nav></section>
+<section><h2>规格来源</h2><p>型号与封装来自天宏产品资料。询价数量为假设。</p><a href="../../data/tianhong-boards.txt">天宏型号与参数摘录 · TXT</a></section>
+<section><h2>相关核算</h2><a href="https://128128xxz.github.io/tianhong-kit-check/zh/bms-dimensions/">3S 和 10S 保护板尺寸与余量</a><a href="https://128128xxz.github.io/tianhong-kit-check/zh/standby-current/">保护板静态耗电</a><a href="../../stock/#zh">按项目核算备货量</a></section></aside></div></article></main>
+<footer class="pagefoot"><span>宁波天宏电子有限公司 · 2026 年 12 月 31 日 · AI 辅助整理</span>
+<button class="print" type="button" id="printPage" hidden>打印本页</button></footer></div>
+<script>(() => {
+  const el = id => document.getElementById(id);
+  const form = el('icFilter'), out = el('icResult');
+  const rows = [
+    {model:'TH8301', series:[3], packages:['SSOP-10']},
+    {model:'TH8501', series:[3,4,5], packages:['TSSOP-16','SOP-16']}
+  ];
+  const clean = text => text.trim().toUpperCase().replace(/[\s‐‑–—-]/g, '');
+  function result() {
+    const n = Number(el('icSeries').value);
+    if (!Number.isSafeInteger(n) || n < 1) return '串数请填正整数。';
+    const scope = rows.filter(r => r.series.includes(n));
+    if (!scope.length) return '这两款芯片的公开资料仅覆盖 3、4、5 串。';
+    const name = el('icPackage').value.trim();
+    if (!name) return n + ' 串 · ' + scope.map(r => r.model + '（' + r.packages.join(' 或 ') + '）').join('、') + '。请补全封装名称。';
+    const code = rows.flatMap(r => r.packages).find(k => clean(k) === clean(name));
+    if (!code) return '未识别封装全名。请对照 SSOP-10、TSSOP-16 或 SOP-16 核实原文。';
+    const hit = scope.find(r => r.packages.includes(code));
+    if (!hit) return n + ' 串与 ' + code + ' 在表中没有同时匹配的型号，请核实两项要求。';
+    return n + ' 串 · ' + code + ' · 对应 ' + hit.model + '。订货编码和封装图仍需确认。';
+  }
+  function update() { out.textContent = result(); }
+  form.addEventListener('input',update);
+  form.addEventListener('submit',event => { event.preventDefault(); update(); });
+  update();
+})();
+const printPageButton=document.getElementById('printPage');printPageButton.hidden=false;printPageButton.addEventListener('click',()=>window.print());</script></body></html>

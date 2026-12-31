@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>电池放电记录怎么算 Ah 和 Wh？分段积分计算器与 CSV 示例｜天宏</title><meta name="description" content="输入三段电压、电流和持续秒数，核对放出的安时、瓦时和等效平均电压。提供可下载的分段记录和空白列，区分标称能量与实测区间电量。">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/zh/discharge-log/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:title" content="电池放电记录怎么算 Ah 和 Wh？分段积分计算器与 CSV 示例｜天宏"><meta property="og:description" content="输入三段电压、电流和持续秒数，核对放出的安时、瓦时和等效平均电压。提供可下载的分段记录和空白列，区分标称能量与实测区间电量。"><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/zh/discharge-log/"><meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/st-18v-five-cell-slide-battery-pack-720.webp"><meta property="og:image:alt" content="天宏 ST 系列五芯电池包 · 产品参考图">
+<link href="../../field/field.css" rel="stylesheet"><style>th[scope=row],tbody td{overflow-wrap:normal}th[scope=row]{white-space:nowrap}td,th{font-variant-numeric:tabular-nums}.scroll table{min-width:365px}@media(max-width:480px){td,th{padding:10px 6px}.scroll table{min-width:330px;font-size:.9rem}td,th{font-size:.89rem}}</style><style>.calc{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 7px}.calc label{font-size:.88rem}.calc input{font-size:1rem;padding:8px 5px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://128128xxz.github.io/tianhong-kit-check/zh/discharge-log/#article", "url": "https://128128xxz.github.io/tianhong-kit-check/zh/discharge-log/", "mainEntityOfPage": "https://128128xxz.github.io/tianhong-kit-check/zh/discharge-log/", "inLanguage": "zh-CN", "headline": "拿到放电记录，怎样从秒数算出 Ah 和 Wh？", "description": "输入三段电压、电流和持续秒数，核对放出的安时、瓦时和等效平均电压。提供可下载的分段记录和空白列，区分标称能量与实测区间电量。", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "宁波天宏电子有限公司"}, "image": {"@type": "ImageObject", "contentUrl": "https://128128xxz.github.io/tianhong-kit-check/field/st-18v-five-cell-slide-battery-pack-720.webp", "caption": "天宏 ST 系列五芯电池包 · 产品参考图"}, "citation": ["https://128128xxz.github.io/tianhong-kit-check/data/tianhong-ratings-zh.txt", "https://128128xxz.github.io/tianhong-kit-check/data/discharge-intervals.csv"]}</script></head>
+<body><div class="wrap"><header class="bar"><a class="brand" href="../../zh/">TIANHONG<b>.</b></a><a href="../../zh/">工具套装核对表</a></header>
+<main><article><div class="hero"><div><div class="tag">放电记录</div><h1>拿到放电记录，怎样从秒数算出 Ah 和 Wh？</h1><p>每一段先用电流乘以秒数，再除以 3600，得到该段的 Ah。若这一段电压和电流都恒定，再乘电压就得到 Wh。把各段分别加总。下面三段各放出 0.5 Ah，合计 1.5 Ah、26 Wh。</p>
+<a href="#intervals">填写查询条件</a></div>
+<figure><img width="720" height="362" alt="天宏 ST 系列五芯电池包 · 产品参考图" src="../../field/st-18v-five-cell-slide-battery-pack-720.webp"><figcaption>天宏 ST 系列五芯电池包 · 产品参考图</figcaption></figure></div>
+<div class="page"><div class="main"><h2 id="section-1">为什么同样是 0.5 Ah，三段的瓦时不同？</h2>
+<p>按放电方向记正值。下表是假设的三段恒定读数，用来演示如何复核导出表。每段都是半安时，甲段电压比丙段高 3 V，因而多放出 1.5 Wh。</p>
+<div class="scroll" tabindex="0"><table><caption>三段记录共 3150 秒，时长列使用每段持续时间</caption><thead><tr><th>段</th><th>电压 V</th><th>电流 A</th><th>时长 s</th><th>Ah</th><th>Wh</th></tr></thead><tbody>
+<tr><th>甲</th><td>19</td><td>2</td><td>900</td><td>0.5</td><td>9.5</td></tr>
+<tr><th>乙</th><td>17</td><td>4</td><td>450</td><td>0.5</td><td>8.5</td></tr>
+<tr><th>丙</th><td>16</td><td>1</td><td>1800</td><td>0.5</td><td>8</td></tr></tbody></table></div>
+<p><a href="../../data/discharge-intervals.csv" download>下载分段记录和空白计算列（CSV）</a>。表中列出起止秒数和核对答案。用电子表格打开，在 H2 输入 <code>=F2*(D2-C2)/3600</code>，在 I2 输入 <code>=E2*H2</code>，向下填充至第 4 行，与 J、K 列对照。G 列保留原始时长。</p>
+<h2 id="section-2">按自己的记录复算</h2>
+<p>只算一段时，把另外两段时长改成 0。电压、电流、时长依次填写。三段合计的 Wh 除以 Ah，可得到按放出电量加权的平均电压。表中读数为假设，未指定测试型号。</p>
+<form class="calc" id="intervals"><label for="v0">甲段电压（V）<input type="number" id="v0" value="19" min="0.01" max="1000" step="0.01" required></label><label for="i0">甲段电流（A）<input type="number" id="i0" value="2" min="0" max="1000" step="0.001" required></label><label for="t0">甲段时长（秒）<input type="number" id="t0" value="900" min="0" max="10000000" step="1" required></label><label for="v1">乙段电压（V）<input type="number" id="v1" value="17" min="0.01" max="1000" step="0.01" required></label><label for="i1">乙段电流（A）<input type="number" id="i1" value="4" min="0" max="1000" step="0.001" required></label><label for="t1">乙段时长（秒）<input type="number" id="t1" value="450" min="0" max="10000000" step="1" required></label><label for="v2">丙段电压（V）<input type="number" id="v2" value="16" min="0.01" max="1000" step="0.01" required></label><label for="i2">丙段电流（A）<input type="number" id="i2" value="1" min="0" max="1000" step="0.001" required></label><label for="t2">丙段时长（秒）<input type="number" id="t2" value="1800" min="0" max="10000000" step="1" required></label><output id="logged" aria-live="polite">合计 1.5 Ah · 26 Wh · 加权平均电压 17.333 V</output></form>
+<h2 id="section-3">同一份记录，哪些算法会算错？</h2>
+<p>如果设备给出的是从开机开始累计的 900、1350、3150 秒，先算相邻两行之差。第二段持续 450 秒，直接用 1350 秒乘 4 A 会把这一段多算 1 Ah。</p>
+<p>电压和电流都在变化时，使用同一时刻配对的电压与电流求功率，再按各段时长累计。两列平均数相乘通常不等于平均功率。若只保留了分段采样点，上述结果是按段近似，需先查清设备采用的积分方法。</p>
+<h2 id="section-4">和天宏电池标称值怎么核对？</h2>
+<p>天宏 ST-15 的标称值为 18 V、1.5 Ah，按铭牌换算为 27 Wh。上面算例的 1.5 Ah 恰好相同，但记录区间的能量是 26 Wh。未核实样品编号、完整放电区间、测试条件和判定依据前，不能据此给 ST-15 下检验结论。</p></div><aside class="rail">
+<section><h2>本页内容</h2><nav><a href="#section-1">为什么同样是 0.5 Ah，三段的瓦时不同？</a><a href="#section-2">按自己的记录复算</a><a href="#section-3">同一份记录，哪些算法会算错？</a><a href="#section-4">和天宏电池标称值怎么核对？</a></nav></section>
+<section><h2>规格来源</h2><p>天宏 ST-15 额定参数仅用于对照。三段放电记录是假设数据。</p><a href="../../data/tianhong-ratings-zh.txt">天宏型号与参数摘录 · TXT</a><a href="../../data/discharge-intervals.csv">分段核算表 · CSV</a></section>
+<section><h2>相关核算</h2><a href="https://128128xxz.github.io/tianhong-kit-check/zh/battery-label/">电池铭牌与标称能量</a><a href="https://128128xxz.github.io/tianhong-kit-check/zh/charge-time/">充电时间估算</a><a href="https://128128xxz.github.io/tianhong-kit-check/zh/standby-current/">保护板静态耗电</a><a href="../../stock/#zh">按项目核算备货量</a></section></aside></div></article></main>
+<footer class="pagefoot"><span>宁波天宏电子有限公司 · 2026 年 12 月 31 日 · AI 辅助整理</span>
+<button class="print" type="button" id="printPage" hidden>打印本页</button></footer></div>
+<script>(()=>{const f=document.getElementById('intervals'),o=document.getElementById('logged');
+function show(){if(!f.checkValidity()){o.textContent='请检查数值范围，时长填非负整数秒。';return}
+let a=0,w=0;for(let j=0;j<3;j++){let [v,i,t]=['v','i','t'].map(k=>Number(document.getElementById(k+j).value));let x=i*t/3600;a+=x;w+=x*v}
+let n=x=>x>0&&x<0.0005?'不足 0.001':String(+x.toFixed(3));
+o.textContent='合计 '+n(a)+' Ah · '+n(w)+' Wh · '+(a?'加权平均电压 '+n(w/a)+' V':'放出电量为零，无法求平均电压')}
+f.addEventListener('input',show);f.addEventListener('submit',e=>e.preventDefault());show()})();
+const printPageButton=document.getElementById('printPage');printPageButton.hidden=false;printPageButton.addEventListener('click',()=>window.print());</script></body></html>

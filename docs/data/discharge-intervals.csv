@@ -1,0 +1,4 @@
+﻿record_type,segment,start_s,end_s,V,A,elapsed_s,calculated_Ah,calculated_Wh,example_Ah,example_Wh
+hypothetical,甲,0,900,19,2,900,,,0.5,9.5
+hypothetical,乙,900,1350,17,4,450,,,0.5,8.5
+hypothetical,丙,1350,3150,16,1,1800,,,0.5,8.0

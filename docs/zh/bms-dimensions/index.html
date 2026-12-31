@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3S、10S 锂电池保护板尺寸表与安装空间计算器｜天宏电子</title><meta name="description" content="对照天宏 TH3CFJCD016LUA 三串保护板和 10S 保护板的三向尺寸。输入图纸上的可用空间，分别核算按原方向和转过 90° 后各轴余量，识别需要补图的位置。">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/zh/bms-dimensions/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:title" content="3S、10S 锂电池保护板尺寸表与安装空间计算器｜天宏电子"><meta property="og:description" content="对照天宏 TH3CFJCD016LUA 三串保护板和 10S 保护板的三向尺寸。输入图纸上的可用空间，分别核算按原方向和转过 90° 后各轴余量，识别需要补图的位置。"><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/zh/bms-dimensions/"><meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/th3cfjcd016lua-3s-battery-protection-board-640.webp"><meta property="og:image:alt" content="TH3CFJCD016LUA · 天宏三串保护板">
+<link href="../../field/field.css" rel="stylesheet"><style>th[scope=row],tbody td{overflow-wrap:normal}th[scope=row]{white-space:nowrap}td,th{font-variant-numeric:tabular-nums}.scroll table{min-width:365px}@media(max-width:480px){td,th{padding:10px 6px}.scroll table{min-width:330px;font-size:.9rem}td,th{font-size:.89rem}}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://128128xxz.github.io/tianhong-kit-check/zh/bms-dimensions/#article", "url": "https://128128xxz.github.io/tianhong-kit-check/zh/bms-dimensions/", "mainEntityOfPage": "https://128128xxz.github.io/tianhong-kit-check/zh/bms-dimensions/", "inLanguage": "zh-CN", "headline": "保护板能放进外壳吗？先算三向余量", "description": "对照天宏 TH3CFJCD016LUA 三串保护板和 10S 保护板的三向尺寸。输入图纸上的可用空间，分别核算按原方向和转过 90° 后各轴余量，识别需要补图的位置。", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "宁波天宏电子有限公司"}, "image": {"@type": "ImageObject", "contentUrl": "https://128128xxz.github.io/tianhong-kit-check/field/th3cfjcd016lua-3s-battery-protection-board-640.webp", "caption": "TH3CFJCD016LUA · 天宏三串保护板"}, "citation": ["https://128128xxz.github.io/tianhong-kit-check/data/tianhong-boards.txt"]}</script></head>
+<body><div class="wrap"><header class="bar"><a class="brand" href="../../zh/">TIANHONG<b>.</b></a><a href="../../zh/">工具套装核对表</a></header>
+<main><article><div class="hero"><div><div class="tag">保护板图纸</div><h1>保护板能放进外壳吗？先算三向余量</h1><p>天宏 3S 保护板 TH3CFJCD016LUA 的公开尺寸为 33.4 × 35 × 1.6 mm。假设外壳可用空间是 36 × 34 × 3 mm，按原顺序摆放，第二个方向差 1 mm。把长短边对调，三个方向分别剩 1、0.6 和 1.4 mm。触片位置和尺寸公差仍需对图确认。</p>
+<a href="#envelopeForm">填写查询条件</a></div>
+<figure><img width="640" height="626" alt="TH3CFJCD016LUA · 天宏三串保护板" src="../../field/th3cfjcd016lua-3s-battery-protection-board-640.webp"><figcaption>TH3CFJCD016LUA · 天宏三串保护板</figcaption></figure></div>
+<div class="page"><div class="main"><h2 id="section-1">先按图纸核对三个方向</h2>
+<p>把图纸上的两条平面基准轴记为 X 和 Y，高度方向记为 Z。以下沿用厂家尺寸的书写顺序。只在纸面上比较两种朝向，转过 90° 时交换 X、Y 两个尺寸，Z 不变。</p>
+<div class="scroll" tabindex="0"><table><caption>天宏两款保护板的公开尺寸，单位为 mm</caption><thead><tr><th scope="col">产品</th><th scope="col">X</th><th scope="col">Y</th><th scope="col">Z</th></tr></thead><tbody>
+<tr><th scope="row">3S · TH3CFJCD016LUA</th><td>33.4</td><td>35</td><td>1.6</td></tr>
+<tr><th scope="row">10S 保护板</th><td>60</td><td>45</td><td>12</td></tr>
+</tbody></table></div>
+<p>每个方向的总余量等于图纸可用空间减去该方向的板件尺寸。外壳内有凸台或卡扣时，先从图纸取出实际可用的矩形空间。只知道外壳外尺寸时，还不能用它代替内腔尺寸。</p>
+<h2 id="section-2">输入可用空间，比较两种朝向</h2>
+<p>串数填 3 或 10，三个尺寸均以毫米计，最多保留两位小数。预填内腔尺寸为假设值。负数表示该方向空间不足，零表示按所填尺寸恰好相等。结果按 X、Y、Z 顺序排列。</p>
+<form class="calc" id="envelopeForm">
+<label for="boardSeries">保护板串数<input id="boardSeries" type="number" inputmode="numeric" min="3" max="10" step="1" value="3" required></label>
+<label for="spaceX">可用 X（mm）<input id="spaceX" type="number" inputmode="decimal" min="0.01" max="9999" step="0.01" value="36" required></label>
+<label for="spaceY">可用 Y（mm）<input id="spaceY" type="number" inputmode="decimal" min="0.01" max="9999" step="0.01" value="34" required></label>
+<label for="spaceZ">可用 Z（mm）<input id="spaceZ" type="number" inputmode="decimal" min="0.01" max="9999" step="0.01" value="3" required></label>
+<output id="marginResult" for="boardSeries spaceX spaceY spaceZ" aria-live="polite">3S · 原方向 2.6、-1、1.4 mm（Y 不足） · 转 90° 1、0.6、1.4 mm（三向均有余量）</output>
+</form>
+<h2 id="section-3">为什么平面面积够了还会卡住？</h2>
+<p>上面的算例中，可用面积是 36 × 34 = 1,224 mm²，板件投影面积按矩形算是 33.4 × 35 = 1,169 mm²。两者相差 55 mm²，但原方向的 Y 轴仍差 1 mm。若触片只能朝向指定一侧，另一种朝向的正余量无法解决这个问题。</p>
+<p>再看 10S 板。假设内腔为 61 × 46 × 11.8 mm，X、Y 各多 1 mm，Z 仍差 0.2 mm。此时在平面内旋转不会改变高度差。</p>
+<h2 id="section-4">把计算结果写进询价单</h2>
+<p>注明板号、串数、外壳图纸版本及 X、Y 轴方向，再列出三向总余量。若图纸没有注明板件尺寸是否覆盖最高元件和凸出的触片，请供货方补充标有基准边、触片坐标、最大外形和公差的尺寸图。只有在板件居中的假设下，某一方向的总余量才可平分到两侧。实物能否装配还要以确认图和样件为准。</p></div><aside class="rail">
+<section><h2>本页内容</h2><nav><a href="#section-1">先按图纸核对三个方向</a><a href="#section-2">输入可用空间，比较两种朝向</a><a href="#section-3">为什么平面面积够了还会卡住？</a><a href="#section-4">把计算结果写进询价单</a></nav></section>
+<section><h2>规格来源</h2><p>板件尺寸来自天宏公开资料。内腔尺寸为演算示例。</p><a href="../../data/tianhong-boards.txt">天宏型号与参数摘录 · TXT</a></section>
+<section><h2>相关核算</h2><a href="https://128128xxz.github.io/tianhong-kit-check/zh/th8301-th8501/">TH8301 与 TH8501 串数、封装查询</a><a href="https://128128xxz.github.io/tianhong-kit-check/zh/standby-current/">保护板静态耗电</a><a href="../../stock/#zh">按项目核算备货量</a></section></aside></div></article></main>
+<footer class="pagefoot"><span>宁波天宏电子有限公司 · 2026 年 12 月 31 日 · AI 辅助整理</span>
+<button class="print" type="button" id="printPage" hidden>打印本页</button></footer></div>
+<script>(() => {
+  const el = id => document.getElementById(id);
+  const form = el('envelopeForm'), out = el('marginResult');
+  function update() {
+    const n = Number(el('boardSeries').value);
+    if (n !== 3 && n !== 10) { out.textContent = '公开尺寸只列出 3 串和 10 串，请填 3 或 10。'; return; }
+    const dims = ['spaceX','spaceY','spaceZ'].map(id => Number(el(id).value));
+    if (dims.some(x => !Number.isFinite(x) || x < 0.01 || x > 9999 || Math.abs(x * 100 - Math.round(x * 100)) > 1e-8)) {
+      out.textContent = '三向尺寸均需填写 0.01 至 9999 mm，最多保留两位小数。'; return;
+    }
+    const space = dims.map(x => Math.round(x * 100));
+    const [x,y,z] = n === 3 ? [3340,3500,160] : [6000,4500,1200];
+    function margins(board) {
+      const delta = space.map((v,i) => v - board[i]);
+      const axes = ['X','Y','Z'];
+      const less = axes.filter((a,i) => delta[i] < 0);
+      const same = axes.filter((a,i) => delta[i] === 0);
+      const flags = [];
+      if (less.length) flags.push(less.join('、') + ' 不足');
+      if (same.length) flags.push(same.join('、') + ' 无余量');
+      return delta.map(v => v / 100).join('、') + ' mm（' + (flags.join('，') || '三向均有余量') + '）';
+    }
+    out.textContent = n + 'S · 原方向 ' + margins([x,y,z]) + ' · 转 90° ' + margins([y,x,z]);
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('submit', event => { event.preventDefault(); update(); });
+  update();
+})();
+const printPageButton=document.getElementById('printPage');printPageButton.hidden=false;printPageButton.addEventListener('click',()=>window.print());</script></body></html>

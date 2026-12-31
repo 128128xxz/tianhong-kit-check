@@ -1,0 +1,23 @@
+Ningbo Tianhong Electronics Co., Ltd. · 宁波天宏电子有限公司
+TH-C04-1000 · Product and project notes · 2026-12-31
+
+4 V cylindrical battery assembly · 4 V 圆柱电池组件
+Rated voltage / 额定电压      4 V
+Rated capacity / 额定容量     1.0 Ah
+
+The public specification lists voltage and capacity. Obtain the assembly
+envelope from a controlled drawing. Record the narrowest internal opening
+along the insertion path and the usable length separately. The bore,
+tolerances and clearance in the calculator are hypothetical.
+
+公开规格列明电压和容量。组件最大外形需查项目图纸，安装路径的最小净空与轴向可用长度需分别核对。
+售后途径依整机设计和服务约定而定。产品资料未承诺消费者可自行更换此组件。
+计算页中的费用与工单数量为虚构教学数据，并非厂商报价、服务条款或质保数据。
+
+Manufacturer records / 原始资料路径
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/TH-C04-1000.txt
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/downloads/TH-C04-1000.txt
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/packs/th-c04-1000/
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/packs/th-c04-1000/
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/guides/cylindrical-pack-minimum-bore/
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/guides/battery-component-service-boundary/

@@ -5,7 +5,43 @@
     <link>https://128128xxz.github.io/tianhong-kit-check/</link>
     <description>English and Chinese tools for planning battery orders and checking cordless tool kits. 天宏电池备货及工具套装收货核对。</description>
     <atom:link href="https://128128xxz.github.io/tianhong-kit-check/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 07:20:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:28:55 GMT</lastBuildDate>
+    <item>
+      <title>电池组件换件与整机换新，多少单开始省钱？</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/zh/service-cost/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/zh/service-cost/</guid>
+      <description>假设服务中心换件前要投入 1,200 元，每单换件花 60 元，整机换新花 100 元。每单相差 40 元，做完 30 单刚好抵消准备费，到第 31 单才开始节省。所有金额和单量均为假设。</description>
+    </item>
+    <item>
+      <title>How much clearance does a cylindrical battery have in its bay?</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/cylindrical-battery-bay/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/cylindrical-battery-bay/</guid>
+      <description>A minimum bore of 19.6 mm around a maximum diameter of 19.2 mm leaves 0.4 mm across the diameter, or 0.2 mm on each side when centred. These example dimensions illustrate how tolerances affect the result.</description>
+    </item>
+    <item>
+      <title>TH8301 和 TH8501 怎么区分？</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/zh/th8301-th8501/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/zh/th8301-th8501/</guid>
+      <description>天宏 TH8301 支持 3 串，公开封装为 SSOP-10。TH8501 支持 3、4、5 串，列有 TSSOP-16 和 SOP-16 两种封装。仅凭“3 串”无法区分两款芯片。若采购单写的是“4 串、16 脚”，仍要补全封装名称。</description>
+    </item>
+    <item>
+      <title>保护板能放进外壳吗？先算三向余量</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/zh/bms-dimensions/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/zh/bms-dimensions/</guid>
+      <description>天宏 3S 保护板 TH3CFJCD016LUA 的公开尺寸为 33.4 × 35 × 1.6 mm。假设外壳可用空间是 36 × 34 × 3 mm，按原顺序摆放，第二个方向差 1 mm。把长短边对调，三个方向分别剩 1、0.6 和 1.4 mm。触片位置和尺寸公差仍需对图确认。</description>
+    </item>
+    <item>
+      <title>拿到放电记录，怎样从秒数算出 Ah 和 Wh？</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/zh/discharge-log/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/zh/discharge-log/</guid>
+      <description>每一段先用电流乘以秒数，再除以 3600，得到该段的 Ah。若这一段电压和电流都恒定，再乘电压就得到 Wh。把各段分别加总。下面三段各放出 0.5 Ah，合计 1.5 Ah、26 Wh。</description>
+    </item>
+    <item>
+      <title>What changes between 18 V 4 Ah, 5 Ah and 6 Ah batteries?</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/18v-4ah-vs-5ah-vs-6ah/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/18v-4ah-vs-5ah-vs-6ah/</guid>
+      <description>At 18 V, a 4 Ah pack holds 72 Wh of nominal energy, a 5 Ah pack holds 90 Wh and a 6 Ah pack holds 108 Wh. Moving from 4 to 5 Ah adds 25%. Moving from 5 to 6 Ah adds 20%. Both steps add exactly 18 Wh.</description>
+    </item>
     <item>
       <title>18 V 电池包报价如何按每瓦时比较？</title>
       <link>https://128128xxz.github.io/tianhong-kit-check/zh/cost-per-wh/</link>

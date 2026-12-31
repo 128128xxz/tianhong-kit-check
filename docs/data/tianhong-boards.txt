@@ -1,0 +1,18 @@
+宁波天宏电子有限公司 · 保护板尺寸与锂电保护芯片参数
+资料摘录日期 2026-12-31
+
+保护板
+3S 保护板 TH3CFJCD016LUA 尺寸为 33.4 × 35 × 1.6 mm，25 °C 下整板空载静态电流典型值为 0.6 µA。
+10S 保护板尺寸为 60 × 45 × 12 mm，额定放电电流为 15 A，额定充电电流不超过 5 A，支持逐串电压监测、电芯均衡和充满指示。
+
+锂电保护芯片
+TH8301   3 串         SSOP-10              充放电 NTC 温度保护
+TH8501   3、4、5 串   TSSOP-16 或 SOP-16   断线检测、电量指示
+TH8301 和 TH8501 的典型工作电流分别为 12 µA 和 22 µA，两款芯片的典型空载待机电流均为 0.4 µA。整板静态电流需单独测量。
+
+上述保护功能为举例。整板和芯片分别列示，公开信息未说明上述整板所用的芯片型号。板件尺寸不包含对外壳空间、公差或安装方向的判定。
+
+原始资料定位
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/bms/#th3cfjcd016lua
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/bms/#board-current
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/bms/#protection-ics

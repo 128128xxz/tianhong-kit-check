@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cylindrical Battery Bay Clearance Calculator | Bore Tolerances</title><meta name="description" content="Find the tightest point along a cylindrical battery bay. Compare the smallest permitted bore with the largest assembly and convert diametral clearance to a radial gap.">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/cylindrical-battery-bay/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:title" content="Cylindrical Battery Bay Clearance Calculator | Bore Tolerances"><meta property="og:description" content="Find the tightest point along a cylindrical battery bay. Compare the smallest permitted bore with the largest assembly and convert diametral clearance to a radial gap."><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/cylindrical-battery-bay/"><meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/th-c04-1000-4v-cylindrical-battery.webp"><meta property="og:image:alt" content="TH-C04-1000 · 4 V, 1.0 Ah cylindrical assembly">
+<link href="../field/field.css" rel="stylesheet"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://128128xxz.github.io/tianhong-kit-check/cylindrical-battery-bay/#article", "url": "https://128128xxz.github.io/tianhong-kit-check/cylindrical-battery-bay/", "mainEntityOfPage": "https://128128xxz.github.io/tianhong-kit-check/cylindrical-battery-bay/", "inLanguage": "en", "headline": "How much clearance does a cylindrical battery have in its bay?", "description": "Find the tightest point along a cylindrical battery bay. Compare the smallest permitted bore with the largest assembly and convert diametral clearance to a radial gap.", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "Ningbo Tianhong Electronics Co., Ltd."}, "image": {"@type": "ImageObject", "contentUrl": "https://128128xxz.github.io/tianhong-kit-check/field/th-c04-1000-4v-cylindrical-battery.webp", "caption": "TH-C04-1000 · 4 V, 1.0 Ah cylindrical assembly"}, "citation": ["https://128128xxz.github.io/tianhong-kit-check/data/th-c04-1000.txt"]}</script></head>
+<body><div class="wrap"><header class="bar"><a class="brand" href="../">TIANHONG<b>.</b></a><a href="../">Kit checker</a></header>
+<main><article><div class="hero"><div><div class="tag">Drawing review</div><h1>How much clearance does a cylindrical battery have in its bay?</h1><p>A minimum bore of 19.6 mm around a maximum diameter of 19.2 mm leaves 0.4 mm across the diameter, or 0.2 mm on each side when centred. These example dimensions illustrate how tolerances affect the result.</p>
+<a href="#boreForm">Use the calculator</a></div>
+<figure><img width="608" height="1150" alt="TH-C04-1000 · 4 V, 1.0 Ah cylindrical assembly" src="../field/th-c04-1000-4v-cylindrical-battery.webp"><figcaption>TH-C04-1000 · 4 V, 1.0 Ah cylindrical assembly</figcaption></figure></div>
+<div class="page"><div class="main"><h2 id="section-1">Which opening controls the clearance?</h2>
+<p>Consider a straight bay with a round entrance and a second, narrower circular opening at an internal rib. A sample might pass the entrance and still stop at the rib. Use the smallest allowed diameter at each location, then compare the tighter opening with the largest allowed assembly.</p>
+<p>Tianhong lists the TH-C04-1000 as a 4 V, 1.0 Ah cylindrical battery assembly. Those ratings tell you nothing about its outside diameter. All dimensions below are hypothetical. Replace them with limits from the drawings for your project.</p>
+<form class="calc" id="boreForm"><label for="bore0">Entrance diameter (mm)<input type="number" id="bore0" value="20.00" min="0.01" max="10000" step="0.01" required></label><label for="bore1">Entrance deduction (mm)<input type="number" id="bore1" value="0.20" min="0" max="10000" step="0.01" required></label><label for="bore2">Rib opening (mm)<input type="number" id="bore2" value="19.70" min="0.01" max="10000" step="0.01" required></label><label for="bore3">Rib deduction (mm)<input type="number" id="bore3" value="0.10" min="0" max="10000" step="0.01" required></label><label for="bore4">Assembly diameter (mm)<input type="number" id="bore4" value="19.00" min="0.01" max="10000" step="0.01" required></label><label for="bore5">Assembly addition (mm)<input type="number" id="bore5" value="0.20" min="0" max="10000" step="0.01" required></label><output id="boreResult" aria-live="polite" for="bore0 bore1 bore2 bore3 bore4 bore5">Limiting section: rib opening 19.6 mm · Diametral clearance 0.4 mm · Centred radial gap 0.2 mm</output></form>
+<p>Enter tolerance magnitudes as positive numbers or zero. For a bore marked 20.00 mm +0.10/−0.20, enter 20.00 and 0.20. If your drawing already gives a minimum bore, enter that limit and use zero for the deduction. Apply the same rule to a known maximum assembly diameter.</p>
+<h2 id="section-2">Why the nominal gap can be misleading</h2>
+<div class="scroll" tabindex="0"><table><caption>Example drawing limits in millimetres</caption><thead><tr><th scope="col">Station</th><th scope="col">Nominal</th><th scope="col">Critical deviation</th><th scope="col">Limit</th></tr></thead><tbody>
+<tr><th scope="row">Bay entrance</th><td>20.00</td><td>−0.20</td><td>19.80 min</td></tr>
+<tr><th scope="row">Rib opening</th><td>19.70</td><td>−0.10</td><td>19.60 min</td></tr>
+<tr><th scope="row">Assembly envelope</th><td>19.00</td><td>+0.20</td><td>19.20 max</td></tr></tbody></table></div>
+<p>Using the nominal rib diameter gives (19.70 − 19.00) ÷ 2 = 0.35 mm per side. At the limiting dimensions the result drops to (19.60 − 19.20) ÷ 2 = 0.20 mm. The two diameter tolerances together consume 0.15 mm of the centred gap on each side.</p>
+<h2 id="section-3">What to record on a sample report</h2>
+<ul><li>Identify each section by its distance from a common end face. Record the drawing revision, sample ID and actual readings in separate columns. A single measured sample cannot establish the permitted limits for a production run.</li>
+<li>Check whether the assembly drawing includes any covering or projections. Use the largest envelope that has to pass through the opening.</li>
+<li>Zero clearance means the limiting diameters coincide. A negative result indicates overlap at the stated limits. A positive result still leaves open questions about offset, irregular ribs, usable length and the end cap.</li></ul>
+<p>Halving the difference assumes round, concentric sections. For an offset opening or a local boss, compare the actual profiles along the insertion path. Keep the section drawings with the measurement record.</p></div><aside class="rail">
+<section><h2>On this page</h2><nav><a href="#section-1">Which opening controls the clearance?</a><a href="#section-2">Why the nominal gap can be misleading</a><a href="#section-3">What to record on a sample report</a></nav></section>
+<section><h2>Source records</h2><p>The manufacturer lists the electrical ratings. All dimensions here are hypothetical.</p><a href="../data/th-c04-1000.txt">Model records · TXT</a></section>
+<section><h2>Related tools</h2><a href="https://128128xxz.github.io/tianhong-kit-check/zh/service-cost/">Service cost comparison (中文)</a><a href="https://tianhong-label-check.deed.page/battery-capacity-retention/">Battery capacity retention</a><a href="../stock/">Battery reorder calculator</a></section></aside></div></article></main>
+<footer class="pagefoot"><span>Ningbo Tianhong Electronics Co., Ltd. · 31 Dec 2026 · Prepared with AI assistance</span>
+<button class="print" type="button" id="printPage" hidden>Print this page</button></footer></div>
+<script>(() => {
+ const form=document.getElementById('boreForm');
+ const out=document.getElementById('boreResult');
+ const inputs=Array.from(form.querySelectorAll('input'));
+ const say=s=>{out.textContent=s};
+ const cents=x=>Math.round(x*100);
+ function update(){
+  const values=inputs.map(f=>f.valueAsNumber);
+  const valid=inputs.every(f=>f.validity.valid&&Number.isFinite(f.valueAsNumber));
+  if(!valid)return say('Use positive diameters and nonnegative tolerance magnitudes, up to two decimal places.');
+  const [a,da,b,db,c,dc]=values.map(cents);
+  const entry=a-da,rib=b-db,low=Math.min(entry,rib),gap=low-c-dc;
+  if(low<=0)return say('The deduction must be smaller than the corresponding opening.');
+  const where=entry===rib?'both openings':entry<rib?'entrance':'rib opening';
+  const result='Limiting section: '+where+' '+low/100+' mm · ';
+  if(gap<0)return say(result+'Diametral overlap '+(-gap)/100+' mm at the stated limits');
+  if(gap===0)return say(result+'Zero diametral clearance at the stated limits');
+  say(result+'Diametral clearance '+gap/100+' mm · Centred radial gap '+gap/200+' mm');
+ }
+ form.addEventListener('submit',event=>event.preventDefault());
+ form.addEventListener('input',update);
+ update();
+})();
+const printPageButton=document.getElementById('printPage');printPageButton.hidden=false;printPageButton.addEventListener('click',()=>window.print());</script></body></html>

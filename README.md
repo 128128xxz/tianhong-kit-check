@@ -15,6 +15,17 @@
 - [18 V 5 Ah 电池充电要多久？](https://128128xxz.github.io/tianhong-kit-check/zh/charge-time/)
 - [18 V 电池包报价如何按每瓦时比较？](https://128128xxz.github.io/tianhong-kit-check/zh/cost-per-wh/)
 
+## Battery testing and design notes
+
+- [What changes between 18 V 4 Ah, 5 Ah and 6 Ah batteries?](https://128128xxz.github.io/tianhong-kit-check/18v-4ah-vs-5ah-vs-6ah/)
+- [拿到放电记录，怎样从秒数算出 Ah 和 Wh？](https://128128xxz.github.io/tianhong-kit-check/zh/discharge-log/)
+- [保护板能放进外壳吗？先算三向余量](https://128128xxz.github.io/tianhong-kit-check/zh/bms-dimensions/)
+- [TH8301 和 TH8501 怎么区分？](https://128128xxz.github.io/tianhong-kit-check/zh/th8301-th8501/)
+- [How much clearance does a cylindrical battery have in its bay?](https://128128xxz.github.io/tianhong-kit-check/cylindrical-battery-bay/)
+- [电池组件换件与整机换新，多少单开始省钱？](https://128128xxz.github.io/tianhong-kit-check/zh/service-cost/)
+- [How do you calculate battery capacity retention?](https://tianhong-label-check.deed.page/battery-capacity-retention/)
+- [How many equivalent full cycles do partial discharges add up to?](https://tianhong-label-check.deed.page/equivalent-full-cycles/)
+
 ## A battery and charger example
 
 A hypothetical delivery has 24 tools, 24 batteries and 24 chargers. Only 22 chargers match the purchase order. Count by model, and just **22 of 24 kits** have the specified parts.

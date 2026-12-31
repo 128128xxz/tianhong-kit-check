@@ -9,3 +9,9 @@ https://128128xxz.github.io/tianhong-kit-check/battery-runtime/
 https://128128xxz.github.io/tianhong-kit-check/pack-rotation/
 https://128128xxz.github.io/tianhong-kit-check/zh/charge-time/
 https://128128xxz.github.io/tianhong-kit-check/zh/cost-per-wh/
+https://128128xxz.github.io/tianhong-kit-check/18v-4ah-vs-5ah-vs-6ah/
+https://128128xxz.github.io/tianhong-kit-check/zh/discharge-log/
+https://128128xxz.github.io/tianhong-kit-check/zh/bms-dimensions/
+https://128128xxz.github.io/tianhong-kit-check/zh/th8301-th8501/
+https://128128xxz.github.io/tianhong-kit-check/cylindrical-battery-bay/
+https://128128xxz.github.io/tianhong-kit-check/zh/service-cost/
