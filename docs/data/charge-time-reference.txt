@@ -1,0 +1,22 @@
+Ningbo Tianhong Electronics Co., Ltd. | 宁波天宏电子有限公司
+Charge time reference · 31 December 2026
+
+Nominal charger current     2.5 Ah pack       5.0 Ah pack
+4 A                         approx. 55 min    approx. 95 min
+2.2 A                       approx. 90 min    approx. 170 min
+
+Each time applies only to its corresponding charger and pack combination.
+The 1.5 A wall charger is outside the table. There is no claim of cross-compatibility.
+Use measured cycle times and changeover intervals for the actual equipment.
+A minimum bay count based on estimates is a planning scenario, not a delivery commitment.
+
+The TH-902 5 Ah configuration specifies battery TH-69966 with the
+EA048-21500-220024DU desktop charger (21.5 V DC, 2.2 A).
+The example with a 4 A charger describes a separate configuration.
+
+Original product records
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/charging/#charging-times
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/tools/th-902/
+
+这四项约时只适用于各自对应的组合，不覆盖 1.5 A 插墙充。
+工具套装的配套关系应另核。周转间隔与批量计算均为假设值。

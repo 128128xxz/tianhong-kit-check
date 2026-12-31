@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Many Battery Chargers Do I Need? | Tianhong Batch Calculator</title>
+<meta name="description" content="Calculate the minimum independent charger bays needed for a batch of tool batteries by a deadline. Include changeover time and compare four Tianhong reference times.">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/charger-batch/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:title" content="How Many Battery Chargers Do I Need? | Tianhong Batch Calculator">
+<meta property="og:description" content="Calculate the minimum independent charger bays needed for a batch of tool batteries by a deadline. Include changeover time and compare four Tianhong reference times.">
+<meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/charger-batch/">
+<meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/th-902-hedge-trimmer-kit-charger.webp">
+<meta property="og:image:alt" content="Tianhong TH-69966 desktop charger, 2.2 A">
+<link href="../field/field.css" rel="stylesheet">
+<style>
+.presets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 12px}
+.presets button{border:1px solid #8aa49e;border-radius:4px;font-size:.92rem;line-height:1.45;padding:9px 11px;text-align:left;text-decoration:none}
+.presets button[aria-pressed=true]{background:#006956;border-color:#006956;color:#fff}
+.presets button:hover{box-shadow:inset 0 0 0 1px currentColor}
+.presets button strong{display:block;font-size:1.04rem}
+.presets[hidden]{display:none}
+@media print{.presets{display:none}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TechArticle","@id":"https://128128xxz.github.io/tianhong-kit-check/charger-batch/#article","url":"https://128128xxz.github.io/tianhong-kit-check/charger-batch/","mainEntityOfPage":"https://128128xxz.github.io/tianhong-kit-check/charger-batch/","inLanguage":"en","headline":"How many chargers do I need for 15 batteries in eight hours?","description":"Calculate the minimum independent charger bays needed for a batch of tool batteries by a deadline. Include changeover time and compare four Tianhong reference times.","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"Ningbo Tianhong Electronics Co., Ltd."},"image":{"@type":"ImageObject","contentUrl":"https://128128xxz.github.io/tianhong-kit-check/field/th-902-hedge-trimmer-kit-charger.webp","caption":"Desktop charger for TH-69966 · 2.2 A"},"citation":["https://128128xxz.github.io/tianhong-kit-check/data/charge-time-reference.txt","https://128128xxz.github.io/tianhong-kit-check/data/tianhong-ratings-en.txt"]}
+</script></head>
+<body><div class="wrap"><header class="bar"><a class="brand" href="../">TIANHONG<b>.</b></a><a href="../">Kit checker</a></header>
+<main><article><div class="hero"><div><div class="tag">Workshop planning</div>
+<h1>How many chargers do I need for 15 batteries in eight hours?</h1>
+<p>Four independent charging bays can finish 15 packs in 395 minutes if each charge takes 95 minutes and each changeover takes five. With three bays, the last packs finish at minute 495, missing the deadline by 15 minutes.</p>
+<a href="#batchForm">Calculate bays for your deadline</a></div>
+<figure><img width="930" height="559" alt="Tianhong TH-69966 desktop charger, 2.2 A" src="../field/th-902-hedge-trimmer-kit-charger.webp"><figcaption>TH-69966 desktop charger · 2.2 A · See the 170-minute example for 5 Ah.</figcaption></figure></div>
+<div class="page"><div class="main">
+<h2 id="section-1">Plan a batch</h2>
+<p>Start the clock when all packs are available and the first set can begin charging. Allow time between consecutive packs on each bay. Exclude any time reserved for final checks and collection from the available window.</p>
+<p id="refIntro">Choose a Tianhong reference time for the corresponding pack and charger configuration, or enter a measured time below. The 95-minute example uses the 4 A reference.</p>
+<div class="presets" id="times" role="group" aria-labelledby="refIntro" hidden>
+<button type="button" data-min="55" aria-pressed="false">2.5 Ah · 4 A<strong>55 min</strong></button>
+<button type="button" data-min="95" aria-pressed="true">5.0 Ah · 4 A<strong>95 min</strong></button>
+<button type="button" data-min="90" aria-pressed="false">2.5 Ah · 2.2 A<strong>90 min</strong></button>
+<button type="button" data-min="170" aria-pressed="false">5.0 Ah · 2.2 A<strong>170 min</strong></button>
+</div>
+<form class="calc" id="batchForm">
+<label for="batchPacks">Packs due<input type="number" inputmode="numeric" id="batchPacks" min="1" max="1000000" step="1" value="15" required></label>
+<label for="batchWindow">Available time (min)<input type="number" inputmode="numeric" id="batchWindow" min="1" max="1000000" step="1" value="480" required></label>
+<label for="batchCharge">Charge per pack (min)<input type="number" inputmode="numeric" id="batchCharge" min="1" max="1000000" step="1" value="95" required></label>
+<label for="batchGap">Changeover (min)<input type="number" inputmode="numeric" id="batchGap" min="0" max="1000000" step="1" value="5" required></label>
+<output id="batchResult" for="batchPacks batchWindow batchCharge batchGap" aria-live="polite">4 bays required. Each bay can finish up to 4 packs. Last pack ready at minute 395, with 85 min to spare.</output>
+</form>
+<noscript><p>The worked example below shows the calculation. Enable JavaScript to change the figures interactively.</p></noscript>
+<h2 id="section-2">Why five minutes can add a charger</h2>
+<p>In this example, a bay finishes its first pack at minute 95. The next three finish at minutes 195, 295 and 395. A fifth would finish at 495. Four bays can split the order into groups of 4, 4, 4 and 3.</p>
+<p>With immediate changeovers, five packs take 5 × 95 = 475 minutes per bay. Three bays then cover the entire order. Even a short delay can change the purchase quantity.</p>
+<p>To calculate capacity, add one changeover to the available minutes, divide by the sum of charge and changeover minutes, then round down. The extra changeover in the numerator accounts for the fact that no swap follows the last pack. Divide the order quantity by this capacity and round up to get the minimum number of bays.</p>
+<h2 id="section-3">Compare four charging schedules</h2>
+<p>The table keeps the original 15-pack order, 480-minute window and five-minute gap fixed. The times are approximate values from Tianhong for the corresponding configurations. The bay counts are calculated examples.</p>
+<div class="scroll" tabindex="0"><table><caption>Example capacity by pack and charger rating</caption>
+<thead><tr><th scope="col">Pack</th><th scope="col">Charger</th><th scope="col">Time per pack</th><th scope="col">Packs per bay</th><th scope="col">Bays needed</th></tr></thead>
+<tbody>
+<tr><th scope="row">2.5 Ah</th><td>4 A</td><td>55 min</td><td>8</td><td>2</td></tr>
+<tr><th scope="row">5.0 Ah</th><td>4 A</td><td>95 min</td><td>4</td><td>4</td></tr>
+<tr><th scope="row">2.5 Ah</th><td>2.2 A</td><td>90 min</td><td>5</td><td>3</td></tr>
+<tr><th scope="row">5.0 Ah</th><td>2.2 A</td><td>170 min</td><td>2</td><td>8</td></tr>
+</tbody></table></div>
+<p>The 1.5 A wall charger is outside this table. Check the approved battery and charger pairing before using a reference time. For the TH-69966 pack in the 5 Ah TH-902 kit, Tianhong specifies the EA048-21500-220024DU desktop charger rated at 21.5 V DC and 2.2 A.</p>
+<p>For the 170-minute example, six bays seem sufficient if you pool all the available minutes. Each bay can finish only two packs before the deadline, so six bays finish at most twelve packs. <a href="https://thecolony.ai/post/392cde9a-5121-44dd-96b7-81904868d848" hreflang="en">See the 1,440-schedule comparison</a> or <a href="../data/batch-bays.py" download>download the Python simulation</a>.</p>
+<h2 id="section-4">What counts as one bay?</h2>
+<p>Count each position that can complete a pack independently at the stated rate while the others run. A four-slot unit that charges one pack at a time counts as one charging bay. Check whether queued slots switch automatically and enter the observed delay.</p>
+<p>The estimate assumes equal charge times, balanced assignments and enough staff to handle simultaneous swaps. A finish exactly at the deadline counts. If a single charge takes longer than the window, the schedule needs an earlier start. Before ordering, verify the timing with a representative batch at the expected starting charge and record when the last pack becomes available.</p>
+</div><aside class="rail">
+<section><h2>On this page</h2><nav><a href="#section-1">Plan a batch</a><a href="#section-2">Changeover time</a><a href="#section-3">Four charging schedules</a><a href="#section-4">Counting independent bays</a></nav></section>
+<section><h2>Source records</h2><p>The reference times apply to specific configurations. Verify the actual turnaround and compatibility for your order.</p><a href="../data/charge-time-reference.txt">Tianhong charging times · TXT</a><a href="../data/tianhong-ratings-en.txt">Model records · TXT</a></section>
+<section><h2>Related tools</h2><a href="../pack-rotation/">Battery rotation during a shift</a><a href="../battery-runtime/">18 V battery runtime</a><a href="../stock/">Battery reorder calculator</a></section>
+</aside></div></article></main>
+<footer class="pagefoot"><span>Ningbo Tianhong Electronics Co., Ltd. · 31 Dec 2026 · Prepared with AI assistance</span><button class="print" type="button" id="printPage" hidden>Print this page</button></footer></div>
+<script>
+(() => {
+  const get = id => document.getElementById(id);
+  const panel = get('times'), form = get('batchForm'), out = get('batchResult');
+  const fields = ['batchPacks','batchWindow','batchCharge','batchGap'].map(get);
+  const buttons = [...panel.querySelectorAll('button')];
+  const units = (n, word) => n + ' ' + word + (n === 1 ? '' : 's');
+  function update() {
+    const [count, available, charge, gap] = fields.map(f => f.valueAsNumber);
+    for (const button of buttons) button.setAttribute('aria-pressed', String(charge === Number(button.dataset.min)));
+    if (!fields.every(f => f.validity.valid && Number.isSafeInteger(f.valueAsNumber))) {
+      out.textContent = 'Enter whole numbers from 1 to 1,000,000. Changeover time may be zero.';
+      return;
+    }
+    const capacity = Math.floor((available + gap) / (charge + gap));
+    if (!capacity) {
+      out.textContent = 'No pack can finish by the deadline. The first charge needs ' + (charge - available) + ' more min, even with a bay for every pack.';
+      return;
+    }
+    const bays = Math.ceil(count / capacity);
+    const rounds = Math.ceil(count / bays);
+    const end = rounds * charge + (rounds - 1) * gap;
+    const margin = end === available ? ', exactly at the deadline.' : ', with ' + (available - end) + ' min to spare.';
+    out.textContent = units(bays, 'bay') + ' required. Each bay can finish up to ' + units(capacity, 'pack') + '. Last pack ready at minute ' + end + margin;
+  }
+  for (const button of buttons) button.addEventListener('click', () => {
+    fields[2].value = button.dataset.min;
+    update();
+  });
+  form.addEventListener('input', update);
+  form.addEventListener('submit', e => { e.preventDefault(); update(); });
+  panel.hidden = false;
+  get('printPage').hidden = false;
+  get('printPage').addEventListener('click', () => window.print());
+  update();
+})();
+</script></body></html>

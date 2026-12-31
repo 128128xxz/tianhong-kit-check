@@ -5,7 +5,19 @@
     <link>https://128128xxz.github.io/tianhong-kit-check/</link>
     <description>English and Chinese tools for planning battery orders and checking cordless tool kits. 天宏电池备货及工具套装收货核对。</description>
     <atom:link href="https://128128xxz.github.io/tianhong-kit-check/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 08:28:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:16:20 GMT</lastBuildDate>
+    <item>
+      <title>36 件电池组件，每盘 12 格，为什么要备 4 盘？</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/zh/tray-count/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/zh/tray-count/</guid>
+      <description>假设工位按批号分盘，每格放 1 件。A 批两次送来 13 件和 12 件，共 25 件，要用 3 盘。B 批另有 11 件，单独用 1 盘。按总数混算只有 3 盘，实际少备了 1 盘。</description>
+    </item>
+    <item>
+      <title>How many chargers do I need for 15 batteries in eight hours?</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/charger-batch/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/charger-batch/</guid>
+      <description>Four independent charging bays can finish 15 packs in 395 minutes if each charge takes 95 minutes and each changeover takes five. With three bays, the last packs finish at minute 495, missing the deadline by 15 minutes.</description>
+    </item>
     <item>
       <title>电池组件换件与整机换新，多少单开始省钱？</title>
       <link>https://128128xxz.github.io/tianhong-kit-check/zh/service-cost/</link>

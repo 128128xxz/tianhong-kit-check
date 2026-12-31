@@ -15,3 +15,5 @@ https://128128xxz.github.io/tianhong-kit-check/zh/bms-dimensions/
 https://128128xxz.github.io/tianhong-kit-check/zh/th8301-th8501/
 https://128128xxz.github.io/tianhong-kit-check/cylindrical-battery-bay/
 https://128128xxz.github.io/tianhong-kit-check/zh/service-cost/
+https://128128xxz.github.io/tianhong-kit-check/charger-batch/
+https://128128xxz.github.io/tianhong-kit-check/zh/tray-count/

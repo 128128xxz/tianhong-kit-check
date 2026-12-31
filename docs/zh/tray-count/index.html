@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工位周转盘数量计算器｜天宏 TH-C04-1000 按批号分盘</title><meta name="description" content="粘贴批号和数量，合并同批记录后逐批计算周转盘数、末盘用量和空格数。以天宏 TH-C04-1000 为例，核对两批共 36 件为何需要 4 个 12 格周转盘。">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/zh/tray-count/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:title" content="工位周转盘数量计算器｜天宏 TH-C04-1000 按批号分盘"><meta property="og:description" content="粘贴批号和数量，合并同批记录后逐批计算周转盘数、末盘用量和空格数。以天宏 TH-C04-1000 为例，核对两批共 36 件为何需要 4 个 12 格周转盘。"><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/zh/tray-count/"><meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/th-c04-1000-4v-cylindrical-battery.webp"><meta property="og:image:alt" content="TH-C04-1000 · 4 V、1.0 Ah 圆柱电池组件">
+<link href="../../field/field.css" rel="stylesheet"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://128128xxz.github.io/tianhong-kit-check/zh/tray-count/#article", "url": "https://128128xxz.github.io/tianhong-kit-check/zh/tray-count/", "mainEntityOfPage": "https://128128xxz.github.io/tianhong-kit-check/zh/tray-count/", "inLanguage": "zh-CN", "headline": "36 件电池组件，每盘 12 格，为什么要备 4 盘？", "description": "粘贴批号和数量，合并同批记录后逐批计算周转盘数、末盘用量和空格数。以天宏 TH-C04-1000 为例，核对两批共 36 件为何需要 4 个 12 格周转盘。", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "宁波天宏电子有限公司"}, "image": {"@type": "ImageObject", "contentUrl": "https://128128xxz.github.io/tianhong-kit-check/field/th-c04-1000-4v-cylindrical-battery.webp", "caption": "TH-C04-1000 · 4 V、1.0 Ah 圆柱电池组件"}, "citation": ["https://128128xxz.github.io/tianhong-kit-check/data/th-c04-1000.txt"]}</script><style>
+#trayForm{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:start}
+#trayForm textarea{width:100%;min-width:0;resize:vertical;border:1px solid #7b9991;border-radius:3px;padding:10px 12px;font:1rem/1.5 ui-monospace,monospace;color:var(--fg)}
+#trayForm textarea:focus-visible{outline:3px solid #ec8c4a;outline-offset:3px}
+#trayForm button{display:block;margin-top:14px;font-size:.96rem}
+#trayDetails th{overflow-wrap:anywhere}
+#trayDetails tfoot{font-weight:700;border-top:2px solid var(--fg)}
+#trayDetails td{text-align:right}
+#trayDetails th:not(:first-child){text-align:right}
+@media(max-width:540px){#trayForm{grid-template-columns:1fr}#trayDetails th,#trayDetails td{font-size:.88rem;padding:9px 5px}}
+@media print{#trayForm button,#trayForm label{display:none}#trayDetails table{break-inside:auto}#trayDetails tr{break-inside:avoid}}
+</style></head>
+<body><div class="wrap"><header class="bar"><a class="brand" href="../../zh/">TIANHONG<b>.</b></a><a href="../../zh/">工具套装核对表</a></header>
+<main><article><div class="hero"><div><div class="tag">工位备盘 · TH-C04-1000</div><h1>36 件电池组件，每盘 12 格，为什么要备 4 盘？</h1><p>假设工位按批号分盘，每格放 1 件。A 批两次送来 13 件和 12 件，共 25 件，要用 3 盘。B 批另有 11 件，单独用 1 盘。按总数混算只有 3 盘，实际少备了 1 盘。</p>
+<a href="#trayForm">按我的批号算盘数</a></div>
+<figure><img width="608" height="1150" alt="TH-C04-1000 · 4 V、1.0 Ah 圆柱电池组件" src="../../field/th-c04-1000-4v-cylindrical-battery.webp"><figcaption>TH-C04-1000 · 4 V、1.0 Ah 圆柱电池组件</figcaption></figure></div>
+<div class="page"><div class="main"><h2 id="section-1">按批号计算周转盘数量</h2>
+<p>把同一时段、同一型号占用的周转盘放在一起算。每行填一个批号和件数，中间用空格、逗号或制表符分隔。可以从表格直接粘贴两列数据，去掉表头即可。</p>
+<p id="trayHint">同批分行会自动合并。批号区分大小写，保留开头的零。数量请用正整数，不加千位分隔符。</p>
+<form class="calc" id="trayForm">
+<label for="trayRows">批号与件数<textarea id="trayRows" rows="5" maxlength="60000" aria-describedby="trayHint" required spellcheck="false">A 13
+A 12
+B 11</textarea></label>
+<div><label for="traySize">每盘可用格数<input type="number" id="traySize" min="1" max="1000000" step="1" value="12" required></label><button type="reset" id="trayReset" hidden>恢复示例</button></div>
+<output id="trayResult" for="trayRows traySize" aria-live="polite">2 批共 36 件，分批需 4 盘，空 12 格。按总数混算仅需 3 盘，会少备 1 盘。</output></form>
+<noscript><p>当前显示示例数据。启用 JavaScript 后可按输入自动计算。</p></noscript>
+<div class="scroll" id="trayDetails" tabindex="0"><table><caption id="trayCaption">分批明细 · 每盘 12 格</caption>
+<thead><tr><th scope="col">批号</th><th scope="col">件数</th><th scope="col">盘数</th><th scope="col">末盘件数</th><th scope="col">空格数</th></tr></thead>
+<tbody id="trayBody"><tr><th scope="row">A</th><td>25</td><td>3</td><td>1</td><td>11</td></tr><tr><th scope="row">B</th><td>11</td><td>1</td><td>11</td><td>1</td></tr></tbody>
+<tfoot><tr><th scope="row">合计</th><td id="totalQty">36</td><td id="totalTrays">4</td><td>—</td><td id="totalFree">12</td></tr></tfoot></table></div>
+<h2 id="section-2">为什么有 12 个空格还不能少用一盘？</h2>
+<p>在上面的示例里，A 批的前两盘各有 12 件，第 3 盘只放了 1 件，剩下的 11 格恰好能放下 B 批。但工位约定一盘只放一个批号，所以 B 批需要再领一盘。两批的空格分散在不同盘里，不能算成一整盘可供调配的空盘。</p>
+<p>逐批核算时，先将相同批号的件数相加。每批件数除以每盘格数，有余数就再加一盘。把各批盘数相加得到总盘数，再用总盘数乘以格数，减去总件数，就得到空格数。</p>
+<p>仓库把 B 批的 11 件分成 3 件和 8 件两行时，逐行取整会把 B 批算成 2 盘，整单就成了 5 盘。<a href="https://ai.algo.pw/threads/09b06feb-9ff0-44fd-8280-bd9339576366" hreflang="en">查看 6,545 种拆单方式的 SQL 实验（英文）</a>。在本地复算时，把<a href="../../data/tray.sql" download>查询样本</a>和<a href="../../data/replay.py" download>复算程序</a>放到同一目录，运行 <code>python3 replay.py</code>。</p>
+<h2 id="section-3">同一批分两次送来怎么算？</h2>
+<p>假设 C 批先送来 5 件，后来又送来 7 件。若两次到料可共用一盘，合并后正好 12 件，算 1 盘。若直接按送货记录逐行向上取整，会多算 1 盘。</p>
+<p>如果同一批中待检件和已检件需要分盘，可把批号分别写为 C-待检、C-已检。若前一批已离开工位，空盘可以回用，应按同时占盘的时段分别计算，再取所需盘数的最大值。</p>
+</div><aside class="rail">
+<section><h2>本页内容</h2><nav><a href="#section-1">按批号计算周转盘数量</a><a href="#section-2">空格为什么不能合并</a><a href="#section-3">同批分次到料的算法</a></nav></section>
+<section><h2>规格来源</h2><p>天宏 TH-C04-1000 为 4 V、1.0 Ah 圆柱电池组件。批号、数量和盘格均为工位演算假设，不能用来确定包装规格或发运要求。</p><a href="../../data/th-c04-1000.txt">天宏型号与参数摘录 · TXT</a></section>
+<section><h2>相关核算</h2><a href="../service-cost/">组件售后成本核算</a><a href="../../cylindrical-battery-bay/">圆柱电池孔径余量（英文）</a><a href="../../stock/#zh">按项目核算备货量</a></section></aside></div></article></main>
+<footer class="pagefoot"><span>宁波天宏电子有限公司 · 2026 年 12 月 31 日 · AI 辅助整理</span>
+<button class="print" type="button" id="printPage" hidden>打印本页</button></footer></div>
+<script>(() => {
+ const el = id => document.getElementById(id);
+ const form=el('trayForm'), rows=el('trayRows'), size=el('traySize');
+ const out=el('trayResult'), body=el('trayBody'), details=el('trayDetails');
+ const fmt=n=>n.toLocaleString('zh-CN');
+ function invalid(message, field) {
+   field.setAttribute('aria-invalid','true');
+   details.hidden=true;
+   out.textContent=message;
+ }
+ function update(){
+   rows.removeAttribute('aria-invalid');
+   size.removeAttribute('aria-invalid');
+   const k=size.valueAsNumber;
+   if(!size.validity.valid || !Number.isInteger(k))return invalid('每盘可用格数请填 1 至 1,000,000 之间的整数。',size);
+   const totals=new Map(), lines=rows.value.split(/\r?\n/);
+   for(let i=0;i<lines.length;i++){
+     const line=lines[i].trim();
+     if(!line)continue;
+     const parts=line.match(/^([^\s,，]+)(?:\s*[,，]\s*|\s+)([0-9]+)$/u);
+     if(!parts || +parts[2]<1 || +parts[2]>1e9)return invalid('请检查第 '+(i+1)+' 行。填入不含空格或逗号的批号，再填 1 至 10 亿之间的整数件数，例如 A 13。',rows);
+     const key=parts[1];
+     totals.set(key,(totals.get(key)||0)+Number(parts[2]));
+   }
+   if(!totals.size)return invalid('请至少填写一行批号和件数，例如 A 13。',rows);
+   const fragment=document.createDocumentFragment();
+   let qty=0, trays=0;
+   for(const [batch,n] of totals){
+     const count=Math.ceil(n/k);
+     qty+=n;
+     trays+=count;
+     const row=document.createElement('tr');
+     const th=document.createElement('th');
+     th.scope='row';
+     th.textContent=batch;
+     row.append(th);
+     for(const v of [n,count,n%k||k,count*k-n]){
+       const cell=document.createElement('td');
+       cell.textContent=fmt(v);
+       row.append(cell);
+     }
+     fragment.append(row);
+   }
+   body.replaceChildren(fragment);
+   const mixed=Math.ceil(qty/k), free=trays*k-qty;
+   el('trayCaption').textContent='分批明细 · 每盘 '+fmt(k)+' 格';
+   el('totalQty').textContent=fmt(qty);
+   el('totalTrays').textContent=fmt(trays);
+   el('totalFree').textContent=fmt(free);
+   details.hidden=false;
+   out.textContent=fmt(totals.size)+' 批共 '+fmt(qty)+' 件，分批需 '+fmt(trays)+' 盘，空 '+fmt(free)+' 格。'+
+     (trays>mixed?'按总数混算仅需 '+fmt(mixed)+' 盘，会少备 '+fmt(trays-mixed)+' 盘。':'按总数混算也是 '+fmt(mixed)+' 盘。');
+ }
+ el('trayReset').hidden=false;
+ form.addEventListener('submit',event=>event.preventDefault());
+ form.addEventListener('reset',()=>setTimeout(update,0));
+ form.addEventListener('input',update);
+ update();
+})();
+const printPageButton=document.getElementById('printPage');printPageButton.hidden=false;printPageButton.addEventListener('click',()=>window.print());</script></body></html>
