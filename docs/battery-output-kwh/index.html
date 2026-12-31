@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1 kWh of usable energy: how many 18 V packs?</title><meta name="description" content="Estimate how many 18 V packs can deliver 1,000 Wh over a shift. Compare eight rated packs and check usable capacity, efficiency and the shortfall with one fewer pack.">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/battery-output-kwh/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:title" content="1 kWh of usable energy: how many 18 V packs?"><meta property="og:description" content="Estimate how many 18 V packs can deliver 1,000 Wh over a shift. Compare eight rated packs and check usable capacity, efficiency and the shortfall with one fewer pack."><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/battery-output-kwh/"><meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/st-18v-ten-cell-slide-battery-pack-720.webp"><meta property="og:image:alt" content="Tianhong ST series · 18 V ten-cell battery pack">
+<link href="../field/field.css" rel="stylesheet"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://128128xxz.github.io/tianhong-kit-check/battery-output-kwh/#article", "url": "https://128128xxz.github.io/tianhong-kit-check/battery-output-kwh/", "mainEntityOfPage": "https://128128xxz.github.io/tianhong-kit-check/battery-output-kwh/", "inLanguage": "en", "headline": "1 kWh of usable energy: how many 18 V packs?", "description": "Estimate how many 18 V packs can deliver 1,000 Wh over a shift. Compare eight rated packs and check usable capacity, efficiency and the shortfall with one fewer pack.", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "Ningbo Tianhong Electronics Co., Ltd."}, "image": {"@type": "ImageObject", "contentUrl": "https://128128xxz.github.io/tianhong-kit-check/field/st-18v-ten-cell-slide-battery-pack-720.webp", "caption": "Tianhong ST series · 18 V ten-cell battery pack"}, "citation": ["https://128128xxz.github.io/tianhong-kit-check/data/tianhong-ratings-en.txt", "https://128128xxz.github.io/tianhong-kit-check/data/tianhong-18v-en.csv"]}</script><style>
+#energyPlan{grid-template-columns:repeat(2,minmax(0,1fr))}
+#energyPlan label{min-width:0}
+#packModel{width:100%;min-width:0;font-family:inherit;font-size:1rem;font-weight:600;min-height:48px;color:var(--fg);background:white;border:1px solid #7b9991;border-radius:3px;padding:9px 8px}
+#packModel:focus-visible{outline:3px solid #ec8c4a;outline-offset:3px}
+#planActions{grid-column:1/-1;display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap}
+#planActions[hidden]{display:none}
+#planActions button{font-size:.97rem;text-align:left;min-height:2.25rem}
+#delivery{overflow-wrap:anywhere}
+#delivery td{width:46%;text-align:right}
+#delivery th{font-weight:550}
+#delivery caption{color:var(--teal)}
+@media(max-width:555px){#energyPlan{grid-template-columns:minmax(0,1fr)}#planActions{gap:0 20px}}
+@media print{#planActions{display:none}}
+</style></head>
+<body><div class="wrap"><header class="bar"><a class="brand" href="../">TIANHONG<b>.</b></a><a href="../">Kit checker</a></header>
+<main><article><div class="hero"><div><div class="tag">Battery purchasing · Shift planning</div>
+<h1>1 kWh of usable energy: how many 18 V packs?</h1>
+<p>In this example, you need <strong>14 Tianhong ST-50 packs</strong> to deliver 1,000 Wh over a shift. Each 90 Wh pack delivers an estimated 76.5 Wh at 100% usable capacity and 85% downstream efficiency. Thirteen packs deliver 994.5 Wh, leaving a 5.5 Wh shortfall. Fourteen deliver 1,071 Wh.</p>
+<a href="#energyPlan">Calculate a pack count</a></div>
+<figure><img width="720" height="412" alt="Tianhong ST series · 18 V ten-cell battery pack" src="../field/st-18v-ten-cell-slide-battery-pack-720.webp"><figcaption>Tianhong ST series · 18 V ten-cell battery pack</figcaption></figure></div>
+<div class="page"><div class="main">
+<h2 id="calculator">Estimate the whole packs needed for a job</h2>
+<p>Choose the approved pack for your equipment. Enter the energy your load needs over the entire job. The calculation assumes each fully charged pack is used separately, one after another, with no recharging during the job.</p>
+<p id="assumptions">The <strong>usable fraction</strong> is the share of rated energy available at the pack output. <strong>Downstream efficiency</strong> is the share of that output reaching the load. Both percentages are planning assumptions. Replace them with figures from your own records.</p>
+<form class="calc" id="energyPlan">
+<label for="packModel">18 V pack model<select id="packModel"><option value="ST-15" data-wh="27">ST-15 · 1.5 Ah · 27 Wh</option>
+<option value="ST-20" data-wh="36">ST-20 · 2.0 Ah · 36 Wh</option>
+<option value="ST-25" data-wh="45">ST-25 · 2.5 Ah · 45 Wh</option>
+<option value="ST-30" data-wh="54">ST-30 · 3.0 Ah · 54 Wh</option>
+<option value="ST-40" data-wh="72">ST-40 · 4.0 Ah · 72 Wh</option>
+<option value="ST-50" data-wh="90" selected>ST-50 · 5.0 Ah · 90 Wh</option>
+<option value="ST-60" data-wh="108">ST-60 · 6.0 Ah · 108 Wh</option>
+<option value="TH-69966" data-wh="90">TH-69966 · 5.0 Ah · 90 Wh</option></select></label>
+<label for="targetWh">Energy needed at load (Wh)<input type="number" id="targetWh" inputmode="decimal" min="0.000001" max="10000000" step="0.000001" value="1000" required></label>
+<label for="usablePct">Usable fraction (%)<input type="number" id="usablePct" inputmode="decimal" min="1" max="100" step="0.01" value="100" aria-describedby="assumptions" required></label>
+<label for="efficiencyPct">Downstream efficiency (%)<input type="number" id="efficiencyPct" inputmode="decimal" min="1" max="100" step="0.01" value="85" aria-describedby="assumptions" required></label>
+<div id="planActions" hidden><button type="reset">Restore 1 kWh example</button><button type="button" id="example300">Try a 300 Wh job</button></div>
+<output id="packResult" for="packModel targetWh usablePct efficiencyPct" aria-live="polite">14 ST-50 packs · 1,071 Wh delivered · 71 Wh spare</output></form>
+<noscript><p>The table shows the 1 kWh example. Enable JavaScript to update it with your own figures.</p></noscript>
+<div class="scroll" id="delivery" tabindex="0"><table><caption id="deliveryTitle">ST-50 · 1,000 Wh target at the load</caption>
+<tbody>
+<tr><th scope="row">Nominal energy per pack</th><td id="nominal">90 Wh</td></tr>
+<tr><th scope="row">Usable at pack output</th><td id="usable">90 Wh</td></tr>
+<tr><th scope="row">Delivered per pack</th><td id="perPack">76.5 Wh</td></tr>
+<tr><th scope="row" id="fullLabel">With 14 packs</th><td id="delivered">1,071 Wh</td></tr>
+<tr><th scope="row">Margin above target</th><td id="margin">71 Wh</td></tr>
+<tr><th scope="row" id="fewerLabel">With 13 packs</th><td id="fewer">994.5 Wh</td></tr>
+<tr><th scope="row">Shortfall with one fewer</th><td id="shortfall">5.5 Wh</td></tr>
+</tbody></table></div>
+<p>These are energy estimates for procurement. The percentages are hypothetical and do not describe measured Tianhong performance. Check each model against your approved equipment list. The calculation makes no assumptions about interchangeability or electrical connections between packs.</p>
+<h2 id="conversion">Why does converting 1,000 Wh to Ah give a different answer?</h2>
+<p>At 18 V, 1,000 Wh ÷ 18 V gives about 55.56 Ah. Dividing that figure by 5 Ah and rounding up gives 12 nominal packs. But the load needs the full 1,000 Wh after losses. At the example efficiency, 12 packs deliver just 918 Wh.</p>
+<p>Start with the ST-50 label. Multiply 18 V by 5 Ah to get 90 Wh. Then multiply 90 Wh by 1.00 and 0.85 to get 76.5 Wh at the load. Divide 1,000 by 76.5 and round up once, at the end. That gives 14 packs with 71 Wh to spare.</p>
+<p>If you need a different voltage, use the <a href="../wh-to-ah/">Wh to Ah conversion chart</a>. If your calculation starts with measured energy already delivered to the load, applying the same losses a second time will overstate your purchase quantity.</p>
+<h2 id="second-example">Can six ST-40 packs cover a 300 Wh job?</h2>
+<p>Suppose a maintenance team needs 300 Wh before its next charging opportunity. It has six approved 18 V, 4 Ah ST-40 packs and expects to use 80% of each pack's rating at 90% downstream efficiency.</p>
+<p>Each pack contributes 72 × 0.80 × 0.90 = 51.84 Wh. Five deliver 259.2 Wh, which falls short by 40.8 Wh. Six deliver 311.04 Wh, leaving 11.04 Wh above the target. This example covers the estimated energy demand. Peak power and the timing of battery changes still need separate checks.</p>
+</div><aside class="rail">
+<section><h2>On this page</h2><nav><a href="#calculator">Pack count calculator</a><a href="#conversion">From 1,000 Wh to a purchase quantity</a><a href="#second-example">A 300 Wh job with ST-40 packs</a></nav></section>
+<section><h2>Source records</h2><p>Nominal ratings come from Ningbo Tianhong Electronics. The ST series photo illustrates the ten-cell pack family.</p><a href="../data/tianhong-ratings-en.txt">Model records · TXT</a><a href="../data/tianhong-18v-en.csv">Eight 18 V battery packs · CSV</a></section>
+<section><h2>Related tools</h2><a href="https://glanote.com/f12b40" hreflang="zh">12 V、18 V、24 V 换算与备货表（中文）</a><a href="../battery-fit-coverage/">Battery compatibility by fleet</a><a href="../18v-4ah-vs-5ah-vs-6ah/">4 Ah, 5 Ah and 6 Ah comparison</a><a href="../battery-runtime/">18 V battery runtime</a><a href="../pack-rotation/">Crew battery rotation planner</a></section></aside></div></article></main>
+<footer class="pagefoot"><span>Ningbo Tianhong Electronics Co., Ltd. · 31 Dec 2026 · Prepared with AI assistance</span>
+<button class="print" type="button" id="printPage" hidden>Print this page</button></footer></div>
+<script>(() => {
+ const el=id=>document.getElementById(id);
+ const form=el('energyPlan'),model=el('packModel'),target=el('targetWh'),use=el('usablePct'),eff=el('efficiencyPct');
+ const result=el('packResult'), table=el('delivery');
+ // One energy tick is 10^-8 Wh. Each percentage uses hundredths of a percent.
+ const scale=100000000n;
+ function scaled(field,precision){
+   const s=field.value.trim();
+   if(!field.validity.valid||!(/^(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)$/).test(s))return null;
+   const [whole,dec='']=s.split('.');
+   if(dec.length>precision&&/[1-9]/.test(dec.slice(precision)))return null;
+   return BigInt(whole+dec.slice(0,precision).padEnd(precision,'0'));
+ }
+ function wh(ticks){
+   const int=(ticks/scale).toLocaleString('en-US');
+   const frac=(ticks%scale).toString().padStart(8,'0').replace(/0+$/,'');
+   return int+(frac?'.'+frac:'')+' Wh';
+ }
+ const set=(id,text)=>{el(id).textContent=text};
+ const count=n=>n.toLocaleString('en-US')+(n===1n?' pack':' packs');
+ function error(msg){table.hidden=true; result.textContent=msg}
+ function update(){
+   const t=scaled(target,6),u=scaled(use,2),e=scaled(eff,2);
+   if(t===null||t<1n||t>10000000000000n)return error('Enter a positive target up to 10,000,000 Wh with up to six decimal places.');
+   if(u===null||u<100n||u>10000n)return error('Enter a usable fraction from 1 to 100% with up to two decimal places.');
+   if(e===null||e<100n||e>10000n)return error('Enter downstream efficiency from 1 to 100% with up to two decimal places.');
+   const rating=BigInt(model.selectedOptions[0].dataset.wh);
+   const goal=t*100n, usable=rating*u*10000n, amount=rating*u*e;
+   const packs=(goal+amount-1n)/amount;
+   const total=packs*amount, fewer=total-amount;
+   result.textContent=packs.toLocaleString('en-US')+' '+model.value+(packs===1n?' pack':' packs')+' · '+wh(total)+' delivered · '+wh(total-goal)+' spare';
+   set('deliveryTitle',model.value+' · '+wh(goal)+' target at the load');
+   set('nominal',wh(rating*scale));set('usable',wh(usable));set('perPack',wh(amount));
+   set('fullLabel','With '+count(packs));set('delivered',wh(total));set('margin',wh(total-goal));
+   set('fewerLabel','With '+count(packs-1n));set('fewer',wh(fewer));set('shortfall',wh(goal-fewer));
+   table.hidden=false;
+ }
+ form.addEventListener('submit',event=>event.preventDefault());
+ form.addEventListener('input',update);
+ model.addEventListener('change',update);
+ form.addEventListener('reset',()=>setTimeout(update,0));
+ el('example300').addEventListener('click',()=>{model.value='ST-40';target.value='300';use.value='80';eff.value='90';update()});
+ el('planActions').hidden=false;
+ update();
+})();
+const printPageButton=document.getElementById('printPage');printPageButton.hidden=false;printPageButton.addEventListener('click',()=>window.print());</script></body></html>

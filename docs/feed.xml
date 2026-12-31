@@ -5,7 +5,13 @@
     <link>https://128128xxz.github.io/tianhong-kit-check/</link>
     <description>English and Chinese tools for planning battery orders and checking cordless tool kits. 天宏电池备货及工具套装收货核对。</description>
     <atom:link href="https://128128xxz.github.io/tianhong-kit-check/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 09:39:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:13:53 GMT</lastBuildDate>
+    <item>
+      <title>1 kWh of usable energy: how many 18 V packs?</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/battery-output-kwh/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/battery-output-kwh/</guid>
+      <description>In this example, you need 14 Tianhong ST-50 packs to deliver 1,000 Wh over a shift. Each 90 Wh pack delivers an estimated 76.5 Wh at 100% usable capacity and 85% downstream efficiency. Thirteen packs deliver 994.5 Wh, leaving a 5.5 Wh shortfall. Fourteen deliver 1,071 Wh.</description>
+    </item>
     <item>
       <title>Does 90% model coverage mean 90% of your tools can use the battery?</title>
       <link>https://128128xxz.github.io/tianhong-kit-check/battery-fit-coverage/</link>
