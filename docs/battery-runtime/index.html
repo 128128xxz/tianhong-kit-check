@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>18 V 5 Ah Battery Runtime Calculator | Duty Cycle and Idle Draw</title><meta name="description" content="Estimate working time and elapsed time for a 90 Wh battery. Enter measured active and idle watts and the share of time spent working.">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/battery-runtime/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:title" content="18 V 5 Ah Battery Runtime Calculator | Duty Cycle and Idle Draw"><meta property="og:description" content="Estimate working time and elapsed time for a 90 Wh battery. Enter measured active and idle watts and the share of time spent working."><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/battery-runtime/"><meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/th-902-hedge-trimmer-battery-charger-kit-1100.webp"><meta property="og:image:alt" content="TH-902 tool kit · Product reference">
+<link href="../field/field.css" rel="stylesheet"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://128128xxz.github.io/tianhong-kit-check/battery-runtime/#article", "url": "https://128128xxz.github.io/tianhong-kit-check/battery-runtime/", "mainEntityOfPage": "https://128128xxz.github.io/tianhong-kit-check/battery-runtime/", "inLanguage": "en", "headline": "How long will an 18 V 5 Ah battery run?", "description": "Estimate working time and elapsed time for a 90 Wh battery. Enter measured active and idle watts and the share of time spent working.", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "Ningbo Tianhong Electronics Co., Ltd."}, "image": {"@type": "ImageObject", "contentUrl": "https://128128xxz.github.io/tianhong-kit-check/field/th-902-hedge-trimmer-battery-charger-kit-1100.webp", "caption": "TH-902 tool kit · Product reference"}, "citation": ["https://128128xxz.github.io/tianhong-kit-check/data/tianhong-ratings-en.txt", "https://128128xxz.github.io/tianhong-kit-check/data/tianhong-18v-en.csv"]}</script></head>
+<body><div class="wrap"><header class="bar"><a class="brand" href="../">TIANHONG<b>.</b></a><a href="../">Kit checker</a></header>
+<main><article><div class="hero"><div><div class="tag">Field measurements</div><h1>How long will an 18 V 5 Ah battery run?</h1><p>At an average draw of 100 W, a 90 Wh battery gives an ideal 54 minutes of elapsed time. If the tool works half the time, that includes 27 minutes of active use. The load and pauses determine what those minutes mean on the job.</p>
+<a href="#runForm">Calculate with your own figures</a></div>
+<figure><img width="1100" height="792" alt="TH-902 tool kit · Product reference" src="../field/th-902-hedge-trimmer-battery-charger-kit-1100.webp"><figcaption>TH-902 tool kit · Product reference</figcaption></figure></div>
+<div class="page"><div class="main"><h2 id="section-1">Estimate a work cycle</h2>
+<p>Tianhong lists the TH-69966 at 18 V, 5.0 Ah and 90 Wh. Keep that battery size fixed and enter the average power drawn from the battery during each part of your cycle. The starting values illustrate a calculation. They are not measurements of the TH-902 hedge trimmer.</p>
+<form class="calc" id="runForm"><label for="runActive">Average draw while working (W)<input type="number" id="runActive" value="180" min="0.1" max="10000" step="any" required></label><label for="runIdle">Average draw while idle (W)<input type="number" id="runIdle" value="20" min="0" max="10000" step="any" required></label><label for="runDuty">Time working (%)<input type="number" id="runDuty" value="50" min="0.1" max="100" step="any" required></label><output id="runResult" aria-live="polite" for="runActive runIdle runDuty">100 W average · 54 min elapsed · 27 min active (ideal)</output></form>
+<h2 id="section-2">What happens during a six-minute cycle?</h2>
+<p>Suppose the tool draws 180 W for three minutes and 20 W for three minutes between cuts. Its duty cycle is 3 ÷ 6, or 50%. Divide minutes by 60 to express time in hours before multiplying by watts.</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">Phase</th><th scope="col">Time</th><th scope="col">Average draw</th><th scope="col">Energy used</th></tr></thead><tbody>
+<tr><th scope="row">Working</th><td>3 min</td><td>180 W</td><td>9 Wh</td></tr>
+<tr><th scope="row">Idle</th><td>3 min</td><td>20 W</td><td>1 Wh</td></tr>
+<tr><th scope="row">Whole cycle</th><td>6 min</td><td>100 W</td><td>10 Wh</td></tr></tbody></table></div>
+<p>At 10 Wh per cycle, 90 Wh covers nine ideal cycles. At a continuous 180 W the same arithmetic gives 30 active minutes. In the intermittent example, the pauses consume 9 Wh over nine cycles, leaving 81 Wh for cutting.</p>
+<h2 id="section-3">Which watts belong in the calculation?</h2>
+<ul><li>Use a representative job log. Divide battery energy consumed during each phase by the hours spent in that phase. The 500 W listed for the TH-902 does not establish average battery draw.</li>
+<li>If you already have one average over the entire job, enter that figure as the working draw and choose 100% to estimate elapsed time only. Applying the pauses twice would distort the estimate.</li></ul>
+<p>For duty fraction d, average watts = working watts × d + idle watts × (1 − d). Ideal elapsed minutes = 60 × 90 ÷ average watts. Multiply elapsed minutes by d for active minutes.</p>
+<p>This estimate averages repeated cycles and assumes all nominal energy is available. A partial last cycle, battery age, temperature and cutoff under load can change the result. Before buying spares, compare the estimate with timed runs under your actual workload.</p></div><aside class="rail">
+<section><h2>On this page</h2><nav><a href="#section-1">Estimate a work cycle</a><a href="#section-2">What happens during a six-minute cycle?</a><a href="#section-3">Which watts belong in the calculation?</a></nav></section>
+<section><h2>Source records</h2><p>Product ratings come from Ningbo Tianhong Electronics. Calculations use illustrative inputs unless a source specifies a rating.</p><a href="../data/tianhong-ratings-en.txt">Model records · TXT</a><a href="../data/tianhong-18v-en.csv">Eight 18 V battery packs · CSV</a></section>
+<section><h2>Related tools</h2><a href="../pack-rotation/">Crew battery rotation planner</a><a href="../wh-to-ah/">Wh to Ah conversion chart</a><a href="../stock/">Battery reorder calculator</a></section></aside></div></article></main>
+<footer class="pagefoot"><span>Ningbo Tianhong Electronics Co., Ltd. · 31 Dec 2026 · Prepared with AI assistance</span>
+<button class="print" type="button" id="printPage" hidden>Print this page</button></footer></div>
+<script>(() => {
+  const get = id => document.getElementById(id);
+  const form = get('runForm'), out = get('runResult');
+  const fields = ["runActive", "runIdle", "runDuty"].map(get);
+  function update() {
+    if (!fields.every(input => input.validity.valid && Number.isFinite(input.valueAsNumber))) {
+      out.textContent = 'Check the limits. Active draw and duty must be positive. Idle draw can be zero.';
+      return;
+    }
+    const [runActive, runIdle, runDuty] = fields.map(input => input.valueAsNumber);
+    const duty = runDuty / 100;
+    const watts = runActive * duty + runIdle * (1 - duty);
+    const minutes = 5400 / watts;
+    const fmt = new Intl.NumberFormat('en-US', {maximumSignificantDigits: 5}).format;
+    out.textContent = fmt(watts) + ' W average · ' + fmt(minutes) + ' min elapsed · ' + fmt(minutes * duty) + ' min active (ideal)';
+  }
+  form.addEventListener('submit', e => e.preventDefault());
+  form.addEventListener('input', update);
+  update();
+})();
+const printPageButton=document.getElementById('printPage');printPageButton.hidden=false;printPageButton.addEventListener('click',()=>window.print());</script></body></html>

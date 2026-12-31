@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>18 V 和 20 V Max 电池怎么算 Wh？工具、座充与电池铭牌实算</title><meta name="description" content="同一套天宏 TH-902 为什么会出现 18 V、20 V 和 21.5 V？按部件核对型号，用电池包标称电压复核 Wh，找出订单里的错录值。">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/zh/battery-label/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:title" content="18 V 和 20 V Max 电池怎么算 Wh？工具、座充与电池铭牌实算"><meta property="og:description" content="同一套天宏 TH-902 为什么会出现 18 V、20 V 和 21.5 V？按部件核对型号，用电池包标称电压复核 Wh，找出订单里的错录值。"><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/zh/battery-label/"><meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/th-902-hedge-trimmer-battery-charger-kit-1100.webp"><meta property="og:image:alt" content="TH-902 绿篱机套装参考图">
+<link href="../../field/field.css" rel="stylesheet"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://128128xxz.github.io/tianhong-kit-check/zh/battery-label/#article", "url": "https://128128xxz.github.io/tianhong-kit-check/zh/battery-label/", "mainEntityOfPage": "https://128128xxz.github.io/tianhong-kit-check/zh/battery-label/", "inLanguage": "zh-CN", "headline": "18 V、20 V Max 和 21.5 V，算电池瓦时该用哪一个？", "description": "同一套天宏 TH-902 为什么会出现 18 V、20 V 和 21.5 V？按部件核对型号，用电池包标称电压复核 Wh，找出订单里的错录值。", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "宁波天宏电子有限公司"}, "image": {"@type": "ImageObject", "contentUrl": "https://128128xxz.github.io/tianhong-kit-check/field/th-902-hedge-trimmer-battery-charger-kit-1100.webp", "caption": "TH-902 绿篱机套装参考图"}, "citation": ["https://128128xxz.github.io/tianhong-kit-check/data/tianhong-ratings-zh.txt", "https://128128xxz.github.io/tianhong-kit-check/data/tianhong-18v-zh.csv"]}</script></head>
+<body><div class="wrap"><header class="bar"><a class="brand" href="../../zh/">TIANHONG<b>.</b></a><a href="../../zh/">工具套装核对表</a></header>
+<main><article><div class="hero"><div><div class="tag">铭牌核对</div><h1>18 V、20 V Max 和 21.5 V，算电池瓦时该用哪一个？</h1><p>看电池包本身的标称电压。天宏 TH-69966 电池标注 18 V、5.0 Ah，标称能量为 90 Wh。配套工具的最高电压为 20 V，座充输出是 21.5 V，这两个读数都不能代替电池包标称电压。</p>
+<a href="#estimate">代入自己的数据</a></div>
+<figure><img width="1100" height="792" alt="TH-902 绿篱机套装参考图" src="../../field/th-902-hedge-trimmer-battery-charger-kit-1100.webp"><figcaption>TH-902 绿篱机套装参考图</figcaption></figure></div>
+<div class="page"><div class="main"><h2 id="section-1">先按型号把三组数字拆开</h2><div class="scroll" tabindex="0"><table><caption>TH-902 的 5 Ah 配置</caption><thead><tr><th scope="col">部件及型号</th><th scope="col">对应读数</th><th scope="col">采购表字段</th></tr></thead><tbody><tr><th scope="row">TH-902 绿篱机</th><td>18 V / 20 V</td><td>额定电压 / 最高电压</td></tr><tr><th scope="row">TH-69966 电池包</th><td>18 V / 5.0 Ah</td><td>标称电压 / 额定容量</td></tr><tr><th scope="row">EA048-21500-220024DU 座充</th><td>21.5 V DC / 2.2 A</td><td>直流输出电压 / 电流</td></tr></tbody></table></div>
+<h2 id="section-2">核对订单里填写的 Wh</h2><p>把电池包上的标称电压和容量抄进前两栏，第三栏填采购单记录的单包能量。这里比较的是两份记录的算术差值，未设验收公差。</p><form id="estimate" class="calc"><label for="nom">标称电压（V）<input id="nom" type="number" required inputmode="decimal" min="0.001" step="any" max="1000000" value="18"></label><label for="amp">电池容量（Ah）<input id="amp" type="number" required inputmode="decimal" min="0.001" step="any" max="1000000" value="5"></label><label for="book">单据记录（Wh）<input id="book" type="number" required inputmode="decimal" min="0" step="any" max="1000000" value="100"></label><output for="nom amp book" id="result" aria-live="polite">计算值 90 Wh · 单据多记 10 Wh</output></form>
+<h2 id="section-3">误填 100 Wh，为什么值得追查？</h2>
+<p>一份订单如果把 20 V 和 5.0 Ah 相乘，会写成 100 Wh。与电池包列出的 90 Wh 相差 10 Wh。假设一批 36 包，库存表累计就会多记 360 Wh。若将座充上的 21.5 V 抄入电池栏，单包甚至会变成 107.5 Wh。</p>
+<p>纠正时保留原订单值，另列电池型号、照片编号、修订值和差额。照片只拍到了工具外壳时，先补电池标签，不能根据一个系列的最高电压反推所有配套电池的标称电压。</p>
+<h2 id="section-4">两包都写 90 Wh，能按同一料号入库吗？</h2>
+<p>ST-50 和 TH-69966 都标有 18 V、5.0 Ah。两者的能量计算一致，但产品资料分别列出了不同的安装用途。按订单指定型号分别计数，再核对导轨、锁扣、端子、主机和座充。内部台账可以加一列“型号相符”，让能量复核和实物核对各自保留结果。</p></div><aside class="rail">
+<section><h2>本页内容</h2><nav><a href="#section-1">先按型号把三组数字拆开</a><a href="#section-2">核对订单里填写的 Wh</a><a href="#section-3">误填 100 Wh，为什么值得追查？</a><a href="#section-4">两包都写 90 Wh，能按同一料号入库吗？</a></nav></section>
+<section><h2>规格来源</h2><p>数据取自宁波天宏电子公开规格。演算条件仅供说明，不能视作产品实测结果。</p><a href="../../data/tianhong-ratings-zh.txt">天宏型号与参数摘录 · TXT</a><a href="../../data/tianhong-18v-zh.csv">8 款 18 V 电池包 · CSV</a></section>
+<section><h2>相关核算</h2><a href="../../zh/charge-time/">90 Wh 电池的补电时间</a><a href="../../zh/cost-per-wh/">混装订单每瓦时成本</a><a href="../../stock/#zh">按项目核算备货量</a></section></aside></div></article></main>
+<footer class="pagefoot"><span>宁波天宏电子有限公司 · 2026 年 12 月 31 日 · AI 辅助整理</span>
+<button class="print" type="button" id="printPage" hidden>打印本页</button></footer></div>
+<script>(()=>{const f=document.getElementById('estimate'),inputs=[...f.querySelectorAll('input')],out=document.getElementById('result');
+ function fmt(x,n=2){return x>0&&x<10**(-n)?x.toExponential(3):x.toLocaleString('en-US',{maximumFractionDigits:n,useGrouping:false})}
+ function update(){if(!inputs.every(i=>i.validity.valid&&Number.isFinite(i.valueAsNumber))){out.textContent='请在范围内填写数字。';return}
+ const [nom,amp,book]=inputs.map(i=>i.valueAsNumber);
+ out.textContent='计算值 '+fmt(nom*amp,6)+' Wh · '+(Math.abs(book-nom*amp)<1e-8?'两项相符':(book>nom*amp?'单据多记 ':'单据少记 ')+fmt(Math.abs(book-nom*amp),6)+' Wh');}
+ f.addEventListener('input',update);f.addEventListener('submit',e=>e.preventDefault()); update()})();
+const printPageButton=document.getElementById('printPage');printPageButton.hidden=false;printPageButton.addEventListener('click',()=>window.print());</script></body></html>

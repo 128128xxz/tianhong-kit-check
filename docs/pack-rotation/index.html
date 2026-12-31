@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Battery Rotation Calculator | Crew Size, Spare Packs and Charger Bays</title><meta name="description" content="Plan a finite shift with synchronized battery swaps. Compare charger queues, starting pack counts and how many bays reduce the number of spares.">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/pack-rotation/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:title" content="Battery Rotation Calculator | Crew Size, Spare Packs and Charger Bays"><meta property="og:description" content="Plan a finite shift with synchronized battery swaps. Compare charger queues, starting pack counts and how many bays reduce the number of spares."><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/pack-rotation/"><meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/st-18v-five-cell-slide-battery-pack-720.webp"><meta property="og:image:alt" content="ST series · Five-cell pack reference">
+<link href="../field/field.css" rel="stylesheet"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://128128xxz.github.io/tianhong-kit-check/pack-rotation/#article", "url": "https://128128xxz.github.io/tianhong-kit-check/pack-rotation/", "mainEntityOfPage": "https://128128xxz.github.io/tianhong-kit-check/pack-rotation/", "inLanguage": "en", "headline": "How many batteries and charger bays does a tool crew need?", "description": "Plan a finite shift with synchronized battery swaps. Compare charger queues, starting pack counts and how many bays reduce the number of spares.", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "Ningbo Tianhong Electronics Co., Ltd."}, "image": {"@type": "ImageObject", "contentUrl": "https://128128xxz.github.io/tianhong-kit-check/field/st-18v-five-cell-slide-battery-pack-720.webp", "caption": "ST series · Five-cell pack reference"}, "citation": ["https://128128xxz.github.io/tianhong-kit-check/data/tianhong-ratings-en.txt", "https://128128xxz.github.io/tianhong-kit-check/data/tianhong-18v-en.csv"]}</script></head>
+<body><div class="wrap"><header class="bar"><a class="brand" href="../">TIANHONG<b>.</b></a><a href="../">Kit checker</a></header>
+<main><article><div class="hero"><div><div class="tag">Crew planning</div><h1>How many batteries and charger bays does a tool crew need?</h1><p>Two tools swapping batteries every 30 minutes for two hours need six charged packs at the start if two bays each return a pack in 50 minutes. With one bay the same crew needs seven. These are planning assumptions for a single shift.</p>
+<a href="#rotForm">Calculate with your own figures</a></div>
+<figure><img width="720" height="362" alt="ST series · Five-cell pack reference" src="../field/st-18v-five-cell-slide-battery-pack-720.webp"><figcaption>ST series · Five-cell pack reference</figcaption></figure></div>
+<div class="page"><div class="main"><h2 id="section-1">Plan a shift</h2>
+<p>Enter the time between crew-wide swaps and the measured time a bay stays occupied until its pack is ready for reuse. Count only bays that charge independently at the assumed rate. Set the bay count to zero for a site without charging.</p>
+<form class="calc" id="rotForm"><label for="rotTools">Tools running together<input type="number" id="rotTools" value="2" min="1" max="100" step="1" required></label><label for="rotShift">Shift length (min)<input type="number" id="rotShift" value="120" min="1" max="1440" step="1" required></label><label for="rotBlock">Time between swaps (min)<input type="number" id="rotBlock" value="30" min="1" max="1440" step="1" required></label><label for="rotTurn">Bay time until ready (min)<input type="number" id="rotTurn" value="50" min="1" max="1440" step="1" required></label><label for="rotBays">Independent charging bays<input type="number" id="rotBays" value="2" min="0" max="500" step="1" required></label><output id="rotResult" aria-live="polite" for="rotTools rotShift rotBlock rotTurn rotBays">6 starting packs (4 spares). Minimum inventory is 6 with 2 bays.</output></form>
+<h2 id="section-2">Where do the six packs go?</h2>
+<p>Label the pairs A, B and C. Both tools start together with pair A. Each change takes two ready packs, and both outgoing packs join the charging queue. In this example the shift ends before pair B needs to go back into service.</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">Minute</th><th scope="col">In use</th><th scope="col">Two bays</th><th scope="col">Waiting to charge</th></tr></thead><tbody>
+<tr><th scope="row">0</th><td>A</td><td>Free</td><td>None</td></tr>
+<tr><th scope="row">30</th><td>B</td><td>A until 80</td><td>None</td></tr>
+<tr><th scope="row">60</th><td>C</td><td>A until 80</td><td>B</td></tr>
+<tr><th scope="row">80</th><td>C</td><td>B until 130</td><td>None</td></tr>
+<tr><th scope="row">90</th><td>A</td><td>B until 130</td><td>C</td></tr>
+<tr><th scope="row">120</th><td>Shift ends</td><td>B until 130</td><td>C</td></tr></tbody></table></div>
+<p>With one bay, just one pack from pair A returns by minute 90. A seventh pack fills the gap. Adding a third bay cannot get A back by minute 60, so it cannot reduce the six-pack minimum for this shift.</p>
+<h2 id="section-3">How the calculator counts returns</h2>
+<p>At each start or swap, subtract cumulative charging completions from cumulative pack starts. The highest difference is the starting inventory. Spares exclude the packs fitted at minute zero. A pack ready exactly at a swap can be used immediately. There is no swap at the shift end.</p>
+<p>The second result gives the fewest bays that achieve the minimum inventory for this schedule. A longer shift can require more bays as the queue grows. Run the full day before ordering.</p>
+<h2 id="section-4">Check the assumptions on site</h2>
+<p>Tianhong lists charger EA048-21500-220024DU for the TH-69966 at 21.5 V DC and 2.2 A. Its 47.3 W output rating alone cannot establish a charging time. Replace the example with observed turnaround under simultaneous charging. The model assumes identical packs, first-in charging order, immediate swaps and no equipment failures. Allow separately for transport, delays and unavailable packs.</p></div><aside class="rail">
+<section><h2>On this page</h2><nav><a href="#section-1">Plan a shift</a><a href="#section-2">Where do the six packs go?</a><a href="#section-3">How the calculator counts returns</a><a href="#section-4">Check the assumptions on site</a></nav></section>
+<section><h2>Source records</h2><p>The pack image illustrates inventory. The schedule uses hypothetical cycle times and does not pair the ST pack with a charger.</p><a href="../data/tianhong-ratings-en.txt">Model records · TXT</a><a href="../data/tianhong-18v-en.csv">Eight 18 V battery packs · CSV</a></section>
+<section><h2>Related tools</h2><a href="../battery-runtime/">18 V battery runtime</a><a href="../wh-to-ah/">Wh to Ah conversion chart</a><a href="../stock/">Battery reorder calculator</a></section></aside></div></article></main>
+<footer class="pagefoot"><span>Ningbo Tianhong Electronics Co., Ltd. · 31 Dec 2026 · Prepared with AI assistance</span>
+<button class="print" type="button" id="printPage" hidden>Print this page</button></footer></div>
+<script>(() => {
+  const get = id => document.getElementById(id);
+  const form = get('rotForm'), out = get('rotResult');
+  const fields = ["rotTools", "rotShift", "rotBlock", "rotTurn", "rotBays"].map(get);
+  function update() {
+    if (!fields.every(input => input.validity.valid && Number.isFinite(input.valueAsNumber))) {
+      out.textContent = 'Use whole numbers within the limits. Only the charger count may be zero.';
+      return;
+    }
+    const [rotTools, rotShift, rotBlock, rotTurn, rotBays] = fields.map(input => input.valueAsNumber);
+    const swaps = Math.floor((rotShift - 1) / rotBlock);
+    const releases = swaps * rotTools;
+    function inventory(bays) {
+      if (!bays) return rotTools + releases;
+      const ready = [];
+      let returned = 0, peak = rotTools;
+      for (let s = 1; s <= swaps; s++) {
+        const now = s * rotBlock;
+        while (returned < ready.length && ready[returned] <= now) returned++;
+        peak = Math.max(peak, (s + 1) * rotTools - returned);
+        for (let tool = 0; tool < rotTools; tool++) {
+          const open = ready.length >= bays ? ready[ready.length - bays] : 0;
+          ready.push(Math.max(now, open) + rotTurn);
+        }
+      }
+      return peak;
+    }
+    let low = 0, high = releases;
+    const best = inventory(high);
+    while (low < high) {
+      const mid = Math.floor((low + high) / 2);
+      if (inventory(mid) === best) high = mid;
+      else low = mid + 1;
+    }
+    const need = inventory(rotBays);
+    const units = (n, label) => n + ' ' + label + (n === 1 ? '' : 's');
+    out.textContent = units(need, 'starting pack') + ' (' + units(need - rotTools, 'spare') + '). Minimum inventory is ' + best + ' with ' + units(low, 'bay') + '.';
+  }
+  form.addEventListener('submit', e => e.preventDefault());
+  form.addEventListener('input', update);
+  update();
+})();
+const printPageButton=document.getElementById('printPage');printPageButton.hidden=false;printPageButton.addEventListener('click',()=>window.print());</script></body></html>

@@ -4,6 +4,17 @@
 
 [Try the 24-kit example](https://128128xxz.github.io/tianhong-kit-check/) · [中文到货核对表](https://128128xxz.github.io/tianhong-kit-check/zh/) · [Read the receiving guide](receiving-guide.md)
 
+## Battery and tool calculators
+
+- [How many amp-hours is 1000 Wh?](https://128128xxz.github.io/tianhong-kit-check/wh-to-ah/)
+- [Is a 520 mm hedge trimmer blade 20 or 21 inches?](https://128128xxz.github.io/tianhong-kit-check/hedge-trimmer-blade-size/)
+- [保护板静态电流 0.6 µA，放 90 天耗多少电？](https://128128xxz.github.io/tianhong-kit-check/zh/standby-current/)
+- [18 V、20 V Max 和 21.5 V，算电池瓦时该用哪一个？](https://128128xxz.github.io/tianhong-kit-check/zh/battery-label/)
+- [How long will an 18 V 5 Ah battery run?](https://128128xxz.github.io/tianhong-kit-check/battery-runtime/)
+- [How many batteries and charger bays does a tool crew need?](https://128128xxz.github.io/tianhong-kit-check/pack-rotation/)
+- [18 V 5 Ah 电池充电要多久？](https://128128xxz.github.io/tianhong-kit-check/zh/charge-time/)
+- [18 V 电池包报价如何按每瓦时比较？](https://128128xxz.github.io/tianhong-kit-check/zh/cost-per-wh/)
+
 ## A battery and charger example
 
 A hypothetical delivery has 24 tools, 24 batteries and 24 chargers. Only 22 chargers match the purchase order. Count by model, and just **22 of 24 kits** have the specified parts.

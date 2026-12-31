@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>保护板静态电流怎么算耗电量？µA 换算 mAh｜天宏</title><meta name="description" content="用天宏 TH3CFJCD016LUA 三串板的 0.6 µA 示例，算 30、90、180 天的耗电量，区分芯片待机电流、整板电流和电芯自放电。">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/zh/standby-current/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:title" content="保护板静态电流怎么算耗电量？µA 换算 mAh｜天宏"><meta property="og:description" content="用天宏 TH3CFJCD016LUA 三串板的 0.6 µA 示例，算 30、90、180 天的耗电量，区分芯片待机电流、整板电流和电芯自放电。"><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/zh/standby-current/"><meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/th3cfjcd016lua-3s-battery-protection-board-640.webp"><meta property="og:image:alt" content="TH3CFJCD016LUA · 三串保护板">
+<link href="../../field/field.css" rel="stylesheet"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://128128xxz.github.io/tianhong-kit-check/zh/standby-current/#article", "url": "https://128128xxz.github.io/tianhong-kit-check/zh/standby-current/", "mainEntityOfPage": "https://128128xxz.github.io/tianhong-kit-check/zh/standby-current/", "inLanguage": "zh-CN", "headline": "保护板静态电流 0.6 µA，放 90 天耗多少电？", "description": "用天宏 TH3CFJCD016LUA 三串板的 0.6 µA 示例，算 30、90、180 天的耗电量，区分芯片待机电流、整板电流和电芯自放电。", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "宁波天宏电子有限公司"}, "image": {"@type": "ImageObject", "contentUrl": "https://128128xxz.github.io/tianhong-kit-check/field/th3cfjcd016lua-3s-battery-protection-board-640.webp", "caption": "TH3CFJCD016LUA · 三串保护板"}, "citation": ["https://128128xxz.github.io/tianhong-kit-check/data/tianhong-current-zh.txt"]}</script></head>
+<body><div class="wrap"><header class="bar"><a class="brand" href="../../zh/">TIANHONG<b>.</b></a><a href="../../zh/">工具套装核对表</a></header>
+<main><article><div class="hero"><div><div class="tag">保护板与芯片</div><h1>保护板静态电流 0.6 µA，放 90 天耗多少电？</h1><p>假设电流始终为 0.6 µA，90 天累计耗电约 1.296 mAh。这个数字只描述保护板在给定状态下消耗的电量。电芯自放电、指示灯和其他电路的消耗需要另算。</p>
+<a href="#estimate">代入自己的数据</a></div>
+<figure><img width="640" height="626" alt="TH3CFJCD016LUA · 三串保护板" src="../../field/th3cfjcd016lua-3s-battery-protection-board-640.webp"><figcaption>TH3CFJCD016LUA · 三串保护板</figcaption></figure></div>
+<div class="page"><div class="main"><h2 id="section-1">从微安换算到毫安时</h2><p>1 mA 等于 1000 µA，1 天有 24 小时。把微安数乘以小时数，再除以 1000，可得到毫安时。以天宏 TH3CFJCD016LUA 三串保护板为例，规格资料列出的整板空载静态电流典型值为 0.6 µA，条件为 25 °C。</p><form id="estimate" class="calc"><label for="ua">平均静态电流（µA）<input id="ua" type="number" required inputmode="decimal" min="0" step="any" max="1000000" value="0.6"></label><label for="days">记录天数<input id="days" type="number" required inputmode="decimal" min="0.01" step="any" max="1000000" value="90"></label><output for="ua days" id="result" aria-live="polite">2160 h · 1.296 mAh</output></form>
+<h2 id="section-2">同一块板，记录周期不同，结果差多少？</h2><div class="scroll" tabindex="0"><table><caption>假设整板全程保持 0.6 µA</caption><thead><tr><th scope="col">记录周期</th><th scope="col">小时数</th><th scope="col">累计电量</th></tr></thead><tbody><tr><th scope="row">30 天</th><td>720 h</td><td>0.432 mAh</td></tr><tr><th scope="row">90 天</th><td>2160 h</td><td>1.296 mAh</td></tr><tr><th scope="row">180 天</th><td>4320 h</td><td>2.592 mAh</td></tr></tbody></table></div>
+<p>有人把 0.6 µA 直接写到单位为 mA 的表格中，同样的 90 天会算出 1296 mAh，相差整整 1000 倍。审核表格时，先对照原始单位，再查看时间列使用的是天还是小时。</p>
+<h2 id="section-3">芯片的 0.4 µA 能直接加上去吗？</h2>
+<p>不能。TH8301 和 TH8501 两款芯片的典型空载待机电流均为 0.4 µA，典型工作电流分别为 12 µA 和 22 µA。前者是芯片在待机状态下的数据，后者反映工作状态。整板电流另有测量边界。公开数据也没有说明这块三串板装用了哪一款芯片。</p>
+<p>如果拿到的是整板输入端的实测值，再把板上器件的电流逐项加一遍，会重复计算。若只有器件参数，先核对电路清单和各状态的持续时长，再向供应方索取整板测试记录。</p>
+<h2 id="section-4">怎样记录间歇唤醒？</h2><p>假设某块样板每天有 23.5 小时处于 1 µA 状态，另外半小时为 80 µA，一天的累计电量就是（23.5 × 1 + 0.5 × 80）÷ 1000 = 0.0635 mAh。这里使用的是假设值。向供应方确认测量温度、整板边界、休眠与唤醒时长后，才能比较两份结果。不要用这项换算直接承诺电池包的存放期限。</p></div><aside class="rail">
+<section><h2>本页内容</h2><nav><a href="#section-1">从微安换算到毫安时</a><a href="#section-2">同一块板，记录周期不同，结果差多少？</a><a href="#section-3">芯片的 0.4 µA 能直接加上去吗？</a><a href="#section-4">怎样记录间歇唤醒？</a></nav></section>
+<section><h2>规格来源</h2><p>数据取自宁波天宏电子公开规格。演算条件仅供说明，不能视作产品实测结果。</p><a href="../../data/tianhong-current-zh.txt">天宏型号与参数摘录 · TXT</a></section>
+<section><h2>相关核算</h2><a href="../../zh/battery-label/">18 V、20 V 和 21.5 V 铭牌核对</a><a href="../../zh/charge-time/">90 Wh 电池的补电时间</a><a href="../../stock/#zh">按项目核算备货量</a></section></aside></div></article></main>
+<footer class="pagefoot"><span>宁波天宏电子有限公司 · 2026 年 12 月 31 日 · AI 辅助整理</span>
+<button class="print" type="button" id="printPage" hidden>打印本页</button></footer></div>
+<script>(()=>{const f=document.getElementById('estimate'),inputs=[...f.querySelectorAll('input')],out=document.getElementById('result');
+ function fmt(x,n=2){return x>0&&x<10**(-n)?x.toExponential(3):x.toLocaleString('en-US',{maximumFractionDigits:n,useGrouping:false})}
+ function update(){if(!inputs.every(i=>i.validity.valid&&Number.isFinite(i.valueAsNumber))){out.textContent='请在范围内填写数字。';return}
+ const [ua,days]=inputs.map(i=>i.valueAsNumber);
+ out.textContent=fmt(days*24,3)+' h · '+fmt(ua*days*24/1000,6)+' mAh';}
+ f.addEventListener('input',update);f.addEventListener('submit',e=>e.preventDefault()); update()})();
+const printPageButton=document.getElementById('printPage');printPageButton.hidden=false;printPageButton.addEventListener('click',()=>window.print());</script></body></html>

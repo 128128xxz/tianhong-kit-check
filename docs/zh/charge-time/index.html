@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>18 V 5 Ah 电池充电要多久？看懂 90 Wh 与 47.3 W，试算补电时间</title><meta name="description" content="用天宏 TH-69966 的 90 Wh 和座充铭牌的 21.5 V、2.2 A 拆解 114 分钟的算法。输入待补能量和平均功率，估算补电时间，核对供应商的计时条件。">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/zh/charge-time/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:title" content="18 V 5 Ah 电池充电要多久？看懂 90 Wh 与 47.3 W，试算补电时间"><meta property="og:description" content="用天宏 TH-69966 的 90 Wh 和座充铭牌的 21.5 V、2.2 A 拆解 114 分钟的算法。输入待补能量和平均功率，估算补电时间，核对供应商的计时条件。"><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/zh/charge-time/"><meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/th-902-hedge-trimmer-kit-charger.webp"><meta property="og:image:alt" content="TH-69966 配套座充">
+<link href="../../field/field.css" rel="stylesheet"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://128128xxz.github.io/tianhong-kit-check/zh/charge-time/#article", "url": "https://128128xxz.github.io/tianhong-kit-check/zh/charge-time/", "mainEntityOfPage": "https://128128xxz.github.io/tianhong-kit-check/zh/charge-time/", "inLanguage": "zh-CN", "headline": "18 V 5 Ah 电池充电要多久？", "description": "用天宏 TH-69966 的 90 Wh 和座充铭牌的 21.5 V、2.2 A 拆解 114 分钟的算法。输入待补能量和平均功率，估算补电时间，核对供应商的计时条件。", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "宁波天宏电子有限公司"}, "image": {"@type": "ImageObject", "contentUrl": "https://128128xxz.github.io/tianhong-kit-check/field/th-902-hedge-trimmer-kit-charger.webp", "caption": "TH-69966 配套座充"}, "citation": ["https://128128xxz.github.io/tianhong-kit-check/data/tianhong-ratings-zh.txt"]}</script></head>
+<body><div class="wrap"><header class="bar"><a class="brand" href="../../zh/">TIANHONG<b>.</b></a><a href="../../zh/">工具套装核对表</a></header>
+<main><article><div class="hero"><div><div class="tag">充电计时</div><h1>18 V 5 Ah 电池充电要多久？</h1><p>仅凭 18 V 和 5 Ah 无法确定充满时间。两数相乘得到 90 Wh。若全程以 47.3 W 向电池补入 90 Wh，算下来约需 114 分钟。这个算例没有计入损耗和功率变化，不能作为交货验收时限。</p>
+<a href="#timeCalc">代入自己的数据</a></div>
+<figure><img width="930" height="559" alt="TH-69966 配套座充" src="../../field/th-902-hedge-trimmer-kit-charger.webp"><figcaption>TH-69966 配套座充</figcaption></figure></div>
+<div class="page"><div class="main"><h2 id="section-1">114 分钟是怎么算出来的？</h2>
+<p>采购表上常把电池容量、座充输出和充满时间写在同一行。核价时可以先遮住时间那一栏，看其余数字能说明什么。以下数值取自宁波天宏电子的电池包和充电座资料。</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">读数来源</th><th scope="col">算式</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><th scope="row">TH-69966 电池包</th><td>18 V × 5.0 Ah = 90 Wh</td><td>标称能量</td></tr>
+<tr><th scope="row">EA048-21500-220024DU 座充</th><td>21.5 V × 2.2 A = 47.3 W</td><td>标称直流输出功率</td></tr>
+<tr><th scope="row">假设功率恒定且没有损耗</th><td>90 ÷ 47.3 × 60 ≈ 114</td><td>理论分钟数</td></tr>
+</tbody></table></div>
+<p>把 5 Ah 除以 2.2 A 会得到约 136 分钟。这一步假设电池始终以 2.2 A 补足 5 Ah。铭牌上的 2.2 A 是座充的额定输出电流，无法说明电池端的电流在每一分钟都相同。两个算式的假设不同，不能把两项结果当作实际时长的上下限。</p>
+<h2 id="section-2">按一次补电任务估算</h2>
+<p>假设一个班次结束后还需补入 60 Wh，电池端全程平均净充电功率为 30 W，那么需要两小时。下方预填的是演算数据。电池尚有余量时，待补能量通常小于整包标称能量。请让两个数对应同一段时间和同一测量位置，插座端的功率还包含充电设备自身的消耗。</p>
+<form class="calc" id="timeCalc">
+<label for="missingWh">待补能量（Wh）<input id="missingWh" type="number" inputmode="decimal" min="0.01" max="90" step="any" value="60" required></label>
+<label for="netW">平均净充电功率（W）<input id="netW" type="number" inputmode="decimal" min="0.01" step="any" value="30" required></label>
+<output id="timeResult" for="missingWh netW" aria-live="polite">估算补电时间约 120 分钟</output>
+</form>
+<h2 id="section-3">报价写着“两小时充满”，还要核对什么？</h2>
+<p>请供货方提供一次完整的计时记录，列明电池与座充型号、起始电量、开始和结束时刻，并说明以哪种指示或测量结果判定充满。若记录从插入座充时开始，还要注明中途等待是否计入。比较两份记录时，先对齐起点和终点，再比较用时。只有铭牌时，采购表的实测时间一栏应留空。</p></div><aside class="rail">
+<section><h2>本页内容</h2><nav><a href="#section-1">114 分钟是怎么算出来的？</a><a href="#section-2">按一次补电任务估算</a><a href="#section-3">报价写着“两小时充满”，还要核对什么？</a></nav></section>
+<section><h2>规格来源</h2><p>数据取自宁波天宏电子公开规格。演算条件仅供说明，不能视作产品实测结果。</p><a href="../../data/tianhong-ratings-zh.txt">天宏型号与参数摘录 · TXT</a></section>
+<section><h2>相关核算</h2><a href="../../zh/battery-label/">18 V、20 V 和 21.5 V 铭牌核对</a><a href="../../zh/standby-current/">保护板待机耗电量</a><a href="../../stock/#zh">按项目核算备货量</a></section></aside></div></article></main>
+<footer class="pagefoot"><span>宁波天宏电子有限公司 · 2026 年 12 月 31 日 · AI 辅助整理</span>
+<button class="print" type="button" id="printPage" hidden>打印本页</button></footer></div>
+<script>(() => {
+  const el = id => document.getElementById(id);
+  const form = el('timeCalc');
+  function update() {
+    const wh = Number(el('missingWh').value), w = Number(el('netW').value);
+    const minutes = wh / w * 60;
+    let answer;
+    if (!Number.isFinite(wh) || wh < 0.01 || wh > 90) answer = '待补能量请填 0.01 至 90 Wh。';
+    else if (!Number.isFinite(w) || w < 0.01) answer = '平均净充电功率请填至少 0.01 W。';
+    else answer = minutes < 1 ? '估算补电时间不足 1 分钟' : '估算补电时间约 ' + Math.round(minutes) + ' 分钟';
+    el('timeResult').textContent = answer;
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('submit', event => { event.preventDefault(); update(); });
+  update();
+})();
+const printPageButton=document.getElementById('printPage');printPageButton.hidden=false;printPageButton.addEventListener('click',()=>window.print());</script></body></html>

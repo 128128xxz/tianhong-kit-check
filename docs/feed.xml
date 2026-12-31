@@ -1,11 +1,59 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>Tianhong battery and tool worksheets</title>
     <link>https://128128xxz.github.io/tianhong-kit-check/</link>
     <description>English and Chinese tools for planning battery orders and checking cordless tool kits. 天宏电池备货及工具套装收货核对。</description>
     <atom:link href="https://128128xxz.github.io/tianhong-kit-check/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 06:50:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:20:10 GMT</lastBuildDate>
+    <item>
+      <title>18 V 电池包报价如何按每瓦时比较？</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/zh/cost-per-wh/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/zh/cost-per-wh/</guid>
+      <description>用同一币种的整批到货总价，除以各型号单包标称瓦时乘以数量后的总和。多种容量混装时，按每种型号提供的总瓦时加权。直接平均两款电池的每瓦时单价，会忽略它们在订单中各占多少能量。</description>
+    </item>
+    <item>
+      <title>18 V 5 Ah 电池充电要多久？</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/zh/charge-time/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/zh/charge-time/</guid>
+      <description>仅凭 18 V 和 5 Ah 无法确定充满时间。两数相乘得到 90 Wh。若全程以 47.3 W 向电池补入 90 Wh，算下来约需 114 分钟。这个算例没有计入损耗和功率变化，不能作为交货验收时限。</description>
+    </item>
+    <item>
+      <title>How many batteries and charger bays does a tool crew need?</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/pack-rotation/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/pack-rotation/</guid>
+      <description>Two tools swapping batteries every 30 minutes for two hours need six charged packs at the start if two bays each return a pack in 50 minutes. With one bay the same crew needs seven. These are planning assumptions for a single shift.</description>
+    </item>
+    <item>
+      <title>How long will an 18 V 5 Ah battery run?</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/battery-runtime/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/battery-runtime/</guid>
+      <description>At an average draw of 100 W, a 90 Wh battery gives an ideal 54 minutes of elapsed time. If the tool works half the time, that includes 27 minutes of active use. The load and pauses determine what those minutes mean on the job.</description>
+    </item>
+    <item>
+      <title>18 V、20 V Max 和 21.5 V，算电池瓦时该用哪一个？</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/zh/battery-label/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/zh/battery-label/</guid>
+      <description>看电池包本身的标称电压。天宏 TH-69966 电池标注 18 V、5.0 Ah，标称能量为 90 Wh。配套工具的最高电压为 20 V，座充输出是 21.5 V，这两个读数都不能代替电池包标称电压。</description>
+    </item>
+    <item>
+      <title>保护板静态电流 0.6 µA，放 90 天耗多少电？</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/zh/standby-current/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/zh/standby-current/</guid>
+      <description>假设电流始终为 0.6 µA，90 天累计耗电约 1.296 mAh。这个数字只描述保护板在给定状态下消耗的电量。电芯自放电、指示灯和其他电路的消耗需要另算。</description>
+    </item>
+    <item>
+      <title>Is a 520 mm hedge trimmer blade 20 or 21 inches?</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/hedge-trimmer-blade-size/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/hedge-trimmer-blade-size/</guid>
+      <description>A 520 mm blade measures about 20.47 inches. Listing it as exactly 20 inches drops 12 mm. Rounding up to 21 inches adds 13.4 mm. Keep 520 mm on the order and use the inch figure as a conversion.</description>
+    </item>
+    <item>
+      <title>How many amp-hours is 1000 Wh?</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/wh-to-ah/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/wh-to-ah/</guid>
+      <description>At 12 V, 1000 Wh is about 83.33 Ah. At 12.8 V the same energy is 78.125 Ah. Divide the watt-hours by the battery’s nominal voltage. The voltage you choose explains why two correct answers can differ.</description>
+    </item>
     <item>
       <title>18 V battery reorder calculator · ST 系列电池备货量计算器</title>
       <link>https://128128xxz.github.io/tianhong-kit-check/stock/</link>

@@ -117,7 +117,7 @@ button,input,select{min-height:44px}
 }
 @media print{body{background:white}.guide-links,.action,button,#manual{display:none!important}section{break-inside:avoid}.stats{background:white;color:var(--text)}.stats div:first-child{color:var(--text)}}
 </style>
-</head><body>
+<style>.workbooks{border-top:1px solid #a2bab4;padding:26px 0 32px;text-align:left}.workbooks h2{font-size:1.3rem;line-height:1.35;margin:0 0 15px}.workbooks nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px 24px}.workbooks nav a{font-size:1rem;line-height:1.4;font-weight:600;display:block;padding:9px 0;text-underline-offset:.25em;color:#06635b}@media print{.workbooks{display:none}}</style></head><body>
 <header><div class="brand"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#123b36"/><path d="M6 20h16M7 17v-5m7 5V6m7 11V9" stroke="#d9f491" stroke-width="3"/></svg><span data-zh="天宏 · ST 系列" >Tianhong · ST series</span></div>
 <button type="button" id="language" lang="zh-Hans">中文</button></header>
 <main>
@@ -195,7 +195,7 @@ button,input,select{min-height:44px}
 <p data-zh="本例采购 30 包 ST-50，共 30 × 90 Wh = 2,700 Wh。项目需求不含备用，采购量已计入备用并扣减库存。标称能量不能预测实际续航。">The example order contains 30 ST-50 packs, or 30 × 90 Wh = 2,700 Wh. Demand excludes spares. The order includes spares and accounts for available stock. Nominal energy alone cannot predict runtime.</p>
 <p><a href="../#energy" lang="en">Mixed-order energy worksheet</a> · <a href="../zh/#energy" lang="zh-Hans">混批电池瓦时核算</a></p></section>
 <noscript>Enable JavaScript to edit the example. 启用 JavaScript 即可修改示例数据。</noscript>
-</main>
+<section class="workbooks"><h2>Battery and tool calculators</h2><nav><a href="../wh-to-ah/">Wh to Ah conversion chart</a><a href="../hedge-trimmer-blade-size/">Hedge trimmer blade sizes</a><a href="../battery-runtime/">18 V battery runtime</a><a href="../pack-rotation/">Crew battery rotation planner</a></nav></section><section class="workbooks"><h2>采购与工程计算</h2><nav><a href="../zh/standby-current/">保护板待机耗电量</a><a href="../zh/battery-label/">18 V、20 V 和 21.5 V 铭牌核对</a><a href="../zh/charge-time/">90 Wh 电池的补电时间</a><a href="../zh/cost-per-wh/">混装订单每瓦时成本</a></nav></section></main>
 <footer><p data-zh="本表在本机计算，不提交订单，也不查询供应商实时库存。采购前请确认工具型号、滑轨、端子与充电器，单凭额定电压无法认定兼容。" >This worksheet calculates on your device. It does not submit orders or check a supplier’s live inventory. Confirm the exact tool, rail, terminals and charger before ordering. Rated voltage alone cannot establish compatibility.</p>
 <span data-zh="型号与容量来源" >Model and capacity source</span> · <a href="../data/tianhong-18v-en.csv" rel="noopener" target="_blank" lang="en">Tianhong 18 V battery packs (CSV)</a> / <a href="../data/tianhong-18v-zh.csv" rel="noopener" target="_blank" lang="zh-Hans">天宏锂电池包规格表（CSV）</a>
 <p data-zh="本工具依据宁波天宏电子公开规格，由 AI 协助整理。项目需求与库存均为虚构示例。" >Prepared with AI assistance using published Tianhong specifications. Quantities and stock levels are fictional examples.</p></footer>
