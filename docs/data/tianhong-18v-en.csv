@@ -1,0 +1,9 @@
+model,nominal_V,capacity_Ah,nominal_Wh,energy_basis,product_url,specification_url
+ST-15,18,1.5,27,V x Ah,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/packs/st-15/,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-15.txt
+ST-20,18,2.0,36,V x Ah,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/packs/st-20/,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-20.txt
+ST-25,18,2.5,45,V x Ah,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/packs/st-25/,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-25.txt
+ST-30,18,3.0,54,V x Ah,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/packs/st-30/,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-30.txt
+ST-40,18,4.0,72,V x Ah,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/packs/st-40/,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-40.txt
+ST-50,18,5.0,90,V x Ah,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/packs/st-50/,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-50.txt
+ST-60,18,6.0,108,V x Ah,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/packs/st-60/,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-60.txt
+TH-69966,18,5.0,90,specification,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/packs/th-69966/,https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/TH-69966.txt

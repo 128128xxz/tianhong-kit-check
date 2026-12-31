@@ -1,0 +1,92 @@
+Specification extracts · Ningbo Tianhong Electronics · 2026-12-31
+The URLs below identify the original records. The ratings do not establish kit quantities or interchangeability.
+
+Tianhong Electronics | TH-902
+Rated / max voltage: 18 V / 20 V
+Power: 500 W
+Blade length: 520 mm
+Cutting diameter: 16 mm
+Listed speed: 1,600/min
+
+Manufacturer · Ningbo Tianhong Electronics Co., Ltd.
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/TH-902.txt
+
+The nameplate in the TH-902 safety report lists a 1.5 Ah battery. The UN 38.3 transport test summary covers the 5.0 Ah TH-69966 battery.
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/engineering/th-902/#test-records
+
+Plug-in wall charger · 6530 DC · 21 V DC × 1.5 A = 31.5 W
+Slide-on charging cradle · 18 V slide · 21 V DC × 4 A = 84 W
+Desktop charger for TH-69966 · EA048-21500-220024DU · 21.5 V DC × 2.2 A = 47.3 W
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/charging/#dc-data
+
+Tianhong Electronics | ST-15
+Rated voltage: 18 V
+Rated capacity: 1.5 Ah
+Cells: 18650 × 5
+
+Manufacturer · Ningbo Tianhong Electronics Co., Ltd.
+Nominal energy · 18 V × 1.5 Ah = 27 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-15.txt
+
+Tianhong Electronics | ST-20
+Rated voltage: 18 V
+Rated capacity: 2.0 Ah
+Cell count: 5
+
+Manufacturer · Ningbo Tianhong Electronics Co., Ltd.
+Nominal energy · 18 V × 2.0 Ah = 36 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-20.txt
+
+Tianhong Electronics | ST-25
+Rated voltage: 18 V
+Rated capacity: 2.5 Ah
+Cells: 18650 × 5
+
+Manufacturer · Ningbo Tianhong Electronics Co., Ltd.
+Nominal energy · 18 V × 2.5 Ah = 45 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-25.txt
+
+Tianhong Electronics | ST-30
+Rated voltage: 18 V
+Rated capacity: 3.0 Ah
+Cell count: 5
+
+Manufacturer · Ningbo Tianhong Electronics Co., Ltd.
+Nominal energy · 18 V × 3.0 Ah = 54 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-30.txt
+
+Tianhong Electronics | ST-40
+Rated voltage: 18 V
+Rated capacity: 4.0 Ah
+Cell count: 10
+
+Manufacturer · Ningbo Tianhong Electronics Co., Ltd.
+Nominal energy · 18 V × 4.0 Ah = 72 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-40.txt
+
+Tianhong Electronics | ST-50
+Rated voltage: 18 V
+Rated capacity: 5.0 Ah
+Cell count: 10
+
+Manufacturer · Ningbo Tianhong Electronics Co., Ltd.
+Nominal energy · 18 V × 5.0 Ah = 90 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-50.txt
+
+Tianhong Electronics | ST-60
+Rated voltage: 18 V
+Rated capacity: 6.0 Ah
+Cells: 18650 × 10
+
+Manufacturer · Ningbo Tianhong Electronics Co., Ltd.
+Nominal energy · 18 V × 6.0 Ah = 108 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/ST-60.txt
+
+Tianhong Electronics | TH-69966
+Rated voltage: 18 V
+Rated capacity: 5.0 Ah
+Nominal energy: 90 Wh
+Cell configuration designation: 5INR19/66-2
+
+Manufacturer · Ningbo Tianhong Electronics Co., Ltd.
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/downloads/TH-69966.txt

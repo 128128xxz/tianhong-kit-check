@@ -43,3 +43,12 @@ footer{padding:25px 0 50px;border-top:1px solid var(--line)}
  .energyCard input{width:clamp(4.6rem,21vw,5.8rem);font-size:.95rem;padding:4px}
 }
 @media print{.energyJump{display:none}}
+#packsPerKit{min-height:44px;width:7rem;border:1px solid #93a9a4;background:#fcfdfc;border-radius:4px;font:inherit;color:var(--ink);padding:6px;cursor:pointer}
+#packsPerKit:focus-visible{outline:3px solid #ec8b44;outline-offset:3px}
+#kitForm .buttons{column-gap:14px}
+#kitForm input{appearance:textfield;flex-shrink:0}
+#kitForm input::-webkit-inner-spin-button,#kitForm input::-webkit-outer-spin-button{appearance:none;margin:0}
+.lede h1{overflow-wrap:anywhere}.lede h1 span{display:inline-block}html:lang(zh) .lede h1{font-size:clamp(1.9rem,8.4vw,3.55rem)}
+article h3{font-size:1.12rem;line-height:1.35;margin:1.25rem 0 .55rem}
+@media(max-width:800px){#packsPerKit,#kitForm input{width:5.8rem;padding:4px;font-size:1rem}}
+@media print{.lede{display:block}.lede>div>p,.lede>div>.caption{display:none}.lede h1{font-size:19pt;margin:10px 0}.lede .card{padding:6px 0}#kitForm label{padding:4px 0}#kitForm input,#packsPerKit{min-height:0;padding:2px;border:0;appearance:none;text-align:right}#kitForm .summary{border-top:1px solid var(--line);padding:6px 0}}

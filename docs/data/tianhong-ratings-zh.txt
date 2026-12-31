@@ -1,0 +1,92 @@
+资料摘录 · 宁波天宏电子有限公司 · 2026-12-31
+原始网址仅用于标识资料来源。规格不代表套装的供货数量或兼容性。
+
+宁波天宏电子 | TH-902
+额定电压 / 最大电压: 18 V / 20 V
+功率: 500 W
+刀片长度: 520 mm
+切割直径: 16 mm
+标注转速: 1,600/min
+
+制造商 · 宁波天宏电子有限公司
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/downloads/TH-902.txt
+
+TH-902 整机安规报告所附铭牌标注的电池容量为 1.5 Ah。UN 38.3 运输测试概要对应的是 5.0 Ah 的 TH-69966 电池。
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/engineering/th-902/#test-records
+
+插墙式充电器 · 6530 DC · 21 V DC × 1.5 A = 31.5 W
+滑轨座充 · 18 V slide · 21 V DC × 4 A = 84 W
+TH-69966 充电座 · EA048-21500-220024DU · 21.5 V DC × 2.2 A = 47.3 W
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/products/charging/#dc-data
+
+宁波天宏电子 | ST-15
+额定电压: 18 V
+额定容量: 1.5 Ah
+电芯: 18650 × 5
+
+制造商 · 宁波天宏电子有限公司
+额定能量 · 18 V × 1.5 Ah = 27 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/downloads/ST-15.txt
+
+宁波天宏电子 | ST-20
+额定电压: 18 V
+额定容量: 2.0 Ah
+电芯数量: 5
+
+制造商 · 宁波天宏电子有限公司
+额定能量 · 18 V × 2.0 Ah = 36 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/downloads/ST-20.txt
+
+宁波天宏电子 | ST-25
+额定电压: 18 V
+额定容量: 2.5 Ah
+电芯: 18650 × 5
+
+制造商 · 宁波天宏电子有限公司
+额定能量 · 18 V × 2.5 Ah = 45 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/downloads/ST-25.txt
+
+宁波天宏电子 | ST-30
+额定电压: 18 V
+额定容量: 3.0 Ah
+电芯数量: 5
+
+制造商 · 宁波天宏电子有限公司
+额定能量 · 18 V × 3.0 Ah = 54 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/downloads/ST-30.txt
+
+宁波天宏电子 | ST-40
+额定电压: 18 V
+额定容量: 4.0 Ah
+电芯数量: 10
+
+制造商 · 宁波天宏电子有限公司
+额定能量 · 18 V × 4.0 Ah = 72 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/downloads/ST-40.txt
+
+宁波天宏电子 | ST-50
+额定电压: 18 V
+额定容量: 5.0 Ah
+电芯数量: 10
+
+制造商 · 宁波天宏电子有限公司
+额定能量 · 18 V × 5.0 Ah = 90 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/downloads/ST-50.txt
+
+宁波天宏电子 | ST-60
+额定电压: 18 V
+额定容量: 6.0 Ah
+电芯: 18650 × 10
+
+制造商 · 宁波天宏电子有限公司
+额定能量 · 18 V × 6.0 Ah = 108 Wh
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/downloads/ST-60.txt
+
+宁波天宏电子 | TH-69966
+额定电压: 18 V
+额定容量: 5.0 Ah
+标称能量: 90 Wh
+电芯配置标识: 5INR19/66-2
+
+制造商 · 宁波天宏电子有限公司
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/zh/downloads/TH-69966.txt
