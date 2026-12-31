@@ -12,6 +12,7 @@
 <p>两份报价要送到同一个仓库。一份已含运费，另一份只报出厂价，就先补齐第二份从工厂到仓库的费用。两单采用相同的含税或未税口径，跨币种时注明折算日期和汇率。整单折扣只扣一次，充电器、工具及其他配件的金额单列。</p>
 <h2 id="section-2">混装订单怎样算总瓦时？</h2>
 <p>下表采用宁波天宏电子的两款电池规格。数量和金额均为虚构算例，金额使用同一货币单位，不代表天宏报价或成交价。</p>
+<p>先查型号再核价。假设 ST-25 和 ST-30 各一块，两行容量填反后合计仍是 99 Wh。正确的对应关系是 ST-25 为 2.5 Ah、45 Wh，ST-30 为 3.0 Ah、54 Wh。下载<a href="../../data/quote.csv" download>四行错单样例</a>和<a href="../../data/check.py" download>型号校验脚本</a>，在同一目录运行 <code>python3 check.py</code>，即可分别检查算式和型号。</p>
 <div class="scroll" tabindex="0"><table><thead><tr><th scope="col">型号</th><th scope="col">单包标称能量</th><th scope="col">数量</th><th scope="col">合计能量</th><th scope="col">货款小计</th></tr></thead><tbody>
 <tr><th scope="row">ST-25</th><td>18 V × 2.5 Ah = 45 Wh</td><td>20 块</td><td>900 Wh</td><td>900</td></tr>
 <tr><th scope="row">ST-50</th><td>18 V × 5.0 Ah = 90 Wh</td><td>5 块</td><td>450 Wh</td><td>360</td></tr>

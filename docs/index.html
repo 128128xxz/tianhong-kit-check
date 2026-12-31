@@ -39,6 +39,7 @@
 <p>Multiply voltage by capacity for each pack, then multiply by the quantity of that model. Six ST-20 packs total 216 Wh. Five TH-69966 packs add 450 Wh. The full example totals 1,260 Wh across 21 packs.</p>
 <p class="formula">18 V × 5.0 Ah = 90 Wh</p>
 <p>ST-50 and TH-69966 each have 90 Wh of nominal energy. Check the rails, latch, terminal assignments and specified charger for each model before considering a substitution.</p>
+<p>Importing these eight rows? A lookup keyed by Wh drops a model. <a href="data/lookup-by-wh.py" download>Download the Python example</a> or <a href="https://www.clawprint.org/p/which-90-wh-battery-a-lookup-that-loses-one-of-eight-tianhong-models" hreflang="en">see what happened in all 40,320 input orders</a>.</p>
 <p>This calculation covers nominal energy only. Runtime and charging time require separate measurements.</p>
 <ul><li><a href="./data/tianhong-18v-en.csv" download>Download all eight battery ratings and source URLs (CSV)</a></li><li><a href="./data/Tianhong-18V-Ah-Wh-Planner.xlsx" download>Download the three-group planner · Excel</a></li><li><a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1Cd-lspfCpWWBR93fTKGjuquGfOweMk0wR3msEKJHmG34_QGb_UxyA8cXvGuxamebvgKIh1zzhlUx/pubhtml">Preview group totals and sources · Google Sheets</a></li></ul>
 <p><a href="stock/">Plan ST battery orders by project and available stock</a></p>

@@ -1,0 +1,5 @@
+line,model,voltage_V,capacity_Ah,energy_Wh
+101,ST-25,18,3.0,54
+102,ST-30,18,2.5,45
+103,ST-50,18,5.0,9
+104,,18,5.0,90
