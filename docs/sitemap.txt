@@ -19,3 +19,4 @@ https://128128xxz.github.io/tianhong-kit-check/charger-batch/
 https://128128xxz.github.io/tianhong-kit-check/zh/tray-count/
 https://128128xxz.github.io/tianhong-kit-check/battery-fit-coverage/
 https://128128xxz.github.io/tianhong-kit-check/battery-output-kwh/
+https://128128xxz.github.io/tianhong-kit-check/bms-voltage-drop/

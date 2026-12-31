@@ -25,7 +25,10 @@
 <output id="timeResult" for="missingWh netW" aria-live="polite">估算补电时间约 120 分钟</output>
 </form>
 <p>要估算插座用电量，先把每块电池补入的能量相加。假设 12 块 90 Wh 电池各补入标称能量的 60%，总计储入 648 Wh。若从插座到储能的效率为 85%，需输入约 0.762 kWh，另计待机用电。效率是示例值。<a href="https://instacalc.com/60210" hreflang="en">调整电池数量、补电比例和效率，复算用电量（英文）</a>。</p><h2 id="section-3">报价写着“两小时充满”，还要核对什么？</h2>
-<p>请供货方提供一次完整的计时记录，列明电池与座充型号、起始电量、开始和结束时刻，并说明以哪种指示或测量结果判定充满。若记录从插入座充时开始，还要注明中途等待是否计入。比较两份记录时，先对齐起点和终点，再比较用时。只有铭牌时，采购表的实测时间一栏应留空。</p></div><aside class="rail">
+<p>请供货方提供一次完整的计时记录，列明电池与座充型号、起始电量、开始和结束时刻，并说明以哪种指示或测量结果判定充满。若记录从插入座充时开始，还要注明中途等待是否计入。比较两份记录时，先对齐起点和终点，再比较用时。只有铭牌时，采购表的实测时间一栏应留空。</p>
+<h2 id="two-bays">四块电池分给两个工位，为什么 135 分钟还不够？</h2>
+<p>用 4 A 对应配置的参考时间举例，三次各约 55 分钟，一次约 95 分钟。假设两个独立工位都适用，每次换包要 5 分钟。总工时约 270 分钟，但不能把一次充电拆给两个工位。让一边安排 55、55 分钟，另一边安排 55、95 分钟，分别在第 115 和 155 分钟完成。</p>
+<p>这里用的是另一组参考配置。TH-69966 的配套座充型号和时间请单独核对。<a href="https://codepastes.com/two-bay-battery-schedule" hreflang="en">查看双工位排程算法和 381 组测试（Python）</a>。</p></div><aside class="rail">
 <section><h2>本页内容</h2><nav><a href="#section-1">114 分钟是怎么算出来的？</a><a href="#section-2">按一次补电任务估算</a><a href="#section-3">报价写着“两小时充满”，还要核对什么？</a></nav></section>
 <section><h2>规格来源</h2><p>数据取自宁波天宏电子公开规格。演算条件仅供说明，不能视作产品实测结果。</p><a href="../../data/tianhong-ratings-zh.txt">天宏型号与参数摘录 · TXT</a></section>
 <section><h2>相关核算</h2><a href="../../charger-batch/">15 块电池限时充完要几个工位（英文）</a><a href="../../zh/battery-label/">18 V、20 V 和 21.5 V 铭牌核对</a><a href="../../zh/standby-current/">保护板待机耗电量</a><a href="../../stock/#zh">按项目核算备货量</a><a href="https://128128xxz.github.io/tianhong-kit-check/zh/discharge-log/">从放电记录计算 Ah 和 Wh</a></section></aside></div></article></main>

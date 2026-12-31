@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BMS Voltage Drop Calculator | Board vs Lead Loss in mΩ</title>
+<meta name="description" content="At 4 A, a 5 mΩ protection board drops 20 mV and dissipates 80 mW. Separate lead resistance and compare steady and pulsed current at the same average.">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/bms-voltage-drop/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How much voltage does a 5 mΩ battery protection board drop?">
+<meta property="og:description" content="Compare board and wire loss at 4 A steady or 8 A pulsed. Change the resistance and duty cycle for your own case.">
+<meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/bms-voltage-drop/">
+<meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/th3cfjcd016lua-3s-battery-protection-board-640.webp">
+<link rel="stylesheet" href="../field/field.css">
+<style>
+#calc:not([hidden]){display:block;padding:20px}#calc [hidden]{display:none}#calc .fields:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#calc .buttons:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.buttons button{padding:9px 12px;border-radius:6px;text-decoration:none;border:1px solid #93b5ac;font-size:.92rem;font-weight:650;background:white}
+.buttons button[aria-pressed=true]{color:white;background:#006956;border-color:#006956}
+#summary{display:block;margin:20px -20px -20px;font-size:1.08rem;padding:16px 20px}
+#summary.bad{background:#772e21;color:#fff}#results{font-variant-numeric:tabular-nums}
+.meter{border-radius:4px;height:18px;background:#ca581d;overflow:hidden;display:flex}
+.meter span{background:#006956;display:block;width:62.5%}
+.split{display:flex;justify-content:space-between;margin:7px 0 12px;font-size:.92rem;gap:16px;flex-wrap:wrap}
+.split b{color:#006956}.split b:last-child{color:#973c10}
+#results p{margin:0 0 12px}#results td,#results th{text-align:right;padding:11px 8px}#results th:first-child{text-align:left}
+tbody tr:last-child{font-weight:720}#results .scroll{margin:0 0 16px}
+.fine{font-size:.94rem;color:#425e60}.hero h1{font-size:clamp(2.05rem,4.1vw,3.4rem)}
+@media(max-width:540px){#calc{padding:15px}#summary{margin:15px -15px -15px;padding:12px 15px}#calc .fields{gap:13px 10px}#calc label{font-size:.9rem}#results td,#results th{padding:9px 5px;font-size:.86rem}}
+@media print{#calc .buttons:not([hidden]){display:none}#results{break-inside:avoid}#summary{background:#fff;color:#123536}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"How much voltage does a battery protection board drop?","datePublished":"2026-12-31","author":{"@type":"Organization","name":"Ningbo Tianhong Electronics Co., Ltd."},"mainEntityOfPage":"https://128128xxz.github.io/tianhong-kit-check/bms-voltage-drop/","image":"https://128128xxz.github.io/tianhong-kit-check/field/th3cfjcd016lua-3s-battery-protection-board-640.webp","about":{"@type":"Thing","name":"TH3CFJCD016LUA 3S battery protection board"},"citation":["https://128128xxz.github.io/tianhong-kit-check/data/tianhong-boards.txt","https://www.ti.com/lit/an/sluaaa5/sluaaa5.pdf"]}</script>
+</head>
+<body><div class="wrap">
+<header class="bar"><a class="brand" href="../">TIANHONG<b>.</b></a><a href="../">Battery tools</a></header>
+<main><article>
+<div class="hero"><div><div class="tag">BMS voltage drop calculator</div>
+<h1>How much voltage does a battery protection board drop?</h1>
+<p>A 5 mΩ board drops <strong>20 mV at 4 A</strong>. Add 3 mΩ of external leads and the full path drops 32 mV. Assigning all 32 mV to the board would overstate its resistance by 60%.</p>
+<a href="#inputs">Calculate board and lead losses</a></div>
+<figure><img width="640" height="626" src="../field/th3cfjcd016lua-3s-battery-protection-board-640.webp" alt="Tianhong TH3CFJCD016LUA three-series battery protection board" fetchpriority="high">
+<figcaption>TH3CFJCD016LUA · Tianhong 3S protection board</figcaption></figure></div>
+<div class="page"><div class="main">
+<h2 id="inputs">Which part of the voltage drop belongs to the leads?</h2>
+<p>Use the total resistance of both external leads combined. Enter zero to isolate the board. The model assumes a rectangular current pulse with zero current between pulses. Choose 100% duty for steady current.</p>
+<noscript><p>The table below shows the steady example. With scripting off, use the formulas and both worked cases below.</p></noscript>
+<form class="calc" id="calc">
+<div class="buttons" hidden><button id="steady" type="button" aria-pressed="true">4 A steady</button><button id="pulse" type="button" aria-pressed="false">8 A at 50% duty</button></div>
+<div class="fields" hidden>
+<label>Board (mΩ)<input type="number" id="ohms" min="0.001" max="10000" step="0.001" inputmode="decimal" value="5" required></label>
+<label>Both leads (mΩ)<input type="number" id="leads" min="0" max="10000" step="0.001" inputmode="decimal" value="3" required></label>
+<label>Current when on (A)<input type="number" id="amps" min="0" max="10000" step="0.001" inputmode="decimal" value="4" required></label>
+<label>Duty cycle (%)<input type="number" id="duty" min="0.001" max="100" step="0.001" inputmode="decimal" value="100" required></label>
+</div>
+<output id="summary" for="ohms leads amps duty" aria-live="polite">Full path · 32 mV when on · 128 mW average loss</output>
+</form>
+<div id="results">
+<p>Average current <strong id="avg">4 A</strong> &nbsp;·&nbsp; RMS current <strong id="rms">4 A</strong></p>
+<div class="scroll" tabindex="0"><table><caption>Loss by section</caption><thead><tr><th scope="col">Section</th><th scope="col">On-state drop<br>mV</th><th scope="col">Mean loss<br>mW</th></tr></thead>
+<tbody><tr><th scope="row">Board</th><td id="bmv">20</td><td id="bmw">80</td></tr>
+<tr><th scope="row">Leads</th><td id="lmv">12</td><td id="lmw">48</td></tr>
+<tr><th scope="row">Total</th><td id="tmv">32</td><td id="tmw">128</td></tr></tbody></table></div>
+<div class="meter" aria-hidden="true"><span id="bar"></span></div>
+<div class="split"><b id="boardShare">Board · 62.5% of resistance</b><b id="leadShare">Leads · 37.5%</b></div>
+</div>
+<p class="fine">Tianhong lists 5 mΩ as the typical on-state resistance of the TH3CFJCD016LUA board alone. Lead resistance and currents are illustrative. The calculator assumes fixed resistance. Its input limits do not describe the board’s operating range.</p>
+<h2 id="pulse-case">Why does the same average current give twice the loss?</h2>
+<p>Compare 4 A continuously with 8 A for half the time and 0 A for the other half. Both average 4 A. At 8 A the board dissipates 320 mW while current flows. Over a full cycle that averages 160 mW, twice the steady 80 mW.</p>
+<div class="scroll" tabindex="0"><table><caption>Board alone · 5 mΩ throughout</caption>
+<thead><tr><th scope="col">Current</th><th scope="col">RMS</th><th scope="col">Peak drop</th><th scope="col">Mean loss</th></tr></thead>
+<tbody><tr><th scope="row">4 A steady</th><td>4 A</td><td>20 mV</td><td>80 mW</td></tr>
+<tr><th scope="row">8 A, 50% duty</th><td>5.657 A</td><td>40 mV</td><td>160 mW</td></tr></tbody></table></div>
+<p>These two examples even have the same <em>average</em> board drop of 20 mV. An average reading alone cannot distinguish them. Record the pulse level and time fraction or the RMS current over a complete cycle.</p>
+<h2 id="calculation">From milliohms to millivolts and milliwatts</h2>
+<p>Let I be the current during a pulse in amperes, R the resistance in milliohms and D the fraction of time the current is on. For 50% duty, use D = 0.5.</p>
+<ul><li>On-state voltage drop in mV = I × R.</li>
+<li>Average current in A = I × D. RMS current in A = I × √D.</li>
+<li>Mean conduction loss in mW = I² × D × R.</li></ul>
+<p>For a waveform with several current levels, square each current first, multiply by its share of the cycle, then add the results and multiply by R. Resistance can change with temperature. This calculation excludes switching loss, cell resistance and any contacts outside the stated path. It cannot predict temperature rise or the permitted current.</p>
+<h2 id="review">What to check before comparing BMS test reports</h2>
+<p>Suppose one report gives 32 mV across the complete path at a steady 4 A. That is 8 mΩ. If a second record attributes 12 mV to the leads at the same current and temperature, the board accounts for the remaining 20 mV, or 5 mΩ.</p>
+<p>Keep a sketch of the voltage measurement points, the board revision, the temperature and the current waveform with each reading. If a report omits the lead contribution, preserve the end-to-end result and leave the board-only resistance unknown.</p>
+</div>
+<aside class="rail">
+<section><h2>On this page</h2><nav><a href="#inputs">Voltage drop calculator</a><a href="#pulse-case">Steady vs pulsed loss</a><a href="#calculation">Formulas and units</a><a href="#review">Compare test reports</a></nav></section>
+<section><h2>Source records</h2><p>The product record gives the typical resistance. The current traces are calculation examples.</p>
+<a href="../data/tianhong-boards.txt">Tianhong board specification extract</a>
+<a href="https://www.ti.com/lit/an/sluaaa5/sluaaa5.pdf">Texas Instruments · RMS current and conduction losses, p. 3 (PDF)</a>
+<a href="../data/board-loss.csv" download>Download worked cases (CSV)</a></section>
+<section><h2>Related tools</h2><a href="../zh/standby-current/" lang="zh" hreflang="zh">保护板静态电流与待机耗电</a><a href="../zh/bms-dimensions/" lang="zh" hreflang="zh">3S 和 10S 保护板尺寸核对</a><a href="../zh/discharge-log/" lang="zh" hreflang="zh">按时段复核放电记录</a></section>
+</aside></div></article></main><footer class="pagefoot"><span>Ningbo Tianhong Electronics Co., Ltd. · 31 Dec 2026 · AI-assisted technical notes</span><button type="button" id="print" class="print" hidden>Print worksheet</button></footer>
+</div>
+<script>
+(() => {
+  const el = key => document.getElementById(key);
+  const form = el('calc');
+  const controls = ['ohms','leads','amps','duty'].map(el);
+  const display = value => {
+    if (value && Math.abs(value) < 0.0001) return String(Number(value.toPrecision(5)));
+    return Number(value.toPrecision(13)).toLocaleString('en-US', {maximumFractionDigits:7});
+  };
+  const set = (id,text) => {el(id).textContent=text;};
+  function calculate(){
+    const [b,l,i,pct]=controls.map(c=>c.valueAsNumber);
+    const invalid=controls.find(c=>!c.validity.valid || !/^\d+(\.\d{1,3})?$|^\.\d{1,3}$/.test(c.value));
+    el('results').hidden=!!invalid;
+    el('summary').classList.toggle('bad',!!invalid);
+    el('steady').setAttribute('aria-pressed',String(i===4 && pct===100));
+    el('pulse').setAttribute('aria-pressed',String(i===8 && pct===50));
+    if (invalid){
+      const name=invalid.closest('label').textContent.trim();
+      set('summary',name+' must be between '+invalid.min+' and '+invalid.max+'. Use up to three decimal places.');
+      return;
+    }
+    const d=pct/100;
+    const total=b+l;
+    const fraction=b/total*100;
+    for (const [prefix,r] of [['b',b],['l',l],['t',total]]){
+      set(prefix+'mv',display(i*r));
+      set(prefix+'mw',display(i*i*d*r));
+    }
+    set('avg',display(i*d)+' A');
+    set('rms',display(i*Math.sqrt(d))+' A');
+    set('summary','Full path · '+display(i*total)+' mV when on · '+display(i*i*d*total)+' mW average loss');
+    el('bar').style.width=fraction+'%';
+    set('boardShare','Board · '+display(fraction)+'% of resistance');
+    set('leadShare','Leads · '+display(l/total*100)+'%');
+  }
+  form.onsubmit=event=>event.preventDefault();
+  form.addEventListener('input',calculate);
+  for(const [name,i,d] of [['steady',4,100],['pulse',8,50]]){
+    el(name).onclick=()=>{el('amps').value=i;el('duty').value=d;calculate();};
+  }
+  form.querySelectorAll('[hidden]').forEach(group=>group.hidden=false);
+  el('print').hidden=false;
+  el('print').onclick=()=>window.print();
+  calculate();
+})();
+</script></body></html>

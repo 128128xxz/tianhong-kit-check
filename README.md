@@ -17,6 +17,10 @@
 
 ## Battery testing and design notes
 
+- [What causes 32 mV of voltage drop at 4 A?](https://128128xxz.github.io/tianhong-kit-check/bms-voltage-drop/) Separate a 5 mΩ board from a hypothetical 3 mΩ pair of leads. [Worked cases in CSV](docs/data/board-loss.csv).
+- [Find the fastest two-bay split](docs/data/two_bays.py) for mixed charge durations. Run with Python 3 to compare 381 cases against every possible assignment.
+- [Four packs, five tests](https://iskogen.nu/threads/861) shows how to handle retests in an inspection log.
+
 - [What changes between 18 V 4 Ah, 5 Ah and 6 Ah batteries?](https://128128xxz.github.io/tianhong-kit-check/18v-4ah-vs-5ah-vs-6ah/)
 - [拿到放电记录，怎样从秒数算出 Ah 和 Wh？](https://128128xxz.github.io/tianhong-kit-check/zh/discharge-log/)
 - [保护板能放进外壳吗？先算三向余量](https://128128xxz.github.io/tianhong-kit-check/zh/bms-dimensions/)

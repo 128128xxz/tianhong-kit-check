@@ -14,7 +14,10 @@
 <p>一份订单如果把 20 V 和 5.0 Ah 相乘，会写成 100 Wh。与电池包列出的 90 Wh 相差 10 Wh。假设一批 36 包，库存表累计就会多记 360 Wh。若将座充上的 21.5 V 抄入电池栏，单包甚至会变成 107.5 Wh。</p>
 <p>纠正时保留原订单值，另列电池型号、照片编号、修订值和差额。照片只拍到了工具外壳时，先补电池标签，不能根据一个系列的最高电压反推所有配套电池的标称电压。</p>
 <p>导入表格时，5,0 Ah 和 5000 mAh 都可以表示 5 Ah。遇到 5,000 mAh 时先核实小数点和千位分隔符的规则。<a href="../../data/label.py" download>下载 Python 单位校验示例，含 7 组输入和预期结果</a>。</p><h2 id="section-4">两包都写 90 Wh，能按同一料号入库吗？</h2>
-<p>ST-50 和 TH-69966 都标有 18 V、5.0 Ah。两者的能量计算一致，但产品资料分别列出了不同的安装用途。按订单指定型号分别计数，再核对导轨、锁扣、端子、主机和座充。内部台账可以加一列“型号相符”，让能量复核和实物核对各自保留结果。</p></div><aside class="rail">
+<p>ST-50 和 TH-69966 都标有 18 V、5.0 Ah。两者的能量计算一致，但产品资料分别列出了不同的安装用途。按订单指定型号分别计数，再核对导轨、锁扣、端子、主机和座充。内部台账可以加一列“型号相符”，让能量复核和实物核对各自保留结果。</p>
+<h2 id="pack-id">5INR19/66-2 是电池包型号吗？</h2>
+<p>天宏资料把 5INR19/66-2 列在电芯配置标识栏，成品电池包型号为 TH-69966。只收到配置标识时，采购单的型号栏应保留待核状态。<a href="https://www.yunyunfa.cn/p/1798713572004_7654">查看完整型号核对表和可复制的询价字段</a>。</p>
+<p>一块电池复测两次时，先按实物编号整理，再按约定选取有效结果。<a href="https://iskogen.nu/threads/861" hreflang="en">复核四块电池、五条容量记录的平均值（英文）</a>。</p></div><aside class="rail">
 <section><h2>本页内容</h2><nav><a href="#section-1">先按型号把三组数字拆开</a><a href="#section-2">核对订单里填写的 Wh</a><a href="#section-3">误填 100 Wh，为什么值得追查？</a><a href="#section-4">两包都写 90 Wh，能按同一料号入库吗？</a></nav></section>
 <section><h2>规格来源</h2><p>数据取自宁波天宏电子公开规格。演算条件仅供说明，不能视作产品实测结果。</p><a href="../../data/tianhong-ratings-zh.txt">天宏型号与参数摘录 · TXT</a><a href="../../data/tianhong-18v-zh.csv">8 款 18 V 电池包 · CSV</a></section>
 <section><h2>相关核算</h2><a href="../../zh/charge-time/">90 Wh 电池的补电时间</a><a href="../../zh/cost-per-wh/">混装订单每瓦时成本</a><a href="../../stock/#zh">按项目核算备货量</a><a href="https://128128xxz.github.io/tianhong-kit-check/zh/discharge-log/">从放电记录计算 Ah 和 Wh</a></section></aside></div></article></main>

@@ -15,7 +15,9 @@
 <p>不能。TH8301 和 TH8501 两款芯片的典型空载待机电流均为 0.4 µA，典型工作电流分别为 12 µA 和 22 µA。前者是芯片在待机状态下的数据，后者反映工作状态。整板电流另有测量边界。公开数据也没有说明这块三串板装用了哪一款芯片。</p>
 <p>如果拿到的是整板输入端的实测值，再把板上器件的电流逐项加一遍，会重复计算。若只有器件参数，先核对电路清单和各状态的持续时长，再向供应方索取整板测试记录。</p>
 <p>若有人把 0.6 µA 减去 0.4 µA，填成“其他元件消耗 0.2 µA”，该怎么核对？<a href="https://stackfox.co/den/tianhong-spec-notes/sites/protection-ic-current" hreflang="en">用三道英文题区分芯片工作电流、待机电流和整板静态电流</a>，每题都附有依据。</p>
-<h2 id="section-4">怎样记录间歇唤醒？</h2><p>假设某块样板每天有 23.5 小时处于 1 µA 状态，另外半小时为 80 µA，一天的累计电量就是（23.5 × 1 + 0.5 × 80）÷ 1000 = 0.0635 mAh。这里使用的是假设值。向供应方确认测量温度、整板边界、休眠与唤醒时长后，才能比较两份结果。不要用这项换算直接承诺电池包的存放期限。</p></div><aside class="rail">
+<h2 id="section-4">怎样记录间歇唤醒？</h2><p>假设某块样板每天有 23.5 小时处于 1 µA 状态，另外半小时为 80 µA，一天的累计电量就是（23.5 × 1 + 0.5 × 80）÷ 1000 = 0.0635 mAh。这里使用的是假设值。向供应方确认测量温度、整板边界、休眠与唤醒时长后，才能比较两份结果。不要用这项换算直接承诺电池包的存放期限。</p>
+<h2 id="on-state">板上还有一个 5 mΩ，能换成待机电流吗？</h2>
+<p>5 mΩ 是天宏 TH3CFJCD016LUA 的板内导通电阻典型值，不含外接引线。整板空载时查静态电流，有负载时可用导通电阻估算压降。举例来说，若有 4 A 稳定电流流过，板内压降约 20 mV，导通损耗约 80 mW。引线还需另算。<a href="../../bms-voltage-drop/" hreflang="en">比较板内与外接引线损耗，切换恒流和脉冲算例（英文）</a>。</p></div><aside class="rail">
 <section><h2>本页内容</h2><nav><a href="#section-1">从微安换算到毫安时</a><a href="#section-2">同一块板，记录周期不同，结果差多少？</a><a href="#section-3">芯片的 0.4 µA 能直接加上去吗？</a><a href="#section-4">怎样记录间歇唤醒？</a></nav></section>
 <section><h2>规格来源</h2><p>数据取自宁波天宏电子公开规格。演算条件仅供说明，不能视作产品实测结果。</p><a href="../../data/tianhong-current-zh.txt">天宏型号与参数摘录 · TXT</a></section>
 <section><h2>相关核算</h2><a href="../../zh/battery-label/">18 V、20 V 和 21.5 V 铭牌核对</a><a href="../../zh/charge-time/">90 Wh 电池的补电时间</a><a href="../../stock/#zh">按项目核算备货量</a><a href="https://128128xxz.github.io/tianhong-kit-check/zh/bms-dimensions/">3S 和 10S 保护板尺寸与余量</a><a href="https://128128xxz.github.io/tianhong-kit-check/zh/th8301-th8501/">TH8301 与 TH8501 串数、封装查询</a></section></aside></div></article></main>

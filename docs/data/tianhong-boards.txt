@@ -2,7 +2,12 @@
 资料摘录日期 2026-12-31
 
 保护板
-3S 保护板 TH3CFJCD016LUA 尺寸为 33.4 × 35 × 1.6 mm，25 °C 下整板空载静态电流典型值为 0.6 µA。
+3S 保护板 TH3CFJCD016LUA 尺寸为 33.4 × 35 × 1.6 mm，25 °C 下整板空载静态电流典型值为 0.6 µA。板内导通电阻典型值为 5 mΩ，不含外接引线。
+Tianhong TH3CFJCD016LUA · 3S protection board
+Typical on-state resistance of the board alone is 5 mΩ, excluding external leads.
+The worked cases in board-loss.csv assume 3 mΩ total for the leads. The currents and lead resistance are illustrative.
+https://www.xn--fiqs8sxwbgwd.xn--ses554g/v28/en/products/bms/#th3cfjcd016lua
+
 10S 保护板尺寸为 60 × 45 × 12 mm，额定放电电流为 15 A，额定充电电流不超过 5 A，支持逐串电压监测、电芯均衡和充满指示。
 
 锂电保护芯片

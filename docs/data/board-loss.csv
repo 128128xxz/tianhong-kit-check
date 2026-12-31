@@ -1,0 +1,7 @@
+model,board_typical_mOhm,lead_pair_assumed_mOhm,high_A,low_A,duty_pct,average_A,rms_A,board_on_mV,leads_on_mV,total_on_mV,board_mean_mW,leads_mean_mW,total_mean_mW,basis
+TH3CFJCD016LUA,5,3,4,0,100,4,4.000000,20,12,32,80,48,128,modelled values
+TH3CFJCD016LUA,5,3,8,0,50,4.0,5.656854,40,24,64,160.0,96.0,256.0,modelled values
+TH3CFJCD016LUA,5,3,4,0,50,2.0,2.828427,20,12,32,40.0,24.0,64.0,modelled values
+TH3CFJCD016LUA,5,3,4,0,25,1.00,2.000000,20,12,32,20.00,12.00,32.00,modelled values
+TH3CFJCD016LUA,5,3,2,0,100,2,2.000000,10,6,16,20,12,32,modelled values
+TH3CFJCD016LUA,5,3,2,0,50,1.0,1.414214,10,6,16,10.0,6.0,16.0,modelled values

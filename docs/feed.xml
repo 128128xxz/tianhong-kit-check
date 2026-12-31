@@ -5,7 +5,13 @@
     <link>https://128128xxz.github.io/tianhong-kit-check/</link>
     <description>English and Chinese tools for planning battery orders and checking cordless tool kits. 天宏电池备货及工具套装收货核对。</description>
     <atom:link href="https://128128xxz.github.io/tianhong-kit-check/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 10:13:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:43:22 GMT</lastBuildDate>
+    <item>
+      <title>BMS voltage drop calculator for a board and its external leads</title>
+      <link>https://128128xxz.github.io/tianhong-kit-check/bms-voltage-drop/</link>
+      <guid>https://128128xxz.github.io/tianhong-kit-check/bms-voltage-drop/</guid>
+      <description>A 5 mΩ board drops 20 mV at 4 A. Separate the lead contribution and compare steady and pulsed current at the same average.</description>
+    </item>
     <item>
       <title>1 kWh of usable energy: how many 18 V packs?</title>
       <link>https://128128xxz.github.io/tianhong-kit-check/battery-output-kwh/</link>
