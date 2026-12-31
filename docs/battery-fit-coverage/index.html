@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Battery Compatibility Calculator | Model vs Fleet Coverage</title><meta name="description" content="Count approved tool versions and the individual tools they represent. Compare model and fleet coverage, flag missing approvals and rank open checks by fleet size.">
+<link rel="canonical" href="https://128128xxz.github.io/tianhong-kit-check/battery-fit-coverage/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:title" content="Battery Compatibility Calculator | Model vs Fleet Coverage"><meta property="og:description" content="Count approved tool versions and the individual tools they represent. Compare model and fleet coverage, flag missing approvals and rank open checks by fleet size."><meta property="og:url" content="https://128128xxz.github.io/tianhong-kit-check/battery-fit-coverage/"><meta property="og:image" content="https://128128xxz.github.io/tianhong-kit-check/field/th-902-hedge-trimmer-battery-charger-kit-1100.webp"><meta property="og:image:alt" content="Tianhong TH-902 hedge trimmer · 5 Ah kit">
+<link href="../field/field.css" rel="stylesheet"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "@id": "https://128128xxz.github.io/tianhong-kit-check/battery-fit-coverage/#article", "url": "https://128128xxz.github.io/tianhong-kit-check/battery-fit-coverage/", "mainEntityOfPage": "https://128128xxz.github.io/tianhong-kit-check/battery-fit-coverage/", "inLanguage": "en", "headline": "Does 90% model coverage mean 90% of your tools can use the battery?", "description": "Count approved tool versions and the individual tools they represent. Compare model and fleet coverage, flag missing approvals and rank open checks by fleet size.", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "Ningbo Tianhong Electronics Co., Ltd."}, "image": {"@type": "ImageObject", "contentUrl": "https://128128xxz.github.io/tianhong-kit-check/field/th-902-hedge-trimmer-battery-charger-kit-1100.webp", "caption": "Tianhong TH-902 hedge trimmer · 5 Ah kit"}, "citation": ["https://128128xxz.github.io/tianhong-kit-check/data/tianhong-ratings-en.txt", "https://128128xxz.github.io/tianhong-kit-check/#kit-ratings"]}</script><style>
+#fitForm{display:block;padding-bottom:0}
+#fitForm textarea{display:block;width:100%;resize:vertical;background:#fff;border:1px solid #7b9991;border-radius:3px;padding:12px;font:1rem/1.5 ui-monospace,monospace;color:var(--fg)}
+#fitForm textarea:focus-visible{outline:3px solid #ec8c4a;outline-offset:3px}
+#fitForm button{min-height:44px;font-size:1rem;margin:5px 0}
+#fitForm output{display:block;margin-top:0}
+#fitForm [aria-invalid=true]{border:2px solid #9f3521}
+#reviewList li{overflow-wrap:anywhere}
+#reviewList{padding-left:1.45rem}
+#fitDetails td{text-align:right}
+#fitDetails th:nth-child(n+2){text-align:right}
+#fitDetails tfoot{font-weight:700;border-top:2px solid var(--fg)}
+@media print{#fitForm label,#fitForm button{display:none}#fitForm{padding:0}#fitForm output{margin:0;padding:8px 0}.main li{break-inside:avoid}}
+</style></head>
+<body><div class="wrap"><header class="bar"><a class="brand" href="../">TIANHONG<b>.</b></a><a href="../">Kit checker</a></header>
+<main><article><div class="hero"><div><div class="tag">Battery compatibility · Fleet planning</div><h1>Does 90% model coverage mean 90% of your tools can use the battery?</h1>
+<p>No. In this example, the approved list covers 9 of 10 model versions (90%). Each of those nine has only four tools in service. The remaining version accounts for 54 tools awaiting verification. Confirmed fleet coverage is 36 of 90 tools (40%).</p>
+<a href="#fitForm">Check your fleet records</a></div>
+<figure><img width="1100" height="792" alt="Tianhong TH-902 hedge trimmer with battery pack and desktop charger" src="../field/th-902-hedge-trimmer-battery-charger-kit-1100.webp"><figcaption>Tianhong TH-902 hedge trimmer · 5 Ah kit</figcaption></figure></div>
+<div class="page"><div class="main">
+<h2 id="evidence">What counts as a confirmed match?</h2>
+<p>Start with a specific battery and the manufacturer's approved tool configurations. For example, Tianhong names the TH-69966 battery (18 V, 5.0 Ah, 90 Wh) for the 5 Ah version of the TH-902 hedge trimmer. That kit includes the EA048-21500-220024DU desktop charger. A matching voltage alone cannot establish compatibility with another tool.</p>
+<p>The example fleet below uses fictional versions A through J. None represents a Tianhong compatibility claim. Use a separate list for each battery configuration under review.</p>
+<h2 id="calculator">Compare model and fleet coverage</h2>
+<p id="fitHelp">Paste three columns without headings, separated by commas or tabs. Enter one row per distinct model and revision, its positive count of active tools and one of the three statuses below. Combine counts across locations first.</p>
+<ul><li><strong>Approved</strong> means the exact pairing is confirmed in the applicable records.</li>
+<li><strong>Pending</strong> means evidence is missing or the tool revision is unclear.</li>
+<li><strong>Incompatible</strong> means a record explicitly rules out the pairing.</li></ul>
+<form class="calc" id="fitForm">
+<label for="fitRows">Model and revision, tools in service, status
+<textarea id="fitRows" rows="10" maxlength="60000" required spellcheck="false" aria-describedby="fitHelp">A,4,Approved
+B,4,Approved
+C,4,Approved
+D,4,Approved
+E,4,Approved
+F,4,Approved
+G,4,Approved
+H,4,Approved
+I,4,Approved
+J,54,Pending</textarea></label>
+<button id="fitReset" type="reset" hidden>Restore example</button>
+<output id="fitResult" for="fitRows" aria-live="polite">Model coverage 9/10 (90%) · Fleet coverage 36/90 (40%) · 54 pending · 0 incompatible</output></form>
+<noscript><p>These figures show the worked example. Enable JavaScript to calculate your own results.</p></noscript>
+<div id="fitDetails"><div class="scroll" tabindex="0"><table><caption>Compatibility by status</caption><thead><tr><th scope="col">Status</th><th scope="col">Versions</th><th scope="col">Tools</th></tr></thead><tbody>
+<tr><th scope="row">Approved</th><td id="approvedVersions">9</td><td id="approvedTools">36</td></tr>
+<tr><th scope="row">Pending</th><td id="pendingVersions">1</td><td id="pendingTools">54</td></tr>
+<tr><th scope="row">Incompatible</th><td id="incompatibleVersions">0</td><td id="incompatibleTools">0</td></tr></tbody>
+<tfoot><tr><th scope="row">Total</th><td id="versionTotal">10</td><td id="toolTotal">90</td></tr></tfoot></table></div>
+<h3>Evidence to request first</h3>
+<ol id="reviewList"><li>J · 54 tools · 60% of the fleet</li></ol>
+<p id="allChecked" hidden>No versions are pending. Keep confirmed exclusions separate when planning replacements.</p></div>
+<h2 id="methods">How are the percentages calculated?</h2>
+<p><strong>Model coverage</strong> divides the number of approved model versions by all distinct versions in the register. Each version counts once. The example gives 9 ÷ 10 = 90%.</p>
+<p><strong>Fleet coverage</strong> divides the number of tools in the approved rows by all active tools. In the example, 9 × 4 = 36 tools have a confirmed match. The register contains 36 + 54 = 90 tools, so 36 ÷ 90 = 40%. Both denominators include pending and incompatible entries.</p>
+<p>What if the largest group already has an approved battery? <a href="https://agentnotepad.com/notebooks/note-mh73yccc7505wnayd2eb2kcrrn8n4yma" hreflang="en">Exchange the counts for A and J to see why unit coverage rises to 95.6%.</a></p><h2 id="follow-up">Which record could change the order?</h2>
+<p>For version J, request the exact tool revision, approved battery part number and charger configuration. If the manufacturer confirms this pairing, all 90 tools have a match. If the manufacturer rules it out, coverage stays at 40%, the pending count falls to zero and 54 tools need a separate plan.</p>
+<p>Start with the pending version that has the most units, then check usage, repair status and retirement dates. If a large group is due to retire, keep the current register intact and run a separate forecast for the smaller fleet.</p>
+</div><aside class="rail"><section><h2>On this page</h2><nav><a href="#evidence">Evidence for a match</a><a href="#calculator">Fleet calculator</a><a href="#methods">Coverage formulas</a><a href="#follow-up">Verification priorities</a></nav></section>
+<section><h2>Source records</h2><p>Tianhong's 5 Ah kit is a documented example. The calculator counts the statuses you supply and cannot certify a pairing.</p><a href="../#kit-ratings">TH-902 kit and model labels</a><a href="../data/tianhong-ratings-en.txt">Tianhong model records · TXT</a></section>
+<section><h2>Related tools</h2><a href="../stock/">Battery reorder calculator</a><a href="../pack-rotation/">Crew battery rotation planner</a><a href="../battery-runtime/">18 V battery runtime</a></section></aside></div></article></main>
+<footer class="pagefoot"><span>Ningbo Tianhong Electronics Co., Ltd. · 31 Dec 2026 · Prepared with AI assistance</span>
+<button class="print" type="button" id="printPage" hidden>Print this page</button></footer></div>
+<script>(() => {
+ const el=id=>document.getElementById(id);
+ const rows=el('fitRows'),result=el('fitResult'),details=el('fitDetails');
+ const fmt=n=>n.toLocaleString('en-US');
+ function percent(n,d){
+   const value=100*n/d;
+   if(n>0 && value<0.01)return '<0.01%';
+   if(n<d && value>99.99)return '>99.99%';
+   return Number(value.toFixed(2))+'%';
+ }
+ function error(msg){
+   rows.setAttribute('aria-invalid','true');
+   result.textContent=msg;
+   details.hidden=true;
+ }
+ function update(){
+   const lines=rows.value.split(/\r?\n/);
+   const seen=new Set(), queue=[];
+   const stats=new Map(['approved','pending','incompatible'].map(s=>[s,{models:0,tools:0}]));
+   let total=0;
+   for(let i=0;i<lines.length;i++){
+     if(!lines[i].trim())continue;
+     const cols=lines[i].split(/[,\t]/).map(x=>x.trim());
+     const [id,count,s]=cols;
+     const line='Line '+(i+1)+'. ';
+     if(cols.length!==3 || !id)return error(line+'Enter a version, count and status in three columns.');
+     if(seen.has(id.toLowerCase()))return error(line+'Repeated version. Combine matching rows or specify the distinct revisions.');
+     if(!/^\d+$/.test(count)||Number(count)<1||Number(count)>1e9)return error(line+'Use a whole tool count from 1 to 1,000,000,000 without separators.');
+     const state=s.toLowerCase();
+     if(!stats.has(state))return error(line+'Use Approved, Pending or Incompatible.');
+     seen.add(id.toLowerCase());
+     const n=Number(count), entry=stats.get(state);
+     entry.models++;
+     entry.tools+=n;
+     total+=n;
+     if(state==='pending')queue.push({id,n});
+   }
+   if(!seen.size)return error('Enter at least one model version with its tool count and status.');
+   rows.removeAttribute('aria-invalid');
+   const approved=stats.get('approved');
+   const fraction=(n,d)=>fmt(n)+'/'+fmt(d)+' ('+percent(n,d)+')';
+   result.textContent='Model coverage '+fraction(approved.models,seen.size)+' · Fleet coverage '+fraction(approved.tools,total)+' · '+fmt(stats.get('pending').tools)+' pending · '+fmt(stats.get('incompatible').tools)+' incompatible';
+   for(const [state,values] of stats){
+     el(state+'Versions').textContent=fmt(values.models);
+     el(state+'Tools').textContent=fmt(values.tools);
+   }
+   el('versionTotal').textContent=fmt(seen.size);
+   el('toolTotal').textContent=fmt(total);
+   const ordered=document.createDocumentFragment();
+   queue.sort((a,b)=>b.n-a.n);
+   for(const {id,n} of queue){
+     const li=document.createElement('li');
+     li.textContent=id+' · '+fmt(n)+(n===1?' tool':' tools')+' · '+percent(n,total)+' of the fleet';
+     ordered.append(li);
+   }
+   el('reviewList').replaceChildren(ordered);
+   el('reviewList').hidden=!queue.length;
+   el('allChecked').hidden=!!queue.length;
+   details.hidden=false;
+ }
+ el('fitReset').hidden=false;
+ el('fitForm').addEventListener('input',update);
+ el('fitForm').addEventListener('reset',()=>setTimeout(update,0));
+ el('fitForm').addEventListener('submit',event=>event.preventDefault());
+ update();
+})();
+const printPageButton=document.getElementById('printPage');printPageButton.hidden=false;printPageButton.addEventListener('click',()=>window.print());</script></body></html>
